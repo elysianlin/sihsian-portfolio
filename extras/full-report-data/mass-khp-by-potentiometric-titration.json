@@ -1,0 +1,1195 @@
+{
+  "title": "Mass of KHP by Potentiometric Titration",
+  "course": "CHEM 220L — Quantitative Analysis",
+  "keywords": [
+    "Potentiometric titration",
+    "Standardization of NaOH",
+    "First and second derivative",
+    "Glass electrode",
+    "Buoyancy correction"
+  ],
+  "abstract": "The mass of potassium hydrogen phthalate (KHP) in three impure samples (unknowns 244, 245 and 246, reported as unknown #245) was determined by potentiometric titration with sodium hydroxide, following the pH with a glass electrode and locating the equivalence point from the first and second derivatives of the curve. A nominal 0.15 M NaOH solution was first prepared and standardized against primary-standard KHP with phenolphthalein; three careful titrations gave 0.1682, 0.1681 and 0.1682 M, mean 0.1682 M, s = 3.8 x 10^-5 M, RSD 0.022 %. Buoyancy and buret corrections were applied throughout. The equivalence volumes of the unknowns were 35.608, 34.812 and 34.570 mL, and the first- and second-derivative methods agreed to within 0.006 mL. The unknowns contained 1.223, 1.196 and 1.187 g of KHP, mean 1.202 g, s = 0.019 g, RSD 1.6 %, with a 95 % confidence interval of +/- 0.046 g.",
+  "metrics": [
+    {
+      "value": "1.202 g",
+      "label": "Mean KHP",
+      "note": "n = 3, unknown #245"
+    },
+    {
+      "value": "0.1682 M",
+      "label": "Standardized NaOH",
+      "note": "%RSD 0.022"
+    },
+    {
+      "value": "0.006 mL",
+      "label": "Derivative agreement",
+      "note": "1st vs 2nd derivative"
+    },
+    {
+      "value": "1.6 %",
+      "label": "RSD on the mass",
+      "note": "70x the standardization"
+    }
+  ],
+  "sections": [
+    {
+      "id": "introduction",
+      "label": "01",
+      "title": "Introduction & Objectives",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Potassium hydrogen phthalate (KHC8H4O4, M = 204.22 g/mol) is a monoprotic acid salt that is stable, non-hygroscopic and obtainable very pure, which makes it the usual primary standard for bases. It reacts with hydroxide one to one, so at the equivalence point the moles of acid and base are equal. Because NaOH always contains carbonate and absorbs CO2 from the air, it cannot be prepared by direct weighing: its concentration must be found against a primary standard before it can be used to measure anything."
+        },
+        {
+          "type": "numbers",
+          "items": [
+            "Prepare an approximately 0.15 M NaOH solution and standardize it against primary-standard KHP.",
+            "Determine the mass of KHP in impure samples by potentiometric titration.",
+            "Record the pH through each titration and locate the equivalence point from the curve and its derivatives.",
+            "Apply buoyancy and buret corrections, and report mean, standard deviation and confidence interval.",
+            "Compare the first- and second-derivative methods, and extract the apparent pKa of HP- from the half-equivalence point."
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "What this experiment is really testing",
+          "text": "Two very different precisions live in this report. The standardization reproduces to 0.022 %, while the three unknowns spread by 1.6 % — seventy times wider. The titrations were sharp and the equivalence points were easy to find, so the disagreement is not in the measurement; it is in the samples themselves."
+        }
+      ]
+    },
+    {
+      "id": "background",
+      "label": "02",
+      "title": "Background & Theory",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In a potentiometric titration the progress of the reaction is followed by the potential of an indicator electrode — here a glass pH electrode, whose potential changes by about 59.16 mV per pH unit at 25 °C. The electrode was calibrated against pH 7.00 and pH 4.00 buffers; the expected readings, about 0 mV and about 177 mV (3 x 59.16 mV), were both observed."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "KHP + NaOH -> KNaP + H2O",
+            "HP- + OH- -> P2- + H2O        (1:1, so n(KHP) = n(NaOH))",
+            "d(pH)/dV at midpoint: (pH(i+1) - pH(i)) / (V(i+1) - V(i)),  Vbar = (V(i)+V(i+1))/2",
+            "d2(pH)/dV2 = [ (dpH/dV)(i+1) - (dpH/dV)(i) ] / (Vbar(i+1) - Vbar(i))"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The pH rises slowly while HP- is converted to P2- (the buffer region), then climbs by several units for a fraction of a millilitre at the equivalence point, and after it is controlled by the excess hydroxide. Since the equivalence point is the steepest part of the curve, it can be located objectively: the first derivative peaks there, and the second derivative changes sign from positive to negative. In this report both were computed and compared, and the interpolated zero crossing of the second derivative was used for the calculations."
+        },
+        {
+          "type": "callout",
+          "label": "The resolution limit nobody mentions",
+          "text": "The first derivative can only return the midpoint of one measured interval, so its answer is quantized by the volume increment — 0.01 mL in this titration. The second-derivative zero crossing is interpolated between points and is not tied to an interval boundary, which is why it was preferred. The 0.006 mL agreement between them is a check, not proof that either is exact."
+        },
+        {
+          "type": "paragraph",
+          "text": "At the half-equivalence point exactly half of the HP- has been converted, so [HP-] = [P2-] and the measured pH equals the apparent pKa of HP-. This is a free by-product of the titration, available from data already collected, but it is an apparent value: at an ionic strength near 0.1 M the activity coefficient of the doubly charged P2- is much smaller than that of HP-, which pulls the half-equivalence pH down by several tenths of a unit."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "c(NaOH) = (m(c) / M(KHP)) / V(NaOH)",
+            "m(c) = m' x (1 - rho(air)/rho(std)) / (1 - rho(air)/rho(sample))",
+            "rho(air) = 0.001 g/mL, rho(std) = 8.0 g/mL, rho(KHP) = 1.64 g/mL",
+            "V(corrected) = V(reading) + buret correction",
+            "Ka = 10^(-pH at half equivalence)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The buret correction was established by weighing water delivered from the buret and converting mass to volume; the mean difference between true and nominal volume was then added to every volume read during the titrations. Buoyancy matters because the balance is calibrated with steel weights of density 8.0 g/mL while KHP is only 1.64 g/mL, a difference large enough to shift a 1 g mass in the fifth decimal place."
+        }
+      ]
+    },
+    {
+      "id": "procedure",
+      "label": "03",
+      "title": "Experimental Procedure",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Safety: the SDS for phenolphthalein, sodium hydroxide and potassium hydrogen phthalate were read. The 50 % NaOH is highly corrosive, so goggles and gloves were worn, it was handled with care, and any splash was to be flushed immediately with water."
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Approximately 0.15 M NaOH",
+              "text": "About 9 mL of 50 % NaOH was decanted from a graduated cylinder, taking care that the sodium carbonate had settled to the bottom. It was added to a 1 L polyethylene bottle holding about 500 mL of purified water, the cylinder was rinsed into the bottle, and the bottle was filled to the shoulder. The excess air was squeezed out and the cap covered with parafilm to keep atmospheric CO2 from carbonating the solution."
+            },
+            {
+              "title": "Buret calibration",
+              "text": "About 10 mL of water was delivered into a weighing vessel and weighed, repeating for ten deliveries in two runs of five. True volume was taken as mass x 1.002262 mL/g, and the correction (true minus nominal) was averaged over all ten."
+            },
+            {
+              "title": "Standardization with KHP",
+              "text": "About 4.0 g of primary-standard KHP was dried about 2 h at 110 °C and cooled in a desiccator. Four portions of about 1.0 g were weighed to 0.1 mg into 250 mL Erlenmeyer flasks, buoyancy corrected, and dissolved in 75-100 mL of purified water with two drops of phenolphthalein. The first was a fast sacrificial titration; the other three were titrated slowly to the first faint pink that persisted."
+            },
+            {
+              "title": "Electrode calibration",
+              "text": "The glass electrode, filled with saturated KCl and hydrated in pH 4 buffer, was calibrated against pH 7.00 and pH 4.00 buffers. The tip was rinsed with purified water and blotted — not wiped — with a Kimwipe between buffers. Readings were 0 mV at pH 7 and 177 mV at pH 4."
+            },
+            {
+              "title": "Titration of the unknowns",
+              "text": "Unknowns 244, 245 and 246, each containing the same mass of KHP plus a varying amount of NaCl, were transferred to 400 mL beakers and dissolved in 100 mL of water; they were not dried or weighed, because only the mass of KHP was reported. With a stir bar running and the electrode clear of the bar, NaOH was added in 2 mL portions to pH 6, in 1-2 drop portions to pH 6.75, in half-drop portions to pH 9.25, in 2 drop portions to pH 10, and then in 2 mL portions to above pH 11.9."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Table 1 — Calibration of the buret with water (1/rho = 1.002262 mL/g). Correction = true volume minus nominal volume",
+          "headers": [
+            "Run",
+            "Delivery",
+            "Nominal (mL)",
+            "Water (g)",
+            "True vol. (mL)",
+            "Correction (mL)"
+          ],
+          "rows": [
+            [
+              "1",
+              "1",
+              "9.80",
+              "9.7567",
+              "9.7788",
+              "-0.0212"
+            ],
+            [
+              "1",
+              "2",
+              "9.80",
+              "9.7472",
+              "9.7692",
+              "-0.0308"
+            ],
+            [
+              "1",
+              "3",
+              "9.98",
+              "9.9905",
+              "10.0131",
+              "+0.0331"
+            ],
+            [
+              "1",
+              "4",
+              "10.06",
+              "10.0689",
+              "10.0917",
+              "+0.0317"
+            ],
+            [
+              "1",
+              "5",
+              "9.96",
+              "9.9462",
+              "9.9687",
+              "+0.0087"
+            ],
+            [
+              "2",
+              "1",
+              "9.70",
+              "9.6282",
+              "9.6500",
+              "-0.0500"
+            ],
+            [
+              "2",
+              "2",
+              "10.10",
+              "10.0578",
+              "10.0806",
+              "-0.0194"
+            ],
+            [
+              "2",
+              "3",
+              "10.00",
+              "10.0035",
+              "10.0261",
+              "+0.0261"
+            ],
+            [
+              "2",
+              "4",
+              "10.01",
+              "10.0234",
+              "10.0461",
+              "+0.0361"
+            ],
+            [
+              "2",
+              "5",
+              "9.99",
+              "9.9699",
+              "9.9925",
+              "+0.0025"
+            ],
+            [
+              "Mean",
+              "ten deliveries",
+              "",
+              "",
+              "",
+              "+0.0017"
+            ]
+          ],
+          "align": [
+            "left",
+            "left",
+            "right",
+            "right",
+            "right",
+            "right"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The individual corrections scatter from -0.050 to +0.036 mL and are as often positive as negative; the run means were +0.0043 and -0.0010 mL. The average of all ten, +0.0017 mL, was added to every titrant volume in the report."
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "label": "04",
+      "title": "Results",
+      "blocks": [
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "line",
+            "title": "Cumulative buret correction",
+            "yUnit": "cumulative correction, mL",
+            "xKey": "v",
+            "xType": "number",
+            "xLabel": "Cumulative buret reading, mL — true minus nominal",
+            "domain": [
+              "auto",
+              "auto"
+            ],
+            "series": [
+              {
+                "key": "run1",
+                "label": "Run 1",
+                "role": "primary"
+              },
+              {
+                "key": "run2",
+                "label": "Run 2",
+                "role": "accent",
+                "dashed": true
+              }
+            ],
+            "data": [
+              {
+                "v": 9.8,
+                "run1": -0.0212,
+                "run2": -0.05
+              },
+              {
+                "v": 19.6,
+                "run1": -0.052,
+                "run2": -0.0694
+              },
+              {
+                "v": 29.58,
+                "run1": -0.0189,
+                "run2": -0.0433
+              },
+              {
+                "v": 39.64,
+                "run1": 0.0128,
+                "run2": -0.0072
+              },
+              {
+                "v": 49.6,
+                "run1": 0.0215,
+                "run2": -0.0047
+              }
+            ],
+            "markers": [
+              {
+                "value": 0,
+                "axis": "y",
+                "label": "zero correction"
+              }
+            ],
+            "caption": "Both runs swing negative through the first 10-30 mL and come back to nearly zero by 50 mL. The standardization used about 29 mL; the unknowns about 35 mL. One mean applied to both ranges is a compromise, and the discussion treats it as one."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The sacrificial titration (1.0022 g KHP, 0.55 to 30.01 mL) was used only to find the approximate end point and is excluded from the results. Table 2 gives the three careful standardizations, with buoyancy correction and the buret correction already folded into the volume."
+        },
+        {
+          "type": "table",
+          "caption": "Table 2 — Standardization of NaOH with primary-standard KHP",
+          "headers": [
+            "Trial",
+            "m' (g)",
+            "m(c) (g)",
+            "Initial (mL)",
+            "Final (mL)",
+            "V(corr) (mL)",
+            "KHP (mmol)",
+            "[NaOH] (M)"
+          ],
+          "rows": [
+            [
+              "1",
+              "1.0098",
+              "1.0103",
+              "0.10",
+              "29.51",
+              "29.4117",
+              "4.9471",
+              "0.1682"
+            ],
+            [
+              "2",
+              "1.0018",
+              "1.0023",
+              "0.11",
+              "29.30",
+              "29.1917",
+              "4.9079",
+              "0.1681"
+            ],
+            [
+              "3",
+              "1.0051",
+              "1.0056",
+              "0.62",
+              "29.90",
+              "29.2817",
+              "4.9240",
+              "0.1682"
+            ],
+            [
+              "Mean",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "0.1682"
+            ]
+          ],
+          "align": [
+            "left",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right"
+          ]
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "bar",
+            "title": "Replicate NaOH concentration",
+            "yUnit": "concentration, mmol/L",
+            "xKey": "trial",
+            "xLabel": "Three careful titrations against dried KHP — plotted in mmol/L so the differences are visible",
+            "domain": [
+              168.1,
+              168.23
+            ],
+            "series": [
+              {
+                "key": "conc",
+                "label": "[NaOH]",
+                "role": "primary"
+              }
+            ],
+            "data": [
+              {
+                "trial": "Trial 1",
+                "conc": 168.2005
+              },
+              {
+                "trial": "Trial 2",
+                "conc": 168.128
+              },
+              {
+                "trial": "Trial 3",
+                "conc": 168.162
+              }
+            ],
+            "markers": [
+              {
+                "value": 168.1635,
+                "axis": "y",
+                "label": "mean 0.16816 M"
+              }
+            ],
+            "caption": "The three bars differ by less than a tenth of a percent. At 0.036 mmol/L, one standard deviation is narrower than the bars themselves — 0.022 % RSD is what large samples and 29 mL titrations buy you.",
+            "note": "Values recomputed from the masses and corrected volumes in Table 2; the report quotes them as 0.1682, 0.1681 and 0.1682 M."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The average is 0.1682 M, above the nominal 0.15 M, as expected for 9 mL of roughly 19 M NaOH diluted to about 1 L. All three unknown solutions started between pH 3.60 and 3.71, crept up through the buffer region, and then climbed from about pH 6 to above pH 10 within 1-2 mL near 35 mL. The first derivative has one dominant maximum, and the second derivative crosses zero from positive to negative at the same volume."
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "line",
+            "title": "Titration curve of unknown 245",
+            "yUnit": "pH",
+            "xKey": "v",
+            "xType": "number",
+            "xLabel": "Volume of 0.1682 M NaOH added, mL — all 48 recorded points",
+            "domain": [
+              3,
+              12.5
+            ],
+            "height": 320,
+            "series": [
+              {
+                "key": "ph",
+                "label": "Measured pH",
+                "role": "primary"
+              }
+            ],
+            "data": [
+              {
+                "v": 0,
+                "ph": 3.71
+              },
+              {
+                "v": 1.912,
+                "ph": 3.85
+              },
+              {
+                "v": 3.602,
+                "ph": 4
+              },
+              {
+                "v": 5.702,
+                "ph": 4.14
+              },
+              {
+                "v": 7.452,
+                "ph": 4.24
+              },
+              {
+                "v": 9.902,
+                "ph": 4.4
+              },
+              {
+                "v": 11.602,
+                "ph": 4.47
+              },
+              {
+                "v": 13.912,
+                "ph": 4.61
+              },
+              {
+                "v": 15.802,
+                "ph": 4.69
+              },
+              {
+                "v": 17.802,
+                "ph": 4.78
+              },
+              {
+                "v": 19.852,
+                "ph": 4.87
+              },
+              {
+                "v": 21.702,
+                "ph": 4.96
+              },
+              {
+                "v": 23.652,
+                "ph": 5.08
+              },
+              {
+                "v": 25.522,
+                "ph": 5.2
+              },
+              {
+                "v": 27.652,
+                "ph": 5.34
+              },
+              {
+                "v": 29.902,
+                "ph": 5.54
+              },
+              {
+                "v": 31.952,
+                "ph": 5.81
+              },
+              {
+                "v": 33.912,
+                "ph": 6.35
+              },
+              {
+                "v": 34.022,
+                "ph": 6.39
+              },
+              {
+                "v": 34.152,
+                "ph": 6.46
+              },
+              {
+                "v": 34.252,
+                "ph": 6.56
+              },
+              {
+                "v": 34.352,
+                "ph": 6.63
+              },
+              {
+                "v": 34.402,
+                "ph": 6.71
+              },
+              {
+                "v": 34.452,
+                "ph": 6.76
+              },
+              {
+                "v": 34.502,
+                "ph": 6.82
+              },
+              {
+                "v": 34.532,
+                "ph": 6.89
+              },
+              {
+                "v": 34.552,
+                "ph": 6.94
+              },
+              {
+                "v": 34.612,
+                "ph": 7.05
+              },
+              {
+                "v": 34.652,
+                "ph": 7.18
+              },
+              {
+                "v": 34.702,
+                "ph": 7.32
+              },
+              {
+                "v": 34.732,
+                "ph": 7.55
+              },
+              {
+                "v": 34.802,
+                "ph": 8.05
+              },
+              {
+                "v": 34.812,
+                "ph": 8.87
+              },
+              {
+                "v": 34.902,
+                "ph": 9.58
+              },
+              {
+                "v": 34.912,
+                "ph": 9.7
+              },
+              {
+                "v": 34.952,
+                "ph": 9.89
+              },
+              {
+                "v": 35.002,
+                "ph": 10.03
+              },
+              {
+                "v": 35.052,
+                "ph": 10.15
+              },
+              {
+                "v": 36.012,
+                "ph": 10.98
+              },
+              {
+                "v": 37.652,
+                "ph": 11.34
+              },
+              {
+                "v": 39.252,
+                "ph": 11.54
+              },
+              {
+                "v": 40.152,
+                "ph": 11.61
+              },
+              {
+                "v": 41.502,
+                "ph": 11.7
+              },
+              {
+                "v": 43.522,
+                "ph": 11.8
+              },
+              {
+                "v": 45.702,
+                "ph": 11.89
+              },
+              {
+                "v": 47.452,
+                "ph": 11.93
+              },
+              {
+                "v": 49.002,
+                "ph": 11.98
+              },
+              {
+                "v": 49.702,
+                "ph": 11.99
+              }
+            ],
+            "markers": [
+              {
+                "value": 34.812,
+                "axis": "x",
+                "label": "Veq 34.812 mL"
+              },
+              {
+                "value": 17.4,
+                "axis": "x",
+                "label": "V(1/2) 17.40 mL"
+              }
+            ],
+            "caption": "The whole experiment sits in that near-vertical segment: 0.2 mL of titrant carries the pH from 6.6 to 8.9. That steepness is why the derivative methods have anything to work with."
+          }
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "line",
+            "title": "First derivative near the equivalence point — unknown 245",
+            "yUnit": "d(pH)/dV, per mL",
+            "xKey": "v",
+            "xType": "number",
+            "xLabel": "Midpoint volume of each interval, mL",
+            "domain": [
+              0,
+              90
+            ],
+            "height": 320,
+            "series": [
+              {
+                "key": "slope",
+                "label": "d(pH)/dV",
+                "role": "accent"
+              }
+            ],
+            "data": [
+              {
+                "v": 33.967,
+                "slope": 0.364
+              },
+              {
+                "v": 34.087,
+                "slope": 0.538
+              },
+              {
+                "v": 34.202,
+                "slope": 1
+              },
+              {
+                "v": 34.302,
+                "slope": 0.7
+              },
+              {
+                "v": 34.377,
+                "slope": 1.6
+              },
+              {
+                "v": 34.427,
+                "slope": 1
+              },
+              {
+                "v": 34.477,
+                "slope": 1.2
+              },
+              {
+                "v": 34.517,
+                "slope": 2.333
+              },
+              {
+                "v": 34.542,
+                "slope": 2.5
+              },
+              {
+                "v": 34.582,
+                "slope": 1.833
+              },
+              {
+                "v": 34.632,
+                "slope": 3.25
+              },
+              {
+                "v": 34.677,
+                "slope": 2.8
+              },
+              {
+                "v": 34.717,
+                "slope": 7.667
+              },
+              {
+                "v": 34.767,
+                "slope": 7.143
+              },
+              {
+                "v": 34.807,
+                "slope": 82
+              },
+              {
+                "v": 34.857,
+                "slope": 7.889
+              },
+              {
+                "v": 34.907,
+                "slope": 12
+              },
+              {
+                "v": 34.932,
+                "slope": 4.75
+              },
+              {
+                "v": 34.977,
+                "slope": 2.8
+              },
+              {
+                "v": 35.027,
+                "slope": 2.4
+              }
+            ],
+            "markers": [
+              {
+                "value": 34.807,
+                "axis": "x",
+                "label": "peak 82.0 /mL"
+              }
+            ],
+            "caption": "One interval — 34.802 to 34.812 mL, a single 0.01 mL addition — carries the entire peak. Everything else is noise around it, including the secondary bumps at 1.6 and 1.2 that the report blames on electrode response time.",
+            "note": "The 0.01 mL increments near the end point mean each derivative is a ratio of two small numbers; read the extreme, not the shape."
+          }
+        },
+        {
+          "type": "table",
+          "caption": "Table 3 — Equivalence volumes and apparent acid dissociation constant of HP- for the three unknowns",
+          "headers": [
+            "Unknown",
+            "Points",
+            "Veq 1st der. (mL)",
+            "Veq 2nd der. (mL)",
+            "Max d(pH)/dV",
+            "V(1/2) (mL)",
+            "pH at V(1/2)",
+            "Ka (x 10^-5)"
+          ],
+          "rows": [
+            [
+              "244",
+              "60",
+              "35.607",
+              "35.608",
+              "46.0",
+              "17.80",
+              "4.68",
+              "2.08"
+            ],
+            [
+              "245",
+              "48",
+              "34.807",
+              "34.812",
+              "82.0",
+              "17.40",
+              "4.76",
+              "1.73"
+            ],
+            [
+              "246",
+              "55",
+              "34.572",
+              "34.570",
+              "26.3",
+              "17.29",
+              "4.66",
+              "2.17"
+            ],
+            [
+              "Average",
+              "",
+              "",
+              "34.996",
+              "",
+              "",
+              "4.70",
+              "1.99"
+            ]
+          ],
+          "align": [
+            "left",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The two derivative methods agree to within 0.006 mL, which is 0.015 % of the equivalence volume — smaller than one 0.01 mL addition. For unknown 244, with Veq = 35.6075 mL and c(NaOH) = 0.168163 M, that gives 5.988 mmol and 1.2228 g of KHP."
+        },
+        {
+          "type": "table",
+          "caption": "Table 4 — Mass of KHP in the three unknowns, calculated with Veq from the second derivative",
+          "headers": [
+            "Unknown",
+            "Veq (mL)",
+            "KHP (mmol)",
+            "Mass KHP (g)"
+          ],
+          "rows": [
+            [
+              "244",
+              "35.608",
+              "5.988",
+              "1.2228"
+            ],
+            [
+              "245",
+              "34.812",
+              "5.854",
+              "1.1955"
+            ],
+            [
+              "246",
+              "34.570",
+              "5.813",
+              "1.1872"
+            ],
+            [
+              "Average",
+              "",
+              "",
+              "1.2019"
+            ],
+            [
+              "Std. dev.",
+              "",
+              "",
+              "0.019"
+            ],
+            [
+              "%RSD",
+              "",
+              "",
+              "1.6"
+            ]
+          ],
+          "align": [
+            "left",
+            "right",
+            "right",
+            "right"
+          ]
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "bar",
+            "title": "Mass of KHP in each unknown",
+            "yUnit": "mass of KHP, g",
+            "xKey": "unknown",
+            "xLabel": "Unknowns 244-246, each prepared to contain the same mass",
+            "domain": [
+              1.16,
+              1.24
+            ],
+            "series": [
+              {
+                "key": "mass",
+                "label": "KHP found",
+                "role": "primary"
+              }
+            ],
+            "data": [
+              {
+                "unknown": "244",
+                "mass": 1.2228
+              },
+              {
+                "unknown": "245",
+                "mass": 1.1955
+              },
+              {
+                "unknown": "246",
+                "mass": 1.1872
+              }
+            ],
+            "markers": [
+              {
+                "value": 1.2019,
+                "axis": "y",
+                "label": "mean 1.202"
+              },
+              {
+                "value": 1.2209,
+                "axis": "y",
+                "label": "+1s"
+              },
+              {
+                "value": 1.1829,
+                "axis": "y",
+                "label": "-1s"
+              }
+            ],
+            "caption": "A steady decline from 244 to 246, all three outside a tight band. The equivalence volumes differ by 1.04 mL, or 3.0 %, which is roughly thirty times the resolution of the method — so this is not a titration problem."
+          }
+        },
+        {
+          "type": "table",
+          "caption": "Table 5 — Results in the lab-manual format. Name: Elysian Lin; unknown #245",
+          "headers": [
+            "Analyte",
+            "1",
+            "2",
+            "3",
+            "Average",
+            "s / %RSD"
+          ],
+          "rows": [
+            [
+              "NaOH concentration (M)",
+              "0.1682",
+              "0.1681",
+              "0.1682",
+              "0.1682",
+              "3.8e-5 / 0.022"
+            ],
+            [
+              "Mass KHP (g)",
+              "1.223",
+              "1.196",
+              "1.187",
+              "1.202",
+              "0.019 / 1.6"
+            ]
+          ],
+          "align": [
+            "left",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calculations",
+      "label": "05",
+      "title": "Calculations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Standardization, trial 1 — buoyancy first, then concentration."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "m(c) = 1.0098 x (1 - 0.001/8.0) / (1 - 0.001/1.64) = 1.010290 g",
+            "n(KHP) = 1.010290 / 204.22 = 4.9471 x 10^-3 mol",
+            "V(corr) = 29.41 + 0.0017 = 29.4117 mL",
+            "c(NaOH) = 4.9471 x 10^-3 / 0.0294117 = 0.16820 M"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Unknown 244, using the mean concentration unrounded (0.168163 M) and Veq from the second derivative."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "n(KHP) = 0.168163 x 0.0356075 = 5.988 x 10^-3 mol",
+            "m(KHP) = 5.988 x 10^-3 x 204.22 = 1.2228 g",
+            "unknown 245: 0.168163 x 0.034812 = 5.854 mmol -> 1.1955 g",
+            "unknown 246: 0.168163 x 0.034570 = 5.813 mmol -> 1.1872 g"
+          ]
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "mean = (1.2228 + 1.1955 + 1.1872) / 3 = 1.2019 g",
+            "s = 0.0186 g   %RSD = 1.55 %",
+            "95 % CI = 1.2019 +/- (4.303 x 0.0186 / sqrt(3)) = 1.2019 +/- 0.046 g"
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "One number that did not round as printed",
+          "text": "The report quotes s = 0.019 g and that reproduces exactly. For the standardization, the printed s = 3.8 x 10^-5 M is slightly larger than the 3.6 x 10^-5 M obtained from the three concentrations in Table 2 — both round to an RSD of about 0.02 %, so nothing downstream changes. The stricter value is used here only in the uncertainty discussion, where the point is that the estimate is itself uncertain on two degrees of freedom."
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "label": "06",
+      "title": "Discussion & Error Analysis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The standardization is exceptionally precise: 0.022 % RSD. The reasons are structural rather than skillful — samples of about 1.0 g weighed to 0.1 mg and titrant volumes of about 29 mL make every relative reading error small. Table 6 estimates what the measurements alone should contribute and compares that with what was actually observed."
+        },
+        {
+          "type": "table",
+          "caption": "Table 6 — Estimated random uncertainty (relative, %) for a single titration, against the observed spread of three replicates",
+          "headers": [
+            "Source",
+            "Standardization",
+            "Mass of KHP"
+          ],
+          "rows": [
+            [
+              "Mass of KHP (+/- 0.1 mg)",
+              "0.010",
+              "—"
+            ],
+            [
+              "Buret, two readings (+/- 0.01 mL each)",
+              "0.048",
+              "0.040"
+            ],
+            [
+              "End point / Veq (about 0.02 mL)",
+              "0.068",
+              "0.056"
+            ],
+            [
+              "Concentration of NaOH",
+              "—",
+              "0.022"
+            ],
+            [
+              "Combined, root sum of squares",
+              "0.08",
+              "0.07"
+            ],
+            [
+              "Observed %RSD of three replicates",
+              "0.022",
+              "1.55"
+            ]
+          ],
+          "align": [
+            "left",
+            "right",
+            "right"
+          ]
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "bar",
+            "title": "Observed precision against the estimated measurement limit",
+            "yUnit": "% relative",
+            "xKey": "stage",
+            "xLabel": "If the method were the only source of scatter, the second bar in each pair would match the first",
+            "domain": [
+              0,
+              1.75
+            ],
+            "series": [
+              {
+                "key": "observed",
+                "label": "Observed %RSD",
+                "role": "primary"
+              },
+              {
+                "key": "estimated",
+                "label": "Estimated combined",
+                "role": "secondary"
+              }
+            ],
+            "data": [
+              {
+                "stage": "Standardization",
+                "observed": 0.022,
+                "estimated": 0.08
+              },
+              {
+                "stage": "Mass of KHP",
+                "observed": 1.55,
+                "estimated": 0.07
+              }
+            ],
+            "caption": "Standardization is tighter than the budget predicts — with only three replicates the standard deviation itself has two degrees of freedom, so that agreement is partly luck. The mass of KHP is twenty-two times looser than the budget, and the bar chart states the whole argument: something other than the titration moved."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "For the mass of KHP the situation inverts. The observed 1.6 % is roughly seventy times the standardization RSD and twenty-two times the estimated measurement uncertainty of 0.07 %. The equivalence volumes differ by 1.04 mL between the largest sample (244) and the smallest (246) — far more than the 0.05 mL increments near the end point or any buret error could explain. Since the titrant and the equivalence-point finding are common to all three, the spread has to come from the amount of KHP actually titrated."
+        },
+        {
+          "type": "paragraph",
+          "text": "Accuracy cannot be quantified, because the true mass of KHP in the unknowns was never disclosed. The samples were prepared to contain the same mass, so the mean of 1.202 g is the best estimate of that mass from these data, with a 95 % confidence interval of +/- 0.046 g. NaCl does not react with NaOH and should not shift the equivalence volume; it only raises the ionic strength, which affects the pH axis but not the volume at which the break occurs."
+        },
+        {
+          "type": "paragraph",
+          "text": "The apparent pKa of HP- came out at 4.70 +/- 0.05 (Ka about 1.99 x 10^-5), well below the literature pKa2 of phthalic acid, about 5.4 at zero ionic strength. Part of that gap is expected: at an ionic strength near 0.1 M the activity coefficient of the doubly charged P2- is much lower than that of HP-, which depresses the half-equivalence pH by several tenths of a unit. But a second effect is visible in the raw data — the solutions started at pH 3.60-3.71, whereas a KHP solution should begin near 4.2. That points to a systematic offset in the electrode readings."
+        },
+        {
+          "type": "callout",
+          "label": "A pH offset that does not matter — and one that would",
+          "text": "A constant offset shifts the whole pH axis: the curve moves up or down, the half-equivalence pH and Ka move with it, and the equivalence volume does not change at all, because the break is a difference between readings. That is why the mass of KHP survives an electrode calibrated only at pH 4 and 7 even though the titration runs to pH 12. What would matter is a drifting electrode, and the decline from 244 to 246 — if the samples were titrated in numerical order — is one of the explanations the report cannot rule out."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Different amounts of KHP in samples that should be identical. The mass falls from 1.223 g (244) to 1.187 g (246). The notebook records no spill and no failed transfer. Incomplete quantitative transfer, inhomogeneous KHP/NaCl mixtures, or a time-dependent effect such as electrode drift could each produce it; with three replicates they cannot be separated.",
+            "Noise in the derivative curves. pH was read to 0.01 and increments near the end point were as small as 0.01 mL, so each derivative is a ratio of two small differences. Unknowns 244 and 246 show secondary maxima close to the main one, probably from electrode response time and incomplete mixing. Only 11-17 points of each titration lie within +/- 0.5 mL of the equivalence point, so the curves are read only at their extreme and at their sign change.",
+            "One average buret correction. The +0.0017 mL mean came from 10 mL deliveries but was applied to 29-50 mL volumes, where the individual corrections scatter between about -0.05 and +0.04 mL. That is up to 0.17 % of a 29 mL titration — a systematic error carried outside the standard deviations and larger than the 0.022 % RSD of the standardization.",
+            "One NaOH solution, one calibration. All unknowns share the titrant, so an error in its concentration — including carbonation between standardization and use — affects all three equally and is invisible in the standard deviation. The electrode was calibrated at pH 4 and 7 only.",
+            "Visual end point of the standardization. The faint pink of phenolphthalein was judged by eye; a bias of one drop, 0.03-0.05 mL or 0.1-0.2 %, is possible and would be common to all three replicates."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The improvements follow directly from the anomalies. Titrate more than three unknowns so the standard deviation rests on more than two degrees of freedom. Weigh the unknowns so the mass transferred is known and a loss can be detected. Calibrate the buret over 30-50 mL instead of at 10 mL. Calibrate the electrode with a pH 10 buffer as well, and re-standardize the NaOH after the unknowns to test for carbonation. Add titrant in smaller, regular increments near the end point and wait for a stable reading, which would clean up the derivative curves and make the secondary maxima disappear."
+        },
+        {
+          "type": "paragraph",
+          "text": "Read together: the analytical method here is not the limiting factor. A 0.006 mL agreement between two independent ways of finding the equivalence point, and a 0.022 % standardization, describe a titration that is essentially perfect. The 1.6 % on the answer is a statement about the samples and about sample handling, and no amount of care at the buret would have removed it."
+        }
+      ]
+    }
+  ],
+  "takeaways": [
+    "NaOH was standardized to 0.1682 M at 0.022 % RSD; unknowns 244-246 contained 1.223, 1.196 and 1.187 g of KHP, mean 1.202 g (s = 0.019 g, 95 % CI +/- 0.046 g).",
+    "The first- and second-derivative methods found the same equivalence volume to within 0.006 mL, and the measured apparent pKa of HP- was 4.70 — below the literature 5.4, partly from ionic strength and partly from an electrode offset that leaves the result intact.",
+    "The 1.6 % spread between unknowns is twenty-two times the estimated measurement uncertainty and is attributed to the samples themselves; the cause could not be identified from three replicates."
+  ],
+  "companion": {
+    "slug": "sodium-carbonate-in-soda-ash",
+    "label": "Acid side: soda ash",
+    "text": "The same buret, calibrated on the same afternoon — five 10 mL intervals, twice, mean correction +0.0017 mL. That page standardizes HCl against carbonate and titrates soda ash with an indicator; this one standardizes NaOH against KHP and reads the equivalence point off a pH electrode instead."
+  }
+}

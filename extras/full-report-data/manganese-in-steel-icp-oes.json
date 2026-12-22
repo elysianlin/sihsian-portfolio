@@ -1,0 +1,662 @@
+{
+  "title": "Manganese in Steel by ICP-OES",
+  "course": "CHEM 220L — Quantitative Analysis",
+  "keywords": [
+    "ICP-OES",
+    "External calibration",
+    "Steel analysis",
+    "21 calibration points",
+    "Pooled t test",
+    "Matrix effects"
+  ],
+  "abstract": "The manganese content of an unknown steel (unknown no. 2) was determined by inductively coupled plasma atomic emission spectroscopy at 257.611 nm using an external calibration curve. Three replicate steel digests (A, B, C; 0.6023 g, 0.6026 g, 0.5945 g) prepared in Experiment 5 were diluted 10.00 mL to 250 mL — a factor of 25 — with 0.05 M HNO3 and measured in triplicate. A calibration curve was built from three blank readings and six standards (0.15–1.25 µg/mL, three readings each), all corrected for the mean blank (426.7 cps), giving n = 21 points: y = (958742 ± 2467)x + (3908 ± 1735), R² = 0.999874, with x in µg/mL. The diluted solutions contained 0.7808, 0.8589 and 0.7713 µg/mL Mn (sx ≈ 0.0032 µg/mL; 95 % CI ± 0.0066), which correspond to 0.8102 %, 0.8908 % and 0.8109 % Mn by mass (mean 0.8373 %, s = 0.0463 %, RSD 5.53 %). This is about 2.34 times the 0.3582 % found for the same digests by spectrophotometric standard addition in Experiment 5; a pooled t test gives tcalc = 14.71 against ttable = 2.776, so the two methods differ significantly.",
+  "metrics": [
+    {
+      "value": "0.8373 %",
+      "label": "Mean manganese",
+      "note": "n = 3 digests"
+    },
+    {
+      "value": "0.999874",
+      "label": "Calibration R²",
+      "note": "n = 21 points"
+    },
+    {
+      "value": "5.53 %",
+      "label": "Between-digest RSD",
+      "note": "s = 0.0463 %"
+    },
+    {
+      "value": "2.34 ×",
+      "label": "vs Experiment 5",
+      "note": "tcalc 14.71 > 2.776"
+    }
+  ],
+  "sections": [
+    {
+      "id": "introduction",
+      "label": "01",
+      "title": "Introduction & Instrumentation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Inductively coupled plasma atomic emission spectroscopy measures the light emitted by excited atoms and ions in a very hot gas. Where the visible spectrophotometry of Experiment 5 relied on permanganate ions absorbing light in solution, ICP measures emission from free manganese atoms and ions in the gas phase. Because the atoms are excited thermally rather than by a lamp, the instrument needs no element-specific source and many elements can be measured from a single sample."
+        },
+        {
+          "type": "paragraph",
+          "text": "The liquid sample is pumped by a peristaltic pump to a nebulizer, where a stream of argon turns it into a fine aerosol. A spray chamber removes the large droplets so that only the finest fraction — about 1–2 % of the sample — reaches the torch. The torch consists of three concentric quartz tubes carrying argon: an outer coolant flow, an auxiliary flow, and the nebulizer flow that carries the sample."
+        },
+        {
+          "type": "paragraph",
+          "text": "A radio-frequency generator, usually at 27 or 40 MHz, drives a current through a copper induction coil wrapped around the end of the torch. The oscillating magnetic field accelerates free electrons, and a spark from a Tesla coil supplies the first seed electrons. Those electrons collide with argon atoms and ionize them, and the resulting avalanche produces a self-sustaining plasma — an ionized gas that conducts overall but is nearly neutral. Energy is coupled into the gas inductively, much like the secondary of a transformer, and the plasma reaches roughly 6000–10000 K, far hotter than a flame or a graphite furnace."
+        },
+        {
+          "type": "numbers",
+          "items": [
+            "Nebulize the diluted steel solution into an argon plasma.",
+            "Desolvate, vaporize and atomize the aerosol in a few milliseconds at the centre of the plasma.",
+            "Excite and partially ionize the manganese atoms; they relax and emit at 257.611 nm.",
+            "Disperse the emission with a grating and count photons on a photomultiplier or solid-state detector.",
+            "Convert counts per second into concentration using an external calibration curve measured the same day."
+          ]
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "E = h c / lambda    (emitted photon energy sets the wavelength)",
+            "I = m c + b         (emission intensity is proportional to concentration)",
+            "x = ( y - b ) / m   (unknown concentration from its signal)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theory",
+      "label": "02",
+      "title": "Calibration Strategy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The instrument reports a signal in counts per second, but the quantity wanted is a concentration. The calibration curve is the quantitative link between them: standards are measured under the same conditions as the unknowns, a line y = mx + b is fitted by least squares, and the measured signal of an unknown is converted with x = (y − b)/m."
+        },
+        {
+          "type": "paragraph",
+          "text": "The slope m is the sensitivity of the method, and the scatter of the points about the line (sy) together with the uncertainties in slope and intercept (sm, sb) describe how well the response is known. Using several standards also shows whether the response is linear across the working range and whether the unknowns fall inside it — extrapolation beyond the standards is not reliable."
+        },
+        {
+          "type": "callout",
+          "label": "Why all 21 points",
+          "text": "The signals of the blank and the standards were corrected for the average blank emission so that the curve describes only the manganese signal. The line was then fitted to all 21 individual readings rather than to the average at each concentration, because that weights every measurement as it was actually made and gives the correct degrees of freedom for the uncertainty calculation."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "sx = (sy/|m|) x sqrt( 1/k + 1/n + (ybar - ybar_cal)^2 / (m^2 sum(xi - xbar)^2) )",
+            "95% CI = t sx   with t = TINV(0.05, 19) = 2.093",
+            "%Mn = x (ug/mL) x 25 x 250 mL / (m_steel (g) x 10^6) x 100"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Because the steel digests contain a large excess of iron — roughly 98 % of the steel is iron, giving about 90 µg/mL in the diluted solution — the standards and the samples do not have the same matrix. That difference is the main systematic worry in this experiment and is examined in the discussion."
+        }
+      ]
+    },
+    {
+      "id": "procedure",
+      "label": "03",
+      "title": "Experimental Procedure",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Safety: goggles, lab coat and gloves throughout. The nitric acid safety data sheet was reviewed. Dilute 0.05 M HNO3 was used for all blanks, standards and dilutions and was flushed down the sink with running water as directed."
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Steel solutions (from Experiment 5)",
+              "text": "Three portions of steel (unknown no. 2) of about 0.6 g — 0.6023 g, 0.6026 g and 0.5945 g for A, B and C — were rinsed with acetone and dissolved in 50 mL of 3 M HNO3 by gentle boiling in the hood. About 1 g of ammonium persulfate was added and each solution boiled 15 min to oxidize carbon. After cooling, each was filtered through #41 paper into a 250 mL volumetric flask, the beaker rinsed repeatedly with hot 0.05 M HNO3, and the flask diluted to the mark."
+            },
+            {
+              "title": "Dilution for ICP",
+              "text": "10.00 mL of each steel solution was pipetted into a 250 mL volumetric flask and diluted to the mark with 0.05 M HNO3 — a dilution factor of 25. The acid keeps manganese ions from sticking to glass by providing hydronium ions that compete for binding sites."
+            },
+            {
+              "title": "Calibration standards",
+              "text": "The instructor supplied standards containing 0.15, 0.25, 0.50, 0.75, 1.00 and 1.25 µg/mL Mn, plus 0.05 M HNO3 as the blank."
+            },
+            {
+              "title": "Measurement",
+              "text": "The instrument was set up by the instructor for manganese at 257.611 nm. The blank was measured three times, then each of the six standards and each of the three diluted unknowns was measured three times. All diluted unknowns fell inside the standards, so no re-dilution was needed."
+            },
+            {
+              "title": "Data treatment",
+              "text": "The three blank readings were averaged (426.7 cps) and subtracted from every reading. A least-squares line was fitted to all 21 corrected points with LINEST, giving m, b, sy, sm and sb. Unknown concentrations came from the mean corrected emission, x = (ȳ − b)/m, with uncertainties from Harris Eq. 4-27 using k = 3 and n = 21."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "Not recorded",
+          "text": "The instrument was set up by the instructor, and details such as view mode (radial or axial), RF power and gas flow rates were not written down. Those parameters matter for matrix effects, and their absence limits how far the discrepancy below can be diagnosed."
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "label": "04",
+      "title": "Results",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Table 1 — Raw emission intensity (cps) at 257.611 nm for the blank and the Mn standards",
+          "headers": [
+            "Mn (µg/mL)",
+            "Reading 1",
+            "Reading 2",
+            "Reading 3",
+            "Average"
+          ],
+          "rows": [
+            [
+              "0 (blank)",
+              "610.3",
+              "395.3",
+              "274.5",
+              "426.7"
+            ],
+            [
+              "0.15",
+              "151196",
+              "152695",
+              "150009",
+              "151300"
+            ],
+            [
+              "0.25",
+              "246334",
+              "249252",
+              "250585",
+              "248724"
+            ],
+            [
+              "0.50",
+              "479823",
+              "480694",
+              "476233",
+              "478917"
+            ],
+            [
+              "0.75",
+              "722439",
+              "727304",
+              "727281",
+              "725675"
+            ],
+            [
+              "1.00",
+              "952126",
+              "963273",
+              "963760",
+              "959720"
+            ],
+            [
+              "1.25",
+              "1210250",
+              "1200860",
+              "1202910",
+              "1204673"
+            ]
+          ],
+          "align": [
+            "right",
+            "right",
+            "right",
+            "right",
+            "right"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The blank averaged 426.7 cps with a standard deviation of 170.1 cps, which is negligible next to the lowest standard at about 151000 cps. Replicate readings of the standards agree within 0.4–0.9 % relative standard deviation, and the fitted line over all 21 corrected points is y = (958742.04 ± 2467.30)x + (3907.70 ± 1734.65) with R² = 0.999874 and sy = 4848.38 cps on 19 degrees of freedom."
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "line",
+            "title": "External calibration for Mn at 257.611 nm",
+            "yUnit": "blank-corrected emission, cps",
+            "xKey": "c",
+            "xType": "number",
+            "xLabel": "Manganese concentration, µg/mL",
+            "series": [
+              {
+                "key": "measured",
+                "label": "Mean corrected emission",
+                "role": "primary"
+              },
+              {
+                "key": "fit",
+                "label": "Least-squares over all 21 points",
+                "role": "accent",
+                "dashed": true
+              }
+            ],
+            "data": [
+              {
+                "c": 0,
+                "measured": 0,
+                "fit": 3907.7
+              },
+              {
+                "c": 0.15,
+                "measured": 150873.3,
+                "fit": 147718.9
+              },
+              {
+                "c": 0.25,
+                "measured": 248297.3,
+                "fit": 243593.2
+              },
+              {
+                "c": 0.5,
+                "measured": 478490.3,
+                "fit": 483278.7
+              },
+              {
+                "c": 0.75,
+                "measured": 725248.3,
+                "fit": 722964.2
+              },
+              {
+                "c": 1,
+                "measured": 959293.3,
+                "fit": 962649.7
+              },
+              {
+                "c": 1.25,
+                "measured": 1204246.3,
+                "fit": 1202335.1
+              }
+            ],
+            "caption": "Slope 958742 cps mL µg-1 with a relative uncertainty of only 0.26 %. The three readings at each concentration overlap at this scale; the averages are plotted here so the fit can be seen against them."
+          }
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "diverging",
+            "title": "Residuals of the calibration",
+            "yUnit": "y observed − y fitted, cps",
+            "xKey": "c",
+            "xLabel": "Manganese concentration, µg/mL",
+            "series": [
+              {
+                "key": "residual",
+                "label": "Residual",
+                "role": "primary"
+              }
+            ],
+            "data": [
+              {
+                "c": "0",
+                "residual": -3907.7
+              },
+              {
+                "c": "0.15",
+                "residual": 3154.4
+              },
+              {
+                "c": "0.25",
+                "residual": 4704.1
+              },
+              {
+                "c": "0.50",
+                "residual": -4788.4
+              },
+              {
+                "c": "0.75",
+                "residual": 2284.1
+              },
+              {
+                "c": "1.00",
+                "residual": -3356.4
+              },
+              {
+                "c": "1.25",
+                "residual": 1911.2
+              }
+            ],
+            "caption": "The scatter is dominated by the blank's offset and shows a mild alternating pattern rather than clean noise — the two lowest standards sit high and the blank sits low, which is what a small forced-positive intercept looks like.",
+            "note": "Residuals computed from the standard averages reported in Table 1. The report quotes a larger worst-case residual of about 1.1 % of the 1.0 µg/mL signal because it fits all 21 individual readings."
+          }
+        },
+        {
+          "type": "table",
+          "caption": "Table 2 — Corrected emission (raw minus mean blank of 426.7 cps) for the diluted steel solutions",
+          "headers": [
+            "Sample",
+            "Reading 1",
+            "Reading 2",
+            "Reading 3",
+            "Average",
+            "Std. dev."
+          ],
+          "rows": [
+            [
+              "A",
+              "748995",
+              "755051",
+              "753468",
+              "752505",
+              "3141"
+            ],
+            [
+              "B",
+              "828541",
+              "828225",
+              "825265",
+              "827344",
+              "1807"
+            ],
+            [
+              "C",
+              "740898",
+              "743466",
+              "745776",
+              "743380",
+              "2440"
+            ]
+          ],
+          "align": [
+            "right",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "All three averages — roughly 743000 to 827000 cps — fall between the 0.75 and 1.00 µg/mL standards, inside the calibrated range, so the concentrations come from interpolation and not extrapolation. Replicate readings of each unknown agree to 0.2–0.4 % RSD. Replicate B ran about 10 % higher than A and C."
+        },
+        {
+          "type": "table",
+          "caption": "Table 3 — Mn in the diluted steel solutions: masses, concentrations, uncertainties (Eq. 4-27, k = 3, n = 21) and 95 % CIs (t = 2.093, 19 df)",
+          "headers": [
+            "Sample",
+            "Steel mass (g)",
+            "Mn (µg/mL)",
+            "sx (µg/mL)",
+            "95 % CI",
+            "wt % Mn"
+          ],
+          "rows": [
+            [
+              "A",
+              "0.6023",
+              "0.7808",
+              "0.0032",
+              "± 0.0066",
+              "0.8102"
+            ],
+            [
+              "B",
+              "0.6026",
+              "0.8589",
+              "0.0032",
+              "± 0.0067",
+              "0.8908"
+            ],
+            [
+              "C",
+              "0.5945",
+              "0.7713",
+              "0.0032",
+              "± 0.0066",
+              "0.8109"
+            ]
+          ],
+          "align": [
+            "right",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right"
+          ]
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "bar",
+            "title": "Weight percent manganese in each digest",
+            "yUnit": "wt % Mn",
+            "xKey": "entry",
+            "xLabel": "Three portions of the same steel, measured by ICP-OES",
+            "domain": [
+              0,
+              1
+            ],
+            "series": [
+              {
+                "key": "percent",
+                "label": "wt % Mn",
+                "role": "primary"
+              }
+            ],
+            "data": [
+              {
+                "entry": "A",
+                "percent": 0.8102
+              },
+              {
+                "entry": "B",
+                "percent": 0.8908
+              },
+              {
+                "entry": "C",
+                "percent": 0.8109
+              }
+            ],
+            "markers": [
+              {
+                "value": 0.8373,
+                "axis": "y",
+                "label": "mean 0.8373"
+              }
+            ],
+            "caption": "A and C agree within 0.1 % of their value; B is high by about 10 %. Since the same outlier appeared in Experiment 5, the cause sits in B's shared digest, not in either measurement."
+          }
+        }
+      ]
+    },
+    {
+      "id": "calculations",
+      "label": "05",
+      "title": "Calculations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Shown for replicate A; B and C were treated identically."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "ybar_A = 752505 cps",
+            "xA = (752505 - 3908) / 958742 = 0.7808 ug/mL",
+            "xB = 0.8589 ug/mL ;  xC = 0.7713 ug/mL"
+          ]
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "sx = (4848.38 / 958742) x sqrt( 1/3 + 1/21 + (752505 - 538064)^2 / (958742^2 x 3.8614) )",
+            "sx = 0.0050569 x 0.62762 = 0.00317 ug/mL",
+            "95% CI = 2.093 x 0.00317 = 0.00664 ug/mL"
+          ]
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "Original solution: 0.7808 ug/mL x 25 = 19.52 ug/mL",
+            "m(Mn) = 19.52 ug/mL x 250 mL = 4880 ug = 4.880 mg",
+            "%Mn_A = (4.880 mg / 602.3 mg) x 100 = 0.8102 %",
+            "B: 5.368 mg in 0.6026 g = 0.8908 % ;  C: 4.821 mg in 0.5945 g = 0.8109 %"
+          ]
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "mean = 0.8373 % ;  s = 0.0463 % ;  RSD = 5.53 %",
+            "percent relative range = 9.62 %",
+            "LOD = 3 sy/m = 0.0152 ug/mL ;  LOQ = 10 sy/m = 0.0506 ug/mL"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The calibration uncertainties are about 0.4 % of the concentration — much smaller than the 5.53 % spread between replicate steel samples. The replicate differences therefore cannot be blamed on the ICP measurement itself."
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "label": "06",
+      "title": "Discussion & the 2.3× Discrepancy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The calibration is excellent by any standard: R² = 0.999874, a slope known to 0.26 %, and a small positive intercept of 3908 cps (about 2.25sb, equivalent to 0.0041 µg/mL). Although the corrected blank averages zero by construction, the fit through all 21 points is not forced through it. That offset changes the calculated concentrations by only 0.004 µg/mL, which is negligible against the unknowns at about 0.8 µg/mL."
+        },
+        {
+          "type": "paragraph",
+          "text": "The mean of 0.8373 % Mn is within the range usual for carbon steels and does not look unreasonable on its own. The problem is that the same 250 mL digests were also measured in Experiment 5, which gave 0.3582 % — a factor of 2.34 lower."
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "bar",
+            "title": "The same digests, two methods",
+            "yUnit": "wt % Mn",
+            "xKey": "entry",
+            "xLabel": "ICP-OES (this experiment) against permanganate standard addition (Experiment 5)",
+            "domain": [
+              0,
+              1
+            ],
+            "series": [
+              {
+                "key": "icp",
+                "label": "ICP-OES, Experiment 6",
+                "role": "primary"
+              },
+              {
+                "key": "stdadd",
+                "label": "Standard addition, Experiment 5",
+                "role": "accent"
+              }
+            ],
+            "data": [
+              {
+                "entry": "A",
+                "icp": 0.8102,
+                "stdadd": 0.3258
+              },
+              {
+                "entry": "B",
+                "icp": 0.8908,
+                "stdadd": 0.3902
+              },
+              {
+                "entry": "C",
+                "icp": 0.8109,
+                "stdadd": 0.3585
+              }
+            ],
+            "caption": "Both methods rank B highest, so the replicates behave consistently within each method — but ICP reads about 2.3 times more manganese in every single digest. A pooled t test gives tcalc = 14.71 against ttable = 2.776 (4 df, 95 %), so this is not scatter.",
+            "note": "Experiment 5 values are this student's own results, used provisionally because the instructor's key was not available."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Because the same flasks were used, the discrepancy cannot come from losses on the filter paper, incomplete dissolution of the steel, or errors in the steel masses — all of those would affect both measurements in the same way. The two techniques must differ in what they actually measure or in how they respond to the matrix."
+        },
+        {
+          "type": "paragraph",
+          "text": "ICP measures total manganese regardless of oxidation state. Experiment 5 depends on quantitative oxidation of Mn2+ to MnO4-. In Experiment 5 the added standard behaved correctly (ΔA of 0.44–0.49 for 0.5 mg Mn, close to the 0.45 expected), so the periodate worked on the spike. But the unknown absorbances (0.17–0.21) correspond to less than half of the permanganate that the ICP result predicts. That pattern — spike oxidizes fully, sample does not — points at incomplete oxidation of the manganese in the digest rather than at a calibration error."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Residual MnO2 or organics in the digest: the brown color noted after the persulfate step is consistent with MnO2 still present, which periodate may not clear within the boiling time used.",
+            "Consumption of periodate: iron(III) or carbon species in the digest can consume periodate, leaving too little to oxidize all the manganese.",
+            "Boiling time too short in Experiment 5: differences between beakers would not cancel and would bias the results low in a way the spike cannot reveal.",
+            "The overfilled standard-addition flask for replicate B explains only a small part of the gap and only for B.",
+            "On the ICP side, matrix effects run the other way: the standards contain only HNO3 while the diluted steel contains about 90 µg/mL iron, which can shift the spectral background near 257.6 nm or change nebulization and plasma loading."
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "What cannot be excluded",
+          "text": "The standards were not matrix-matched, and no background correction or internal standard was recorded. With roughly 98 % iron in the sample, an uncorrected iron matrix effect could inflate the ICP result — so although incomplete oxidation in Experiment 5 is the more likely explanation, the ICP number cannot be defended as accurate either."
+        },
+        {
+          "type": "paragraph",
+          "text": "A second, separate issue is that the replicates differ far more than the measurement uncertainty. The three weight-percent values have RSD 5.53 %, while sx is only about 0.4 % and the three readings of each solution agree to better than 0.5 %. Replicate B is high by the same relative amount — about 10 % above A and C — in both experiments, so the source is in the shared digest: sample inhomogeneity, or a volume error in B's 250 mL flask or 10 mL pipet."
+        },
+        {
+          "type": "paragraph",
+          "text": "The 10.00 mL pipet was not calibrated, which contributes a systematic error to the 25-fold dilution — all three results would scale together — but not to the difference between replicates unless it was used inconsistently. For that reason the confidence intervals in Table 3 describe only the calibration and the replicate readings, and understate the true uncertainty of the final weight-percent values, which is better represented by the standard deviation between replicates (s = 0.0463 %)."
+        },
+        {
+          "type": "table",
+          "caption": "Table 4 — What to do next, in order of usefulness",
+          "headers": [
+            "Action",
+            "What it would settle"
+          ],
+          "rows": [
+            [
+              "Re-measure with matrix-matched standards or standard additions",
+              "Whether the iron matrix inflates the ICP result"
+            ],
+            [
+              "Measure a second Mn emission line with background correction",
+              "Whether the 257.611 nm line carries a spectral overlap"
+            ],
+            [
+              "Repeat the periodate oxidation step and confirm full permanganate color",
+              "Whether Experiment 5 was simply incomplete"
+            ],
+            [
+              "Recalibrate the 10.00 mL pipet and re-make B's flask",
+              "Whether B's 10 % offset is volumetric"
+            ],
+            [
+              "Digest a certified reference steel",
+              "Both methods at once, against a known value"
+            ]
+          ],
+          "align": [
+            "left",
+            "left"
+          ]
+        }
+      ]
+    }
+  ],
+  "takeaways": [
+    "The ICP calibration is essentially perfect (R² = 0.999874 over 21 points, slope known to 0.26 %), so the disagreement with Experiment 5 is not a calibration problem.",
+    "ICP gives 0.8373 % Mn against 0.3582 % by standard addition (tcalc = 14.71 vs ttable = 2.776); incomplete permanganate formation in Experiment 5 is the leading explanation, but an unmatched iron matrix cannot be excluded.",
+    "Between-digest RSD of 5.53 % dwarfs the 0.4 % calibration uncertainty, and replicate B is high in both experiments, so that spread comes from the digest, not the instrument."
+  ],
+  "companion": {
+    "slug": "manganese-in-steel-standard-addition",
+    "label": "Experiment 5 on the same digests",
+    "text": "The permanganate standard-addition result for these exact digests was 0.3582 % Mn, and this ICP measurement disagrees with it by a factor of 2.34. Read the two together to judge which one to trust."
+  }
+}

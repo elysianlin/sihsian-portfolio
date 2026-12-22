@@ -1,0 +1,579 @@
+{
+  "title": "Anthracene by GC-MS with an Internal Standard",
+  "course": "CHEM 250L — Analytical Chemistry",
+  "keywords": [
+    "GC-MS",
+    "Selected-ion monitoring",
+    "Internal standard",
+    "Anthracene",
+    "Benzophenone",
+    "Standard addition ratio"
+  ],
+  "abstract": "The concentration of anthracene in an unknown methanol solution was determined by gas chromatography with quadrupole mass-spectrometric detection, using benzophenone as an internal standard at a constant 100.0 µg mL-1 in every solution. Four standards containing 5.00, 12.50, 25.00 and 50.00 µg mL-1 anthracene were injected in split mode (2.0 µL, split ratio 50:1) on a 30 m TG-5MS column with helium at 1.000 mL min-1, and the oven was held at 175 °C for 0.50 min then ramped at 20 °C min-1 to 250 °C. A full scan of the most concentrated standard (m/z 50-400) identified benzophenone by its base peak at m/z 105 and anthracene by m/z 178; selected-ion monitoring then measured those two channels only. Benzophenone eluted at 3.42-3.45 min and anthracene at 4.29-4.31 min. The ratio of anthracene to benzophenone peak area rose from 0.0793 to 0.7928 across the standards and was linear: y = 0.01627x + 0.0016 with R2 = 0.9804. The unknown gave a ratio of 0.2100, corresponding to an anthracene concentration of 12.8 ± 4.0 µg mL-1 (standard uncertainty; 95 % confidence interval ± 17.0 µg mL-1, t = 4.303 for 2 degrees of freedom), a relative uncertainty of about 31 %. The result lies inside the calibrated range and was obtained by interpolation; the large interval reflects the scatter of only four single-injection standards rather than any failure of the separation.",
+  "metrics": [
+    {
+      "value": "12.8 ± 4.0",
+      "label": "µg mL-1 anthracene",
+      "note": "standard uncertainty"
+    },
+    {
+      "value": "0.9804",
+      "label": "R² of ratio curve",
+      "note": "four standards, 2 df"
+    },
+    {
+      "value": "± 17.0",
+      "label": "95 % interval",
+      "note": "µg mL-1, t = 4.303"
+    },
+    {
+      "value": "31 %",
+      "label": "Relative uncertainty",
+      "note": "about the 12.8 µg mL-1 result"
+    }
+  ],
+  "sections": [
+    {
+      "id": "introduction",
+      "label": "01",
+      "title": "Introduction & Objectives",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An unknown mixture of volatile organic compounds can be separated by gas chromatography, but a retention time alone is a weak identification: several compounds can share one. Coupling the column to a mass spectrometer fixes that problem, because the detector then records a fragmentation pattern for each peak and that pattern can be matched against a library. The same instrument can also be switched into a targeted mode where only a couple of mass-to-charge ratios are monitored, which is far more sensitive and far better suited to quantification."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quantifying an unknown in GC is complicated by the injection itself. A 2 µL syringe delivers slightly different volumes from run to run, the split valve divides that volume with some variability, and the detector response drifts. These effects multiply the whole chromatogram, so an absolute peak area is a poor measure of amount. An internal standard solves this: a known amount of a different compound is added to every standard and to the unknown, and the ratio of analyte area to internal-standard area is calibrated instead. Anything that scales both peaks equally cancels in the ratio."
+        },
+        {
+          "type": "paragraph",
+          "text": "The internal standard must be chosen with care. It has to be well separated from the analyte, absent from the original sample, chemically similar enough to behave the same way in the injector and column, and it must give its own clean signal. Benzophenone satisfies all four conditions for anthracene here, and its base peak at m/z 105 is far enough from anthracene's m/z 178 that the two can be monitored simultaneously without interference."
+        },
+        {
+          "type": "numbers",
+          "items": [
+            "Prepare four anthracene standards spanning 5.00 to 50.00 µg mL-1, each containing the same 100.0 µg mL-1 benzophenone.",
+            "Use a full scan of the most concentrated standard to identify the analytes and to locate their base peaks.",
+            "Switch to selected-ion monitoring on m/z 105 and m/z 178 and measure peak areas for the standards and the unknown.",
+            "Plot the anthracene-to-benzophenone area ratio against anthracene concentration and fit a line.",
+            "Compute the unknown concentration by interpolation and report it with a propagated uncertainty and an honest assessment of what limits it."
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "The point of the ratio",
+          "text": "The benzophenone concentration was 100.0 µg mL-1 in every solution by design. Its peak area nevertheless ranged from 5.65 × 10⁷ to 9.63 × 10⁷ - a 70 % spread. Taking a ratio cancels a proportional change, so that spread is the first thing the discussion has to explain."
+        }
+      ]
+    },
+    {
+      "id": "theory",
+      "label": "02",
+      "title": "Background & Theory",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In gas chromatography the sample is vaporized in a heated injector and swept by an inert carrier gas through a capillary column whose inner wall carries a thin film of stationary phase. In split injection only a fraction of the vapor enters the column and the rest is vented, which keeps the column from being overloaded and produces narrow bands; the split ratio of 50:1 used here means roughly one part in fifty reached the column. Once on the column, each compound spends a fraction of its time dissolved in the stationary phase, and on a non-polar 5 % phenyl polysiloxane film retention increases with boiling point and with the compound's affinity for the film. Benzophenone boils near 305 °C and anthracene near 340 °C, so benzophenone is expected to elute first - and it does, at about 3.4 min against 4.3 min."
+        },
+        {
+          "type": "paragraph",
+          "text": "The mass spectrometer is the detector. Effluent enters a high-vacuum source where a 70 eV electron beam ionizes the molecules and shatters them into fragments. A quadrupole filter made of four parallel rods transmits only ions of one mass-to-charge ratio at a time, because the radio-frequency and direct-current voltages applied to the rods define a stable trajectory for just that m/z; everything else strikes the rods and is lost. Sweeping those voltages produces a full-scan spectrum that can be compared with a library, while holding them at two fixed values produces selected-ion monitoring, where each ion is measured for a much larger fraction of the run and the signal-to-noise ratio improves accordingly."
+        },
+        {
+          "type": "paragraph",
+          "text": "Calibration with an internal standard turns the raw areas into a ratio r = A(anthracene)/A(benzophenone) and relates that ratio to anthracene concentration. Because the standard is present at the same concentration in every solution, the ratio is dimensionless and unaffected by how much sample happened to be injected. The remaining assumption - usually stated rather than tested - is that any variation in the internal standard's own response was proportional to the variation in the analyte's, which is precisely what the spread in benzophenone areas above calls into question."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "r = A(anthracene, m/z 178) / A(benzophenone, m/z 105)",
+            "r = 0.01627 c + 0.0016          (least squares, R² = 0.9804)",
+            "c = (r - 0.0016) / 0.01627       (unknown by interpolation)",
+            "s(c) = (sy / |m|) x sqrt( 1/k + 1/n + (r - rbar)^2 / (m^2 sum(c - cbar)^2) )"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "procedure",
+      "label": "03",
+      "title": "Experimental Procedure",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Safety: methanol is flammable and toxic, so solutions were prepared and handled in the fume hood with gloves and goggles, and waste went into the organic solvent container.",
+            "The mass spectrometer's source and electron multiplier operate at high voltage and vacuum; the instrument was operated only through Xcalibur and was left to cool and vent under supervision.",
+            "Every solution was filtered through a 0.22 µm nylon syringe filter into a capped amber vial, and the filter was flushed with a little of the solution first, so that particles did not reach the column or the injector."
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Stock solutions",
+              "text": "0.0625 g of anthracene was diluted to 1000 mL in methanol to give 62.5 µg mL-1, and 0.500 g of benzophenone was diluted to 1000 mL in methanol to give 500 µg mL-1. The unknown was a methanol solution already containing 100 µg mL-1 benzophenone."
+            },
+            {
+              "title": "Standards",
+              "text": "Each 25.00 mL volumetric flask received 5.00 mL of the benzophenone stock - a final 100.0 µg mL-1 in every flask - plus 2.00, 5.00, 10.00 or 20.00 mL of the anthracene stock, giving 5.00, 12.50, 25.00 and 50.00 µg mL-1. Every flask was made to the mark with methanol and mixed thoroughly."
+            },
+            {
+              "title": "Full-scan identification",
+              "text": "2.0 µL of the most concentrated standard was injected in full-scan mode from m/z 50 to 400. In Qual Browser the apex of each peak was extracted and its spectrum compared with the library; the base peak of each analyte was recorded for the SIM method."
+            },
+            {
+              "title": "Selected-ion monitoring",
+              "text": "The SIM method was set to monitor m/z 105 (window 104.50-105.50) for benzophenone and m/z 178 (177.50-178.50) for anthracene. The four standards were injected in order of increasing anthracene concentration and the unknown last, with peak detection switched on so that retention time and area were tabulated."
+            },
+            {
+              "title": "Data treatment",
+              "text": "The anthracene-to-benzophenone area ratio was calculated for every injection, plotted against concentration, and fitted by least squares. The unknown concentration came from the fitted line with its uncertainty from the calibration statistics."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Table 1 — Composition of the standards and the unknown",
+          "headers": [
+            "Solution",
+            "Anthracene stock (mL)",
+            "Anthracene (µg mL-1)",
+            "Benzophenone (µg mL-1)"
+          ],
+          "rows": [
+            [
+              "Standard 1",
+              "2.00",
+              "5.00",
+              "100.0"
+            ],
+            [
+              "Standard 2",
+              "5.00",
+              "12.50",
+              "100.0"
+            ],
+            [
+              "Standard 3",
+              "10.00",
+              "25.00",
+              "100.0"
+            ],
+            [
+              "Standard 4",
+              "20.00",
+              "50.00",
+              "100.0"
+            ],
+            [
+              "Unknown",
+              "—",
+              "to be found",
+              "100.0"
+            ]
+          ],
+          "align": [
+            "left",
+            "right",
+            "right",
+            "right"
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Table 2 — Instrument and chromatographic conditions",
+          "headers": [
+            "Parameter",
+            "Setting"
+          ],
+          "rows": [
+            [
+              "Instrument",
+              "Thermo TRACE 1300 GC with ISQ single-quadrupole MS, electron impact"
+            ],
+            [
+              "Column",
+              "TG-5MS fused silica, 30 m × 0.25 mm, 0.25 µm 5 % phenyl polysiloxane"
+            ],
+            [
+              "Carrier gas",
+              "Helium, 1.000 mL min-1 constant flow"
+            ],
+            [
+              "Injection",
+              "2.0 µL, split mode, split ratio 50:1, injector 300 °C"
+            ],
+            [
+              "Split and purge flows",
+              "50.0 mL min-1 split, 5.0 mL min-1 septum purge"
+            ],
+            [
+              "Oven program",
+              "175 °C for 0.50 min, 20 °C min-1 to 250 °C, hold 1.25 min"
+            ],
+            [
+              "Transfer line / ion source",
+              "250 °C / 235 °C"
+            ],
+            [
+              "Full scan",
+              "m/z 50-400, 0.2 s dwell, acquisition from 1.20 min"
+            ],
+            [
+              "SIM channels",
+              "m/z 105 (104.50-105.50), m/z 178 (177.50-178.50)"
+            ]
+          ],
+          "align": [
+            "left",
+            "left"
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "A short oven, on purpose",
+          "text": "The whole separation finishes inside about five minutes: a 0.50 min hold at 175 °C, a 20 °C min-1 ramp, and a 1.25 min hold at 250 °C. That is fast enough that retention times have to be reproducible to a hundredth of a minute - which is why the shifts between full scan and SIM discussed below are worth noting rather than dismissing."
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "label": "04",
+      "title": "Results",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Table 3 — Peak areas and area ratios measured in SIM mode (m/z 178 for anthracene, m/z 105 for benzophenone)",
+          "headers": [
+            "Sample",
+            "Anthracene (µg mL-1)",
+            "Anthracene area",
+            "Benzophenone area",
+            "Area ratio"
+          ],
+          "rows": [
+            [
+              "Standard 1",
+              "5.00",
+              "5 868 748",
+              "73 985 294",
+              "0.07932"
+            ],
+            [
+              "Standard 2",
+              "12.50",
+              "12 148 765",
+              "73 037 859",
+              "0.1663"
+            ],
+            [
+              "Standard 3",
+              "25.00",
+              "26 702 982",
+              "56 468 646",
+              "0.4729"
+            ],
+            [
+              "Standard 4",
+              "50.00",
+              "47 731 485",
+              "60 206 609",
+              "0.7928"
+            ],
+            [
+              "Unknown",
+              "12.8 (found)",
+              "20 225 758",
+              "96 333 270",
+              "0.2100"
+            ]
+          ],
+          "align": [
+            "left",
+            "right",
+            "right",
+            "right",
+            "right"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Benzophenone eluted between 3.42 and 3.45 min and anthracene between 4.29 and 4.31 min, well enough separated that the two SIM windows never overlapped. The anthracene area grows by a factor of about eight across the standards, but the benzophenone area wanders by about 70 % even though its concentration was fixed - the single most important observation in this data set. The ratio still rises smoothly, from 0.0793 to 0.7928, and the least-squares line is y = 0.01627x + 0.0016 with R2 = 0.9804."
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "line",
+            "title": "Internal-standard calibration for anthracene",
+            "yUnit": "area ratio, anthracene / benzophenone",
+            "xKey": "c",
+            "xType": "number",
+            "xLabel": "Anthracene concentration, µg mL-1",
+            "domain": [
+              0,
+              55
+            ],
+            "series": [
+              {
+                "key": "ratio",
+                "label": "Measured ratio",
+                "role": "primary"
+              },
+              {
+                "key": "fit",
+                "label": "y = 0.01627x + 0.0016 (R² = 0.9804)",
+                "role": "accent",
+                "dashed": true
+              }
+            ],
+            "data": [
+              {
+                "c": 5,
+                "ratio": 0.07932,
+                "fit": 0.083
+              },
+              {
+                "c": 12.5,
+                "ratio": 0.1663,
+                "fit": 0.205
+              },
+              {
+                "c": 25,
+                "ratio": 0.4729,
+                "fit": 0.4084
+              },
+              {
+                "c": 50,
+                "ratio": 0.7928,
+                "fit": 0.8151
+              }
+            ],
+            "markers": [
+              {
+                "value": 12.8,
+                "axis": "x",
+                "label": "unknown at 12.8 µg mL-1"
+              },
+              {
+                "value": 0.21,
+                "axis": "y",
+                "label": "ratio 0.2100"
+              }
+            ],
+            "caption": "The 12.50 µg mL-1 standard sits far below the line (ratio 0.1663 against a fitted 0.2050) while the 25.00 µg mL-1 standard sits well above it. Those two residuals carry most of the calibration's uncertainty, and the unknown happens to fall right beside the lower one."
+          }
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "bar",
+            "title": "Benzophenone peak area at a constant 100.0 µg mL-1",
+            "yUnit": "peak area (counts)",
+            "xKey": "sample",
+            "xLabel": "Internal standard concentration was identical in every vial",
+            "series": [
+              {
+                "key": "area",
+                "label": "Benzophenone area",
+                "role": "secondary"
+              }
+            ],
+            "data": [
+              {
+                "sample": "Standard 1",
+                "area": 73985294
+              },
+              {
+                "sample": "Standard 2",
+                "area": 73037859
+              },
+              {
+                "sample": "Standard 3",
+                "area": 56468646
+              },
+              {
+                "sample": "Standard 4",
+                "area": 60206609
+              },
+              {
+                "sample": "Unknown",
+                "area": 96333270
+              }
+            ],
+            "caption": "A reagent at fixed concentration cannot produce a 70 % change in area unless something else changed: injection volume, the split, vaporization in the injector, or detector response. An internal standard corrects a variation that scales both peaks equally - it cannot correct one that affects only its own peak."
+          }
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "bar",
+            "title": "Retention times of the four library-identified compounds",
+            "yUnit": "retention time (min, full scan)",
+            "xKey": "compound",
+            "xLabel": "Library match of the unknown's full-scan chromatogram",
+            "series": [
+              {
+                "key": "rt",
+                "label": "Retention time",
+                "role": "accent"
+              }
+            ],
+            "data": [
+              {
+                "compound": "Benzophenone",
+                "rt": 3.37
+              },
+              {
+                "compound": "Acetaminophen",
+                "rt": 3.52
+              },
+              {
+                "compound": "Anthracene",
+                "rt": 4.27
+              },
+              {
+                "compound": "Caffeine",
+                "rt": 4.42
+              }
+            ],
+            "caption": "The full scan of the unknown showed four compounds. Only benzophenone (base peak m/z 105) and anthracene (base peak m/z 178) were confirmed against standards; acetaminophen and caffeine rest on the library search alone, which is an identification, not a confirmation."
+          }
+        },
+        {
+          "type": "callout",
+          "label": "Injection order worked in the method's favour",
+          "text": "The standards were run low to high with the unknown last. That means the unknown's very high benzophenone area cannot be a carry-over from a more concentrated anthracene standard, which is a small piece of good design worth noting."
+        }
+      ]
+    },
+    {
+      "id": "calculations",
+      "label": "05",
+      "title": "Calculations",
+      "blocks": [
+        {
+          "type": "formula",
+          "lines": [
+            "r(unknown) = 20 225 758 / 96 333 270 = 0.2100",
+            "r = 0.01627 c + 0.0016",
+            "c = (0.2100 - 0.0016) / 0.01627 = 12.81 ≈ 12.8 µg mL-1",
+            "s(c) = (0.0555 / 0.01627) x sqrt( 1/3 + 1/4 + (0.2100 - 0.3776)^2 / (0.01627^2 x 1 189.06) )",
+            "s(c) ≈ 4.0 µg mL-1  (standard uncertainty)",
+            "95 % CI = t s(c) = 4.303 x 4.0 = 17.2 ≈ ± 17.0 µg mL-1",
+            "relative uncertainty = 4.0 / 12.8 = 0.31, i.e. about 31 %"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The two uncertainty figures that appear in the report are the same result expressed two ways and should not be read as a contradiction. The ± 4.0 µg mL-1 is the standard uncertainty of the interpolated concentration; multiplying it by t = 4.303 for n - 2 = 2 degrees of freedom gives the 95 % confidence interval of ± 17.0 µg mL-1. Quoting the second number makes clear how little the four standards actually constrain the answer, because t falls steeply as degrees of freedom are added - from 4.303 at 2 df to 2.776 at 4 df and 2.201 at 12 df."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "slope uncertainty: 0.00163 / 0.01627 = 10.0 % relative",
+            "intercept: 0.0016 ± 0.0467  (indistinguishable from zero at 95 %)",
+            "calibrated range: 5.00 - 50.00 µg mL-1  ->  unknown interpolated inside it",
+            "standard 2 residual: 0.1663 - 0.2050 = -0.0387",
+            "standard 3 residual: 0.4729 - 0.4084 = +0.0645"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The intercept deserves a sentence of its own. Its uncertainty, 0.0467, is larger than the value itself, so the line cannot be distinguished from one passing through the origin. That is chemically reasonable - with an internal-standard ratio, zero anthracene should give zero ratio once the blank is correctly zeroed - but the fit was left exactly as computed rather than forced through zero, because forcing it would hide how little the data constrain the intercept."
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "label": "06",
+      "title": "Discussion & Error Analysis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The line describes the standards well enough for R2 to look convincing at 0.9804, but R2 is a poor defence on its own. With four standards there are only two degrees of freedom, so any single point has a large influence on the fitted slope and intercept. Two of the four residuals are conspicuous - the 12.50 µg mL-1 standard sits 0.0387 below the line and the 25.00 µg mL-1 standard 0.0645 above it - and they pull in opposite directions, which is why the uncertainty of the interpolated unknown is 31 % even though the ratio itself looks well behaved. Because 12.8 µg mL-1 falls inside the 5.00-50.00 µg mL-1 range of the standards, the value is an interpolation and not an extrapolation, which is the main thing the design got right."
+        },
+        {
+          "type": "paragraph",
+          "text": "The internal standard was supposed to absorb injection variability, and it partly did: the ratios are far smoother than the raw anthracene areas. But the benzophenone peak area varied from 5.65 × 10⁷ to 9.63 × 10⁷ across solutions that all contained 100.0 µg mL-1. Dividing by that area cancels a variation only if the variation is proportional - in other words, if a small injection shrinks both peaks by the same fraction. A 70 % spread is larger than ordinary syringe repeatability and suggests something else was involved: incomplete vaporization in the injector, variation in the split flow, or drift in detector response over the run. The unknown, injected last, also has the highest benzophenone area of all, so a downward drift during the sequence would show up in the result as a low ratio and therefore a low concentration estimate."
+        },
+        {
+          "type": "paragraph",
+          "text": "Retention times shifted slightly between the full-scan identification and the SIM quantification: benzophenone appeared between 3.37 and 3.45 min and anthracene between 4.27 and 4.31 min. The shifts are small and did not prevent either identification or quantification, but they are a reminder that retention time is a weak identifier on its own - the mass spectrum is what actually supports the assignment, and here it supports only two of the four compounds found. Acetaminophen and caffeine were identified from the library alone, with no standard injected in the same run to confirm their retention times, so they should be reported as library identifications rather than confirmed compounds."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Calibration statistics: four standards and two degrees of freedom make each point disproportionately influential; the slope's relative uncertainty of 10 % is carried straight into the answer.",
+            "Internal-standard response: a 70 % spread in benzophenone area at constant concentration means the ratio's assumed proportionality was not fully upheld, and the correction is therefore partial.",
+            "No replicate injections: every solution was injected once, so injection precision and instrument repeatability never entered the uncertainty budget at all.",
+            "Sequential drift: the standards were run in order and the unknown last, so any time-dependent change in response is confounded with sample identity.",
+            "Identification limits: acetaminophen and caffeine rest on library matching only, with no retention-time confirmation from standards.",
+            "Split injection: at 50:1 only about one fiftieth of the vapor reached the column, so a small change in split flow becomes a large change in the amount actually analysed."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Table 4 — What would actually shrink the ± 17.0 µg mL-1 interval",
+          "headers": [
+            "Change",
+            "What it fixes",
+            "Expected effect"
+          ],
+          "rows": [
+            [
+              "Inject every solution in triplicate",
+              "No precision estimate at all",
+              "df rise from 2 and t drops toward 2.2"
+            ],
+            [
+              "Add standards at 10.0 and 15.0 µg mL-1",
+              "The unknown sits between two poor points",
+              "Interpolate where the sample really is"
+            ],
+            [
+              "Randomise or bracket injection order",
+              "Sequential drift confounded with identity",
+              "Separates drift from sample response"
+            ],
+            [
+              "Check injector temperature and split stability",
+              "70 % spread in internal-standard area",
+              "Less of the correction left to do"
+            ],
+            [
+              "Use a deuterated anthracene standard",
+              "Chemically dissimilar internal standard",
+              "Truer ratio, closer elution behaviour"
+            ],
+            [
+              "Inject acetaminophen and caffeine standards",
+              "Library-only identifications",
+              "Retention-time confirmation for all four"
+            ]
+          ],
+          "align": [
+            "left",
+            "left",
+            "left"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If the experiment were repeated, the two changes worth making first are replicate injections and two extra standards in the 10-20 µg mL-1 region. Neither requires new chemicals or a longer method; both attack the two numbers that dominate the uncertainty, namely the degrees of freedom in the fit and the poor description of the range where the unknown actually sits. A deuterated anthracene standard would be a more fundamental improvement, since a standard that is nearly identical to the analyte tracks its behaviour in the injector far more faithfully than benzophenone does."
+        },
+        {
+          "type": "callout",
+          "label": "What the experiment does establish",
+          "text": "GC-MS with benzophenone as internal standard identified four compounds in an unknown mixture and quantified anthracene at 12.8 µg mL-1, inside the calibrated range. The separation, the SIM channels and the ratio approach all worked; the ± 17.0 µg mL-1 95 % interval is a statement about how few measurements stand behind the number, not about whether the method is sound."
+        }
+      ]
+    }
+  ],
+  "takeaways": [
+    "Full-scan GC-MS identified four compounds in the unknown; SIM on m/z 178 and m/z 105 then quantified anthracene against a constant 100.0 µg mL-1 benzophenone internal standard.",
+    "The ratio calibration, y = 0.01627x + 0.0016 with R² = 0.9804, gives 12.8 ± 4.0 µg mL-1 anthracene — a 95 % interval of ± 17.0 µg mL-1 from only two degrees of freedom.",
+    "Benzophenone peak area varied by 70 % at fixed concentration, so the internal-standard correction was only partial; replicate injections and more standards near 12 µg mL-1 are the fixes that matter."
+  ]
+}

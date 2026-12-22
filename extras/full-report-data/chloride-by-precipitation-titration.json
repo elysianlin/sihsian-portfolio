@@ -1,0 +1,698 @@
+{
+  "title": "Chloride by Precipitation Titration",
+  "course": "CHEM 220L — Quantitative Analysis",
+  "keywords": [
+    "Precipitation titration",
+    "Silver nitrate",
+    "Dichlorofluorescein",
+    "Volumetric calibration",
+    "Buoyancy correction"
+  ],
+  "abstract": "The mass percent of chloride in an impure solid (Unknown #340) was determined by precipitation titration with silver nitrate, using dichlorofluorescein as an adsorption indicator and dextrin to keep the AgCl colloidal. The 250 mL volumetric flask was first calibrated by weighing water at 20.0 °C; its true volume was 249.7696 mL, 0.23 mL below nominal and inside the 0.25 mL repeat limit. A standard AgNO3 solution was prepared directly from 2.1593 g of dried silver nitrate, buoyancy corrected to 2.159527 g, giving 0.0509 M in the calibrated flask. Three careful titrations of about 0.125 g portions gave 60.18 %, 60.41 % and 60.25 % Cl-, with a mean of 60.28 %, a standard deviation of 0.12 % and a relative standard deviation of 0.20 %; the 95 % confidence interval of the mean is ± 0.30 %. The mean is 99.4 % of the chloride mass fraction of pure NaCl (60.66 %), consistent with a sample that is mostly NaCl. Buoyancy and flask-volume corrections were applied; no buret correction was applied, and the first careful titration was recorded as slightly overshot.",
+  "metrics": [
+    {
+      "value": "60.28 %",
+      "label": "Mean chloride",
+      "note": "n = 3 careful titrations"
+    },
+    {
+      "value": "0.12 %",
+      "label": "Standard deviation",
+      "note": "1s, two degrees of freedom"
+    },
+    {
+      "value": "0.20 %",
+      "label": "Relative standard deviation",
+      "note": "%RSD"
+    },
+    {
+      "value": "99.4 %",
+      "label": "Of pure NaCl",
+      "note": "60.66 % theoretical"
+    }
+  ],
+  "sections": [
+    {
+      "id": "introduction",
+      "label": "01",
+      "title": "Introduction & Objectives",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Precipitation titrations determine an analyte by adding a reagent that forms an insoluble compound with it. The most common application is the titration of halides with a standard solution of silver nitrate. For chloride the reaction is quantitative because Ksp for AgCl is so small, and it is fast, so the amount of chloride follows directly from the volume of AgNO3 of known concentration needed to reach equivalence, where n(Ag+) = n(Cl-)."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "Ag+(aq) + Cl-(aq) -> AgCl(s)    Ksp = 1.8 x 10^-10",
+            "At equivalence:  [Ag+] = [Cl-] = sqrt(Ksp) = 1.34 x 10^-5 M   (pAg 4.87)",
+            "n(Cl-) = c(AgNO3) x (V(final) - V(initial))"
+          ]
+        },
+        {
+          "type": "numbers",
+          "items": [
+            "Calibrate a 250 mL volumetric flask by weighing water, and use the true volume in every calculation.",
+            "Prepare approximately 0.05 M AgNO3 directly from dried primary-standard silver nitrate.",
+            "Run one sacrificial titration to find the approximate end point, then three careful titrations.",
+            "Correct all masses for air buoyancy and calculate mass percent chloride for each replicate.",
+            "Report the mean, standard deviation, %RSD and a 95 % confidence interval, and compare the result with pure NaCl."
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "Why the flask gets weighed",
+          "text": "A volumetric flask is marked 250 mL, but the mark is only held to a tolerance. Since the AgNO3 concentration is a mass of solid divided by the flask volume, any error in that volume is transferred one-for-one into every titration result — and it will never show up in the replicate precision."
+        }
+      ]
+    },
+    {
+      "id": "background",
+      "label": "02",
+      "title": "Background & Theory",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Before equivalence the free chloride concentration is set by the unreacted chloride, and after equivalence the silver ion concentration is set by the excess titrant. At the equivalence point the two are equal. In the region of the equivalence point pAg changes by several units for a very small volume of titrant, which is why any signal that responds to [Ag+] can mark the end point."
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "line",
+            "title": "Calculated titration curve for trial 2",
+            "yUnit": "pAg",
+            "xKey": "v",
+            "xType": "number",
+            "xLabel": "Volume of 0.0509 M AgNO3 added, mL — 100 mL of the trial 2 solution",
+            "domain": [
+              2.5,
+              8.5
+            ],
+            "series": [
+              {
+                "key": "pag",
+                "label": "Calculated pAg",
+                "role": "primary"
+              }
+            ],
+            "data": [
+              {
+                "v": 0,
+                "pag": 8.07
+              },
+              {
+                "v": 10,
+                "pag": 7.91
+              },
+              {
+                "v": 20,
+                "pag": 7.71
+              },
+              {
+                "v": 30,
+                "pag": 7.41
+              },
+              {
+                "v": 38,
+                "pag": 6.9
+              },
+              {
+                "v": 40,
+                "pag": 6.59
+              },
+              {
+                "v": 41,
+                "pag": 6.26
+              },
+              {
+                "v": 41.5,
+                "pag": 5.9
+              },
+              {
+                "v": 41.8,
+                "pag": 5.31
+              },
+              {
+                "v": 41.9,
+                "pag": 4.87
+              },
+              {
+                "v": 42,
+                "pag": 4.45
+              },
+              {
+                "v": 42.2,
+                "pag": 3.97
+              },
+              {
+                "v": 42.5,
+                "pag": 3.67
+              },
+              {
+                "v": 43,
+                "pag": 3.41
+              },
+              {
+                "v": 44,
+                "pag": 3.13
+              },
+              {
+                "v": 45,
+                "pag": 2.96
+              }
+            ],
+            "markers": [
+              {
+                "value": 41.9,
+                "axis": "x",
+                "label": "equivalence 41.9 mL"
+              }
+            ],
+            "caption": "Almost five pAg units fall inside half a millilitre of titrant. That steepness is what makes an adsorption indicator viable — even a crude visual end point lands close to equivalence.",
+            "note": "Calculated from Ksp, not measured. One drop (about 0.04 mL) of overshoot moves pAg by roughly 1.5 units here."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The end point is found with the adsorption indicator dichlorofluorescein, an organic anion. Before equivalence the AgCl particles carry a primary adsorbed layer of chloride and are negatively charged, so the anionic indicator is repelled and stays in solution, which is why the flask glows a fluorescent yellow-green as soon as the indicator and dextrin go in. Past the equivalence point the particles adsorb the excess silver ion and become positively charged; the negatively charged indicator is then attracted into the counter-ion layer around the precipitate, the whole suspension flushes pink, and it ends up looking like a strawberry milkshake."
+        },
+        {
+          "type": "paragraph",
+          "text": "The change is a surface effect, so a large surface area is needed. Dextrin, a low-molecular-weight carbohydrate, is added to stabilize the colloid and prevent the AgCl from coagulating into a few large particles with too little surface between them. AgCl is also sensitive to light and decomposes photochemically, more so in the presence of the indicator, so the titrations were kept out of direct sunlight."
+        },
+        {
+          "type": "callout",
+          "label": "The color is on the solid, not in the solution",
+          "text": "Because the indicator adsorbs onto the precipitate, what changes color is the cloudy AgCl itself. That is also why the amount of solid surface matters, and why an over-coagulated titration can run past equivalence before any pink appears. Operationally this is the easiest end point in the course to spot: the flask goes from a luminous fluorescent yellow to an opaque milkshake pink, and the colour does not disappear when the flask is swirled."
+        }
+      ]
+    },
+    {
+      "id": "procedure",
+      "label": "03",
+      "title": "Experimental Procedure",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Safety: the SDS for silver nitrate, silver chloride, dextrin and dichlorofluorescein were read. Silver nitrate stains skin and is an oxidizer and corrosive, so goggles and gloves were worn. All silver-containing waste went into the silver waste container in the fume hood."
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Flask calibration",
+              "text": "The 250 mL flask was cleaned and dried completely upside down on a ring stand, weighed on a top-loading balance, filled to the mark with purified water at 20.0 °C and weighed again. Filling and weighing were repeated for three trials without reweighing the empty flask. Water mass was converted to volume with 0.9982063 g/mL (Harris Table 2-7)."
+            },
+            {
+              "title": "Direct standard",
+              "text": "About 2.1 g of AgNO3 was dried at 110 °C for not longer than 1 h and cooled in a desiccator, since longer heating decomposes it. The weighing bottle was weighed to 0.1 mg, as much solid as possible transferred through a funnel, and the bottle reweighed; the mass by difference was buoyancy corrected with rho = 4.35 g/mL."
+            },
+            {
+              "title": "Dissolving and diluting",
+              "text": "The funnel was rinsed thoroughly into the flask, about 150 mL of purified water added, and the flask swirled until the solid dissolved. The solution was diluted to the mark, covered with parafilm, inverted several times, transferred to a labeled amber bottle and stored in the dark."
+            },
+            {
+              "title": "Sample preparation",
+              "text": "About 0.5 g of unknown #340 was dried at 110 °C for about 1 h and cooled in a desiccator. Four portions of about 0.125 g were weighed to 0.1 mg into 250 mL Erlenmeyer flasks, dissolved in 100 mL of purified water, and buoyancy corrected with rho = 2.17 g/mL."
+            },
+            {
+              "title": "Indicator and colloid",
+              "text": "About 0.1 g of dextrin was added slowly, because it is a fine powder that clumps, followed by 5 drops of dichlorofluorescein. The flasks were kept out of direct sunlight throughout. At this stage the suspension is a bright fluorescent yellow, and it stays that way for the whole titration until the very end."
+            },
+            {
+              "title": "Titration",
+              "text": "The first portion was titrated quickly to find the approximate end point (sacrificial titration). The other three were titrated carefully, swirling continuously and slowing near the end, stopping at the first permanent pink that survived swirling — the yellow suspension suddenly turns over to an opaque strawberry-milkshake pink that does not swirl away. Initial and final buret readings were recorded for each."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "m(corr) = m(obs) x (1 - rho_air/rho_std) / (1 - rho_air/rho_sample)",
+            "rho_air = 0.001 g/mL    rho_std = 8.0 g/mL",
+            "rho(AgNO3) = 4.35 g/mL    rho(sample) = 2.17 g/mL",
+            "c(AgNO3) = (m_corr / 169.87 g/mol) / V_flask"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "label": "04",
+      "title": "Results",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The three flask volumes agree to a standard deviation of 0.028 mL. Their average, 249.7696 mL, is 0.23 mL below the nominal 250 mL — inside the 0.25 mL limit, so the calibration did not have to be repeated, and the calibrated volume was used in every later calculation."
+        },
+        {
+          "type": "table",
+          "caption": "Table 1 — Calibration of the 250 mL volumetric flask at 20.0 °C (1/rho = 1.001797 mL/g)",
+          "headers": [
+            "Trial",
+            "Dry flask (g)",
+            "Flask + water (g)",
+            "Water (g)",
+            "1/rho (mL/g)",
+            "Volume (mL)"
+          ],
+          "rows": [
+            [
+              "1",
+              "100.1771",
+              "349.5164",
+              "249.3389",
+              "1.001797",
+              "249.7869"
+            ],
+            [
+              "2",
+              "100.1771",
+              "349.4658",
+              "249.2889",
+              "1.001797",
+              "249.7369"
+            ],
+            [
+              "3",
+              "100.1771",
+              "349.5138",
+              "249.3369",
+              "1.001797",
+              "249.7849"
+            ],
+            [
+              "Average",
+              "",
+              "",
+              "",
+              "",
+              "249.7696"
+            ]
+          ],
+          "align": [
+            "left",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right"
+          ]
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "bar",
+            "title": "Calibrated flask volume, three weighings",
+            "yUnit": "volume, mL",
+            "xKey": "trial",
+            "xLabel": "Vertical scale expanded — the three trials differ by only 0.05 mL",
+            "domain": [
+              249.7,
+              249.81
+            ],
+            "series": [
+              {
+                "key": "volume",
+                "label": "Volume from water mass",
+                "role": "primary"
+              }
+            ],
+            "data": [
+              {
+                "trial": "Trial 1",
+                "volume": 249.7869
+              },
+              {
+                "trial": "Trial 2",
+                "volume": 249.7369
+              },
+              {
+                "trial": "Trial 3",
+                "volume": 249.7849
+              }
+            ],
+            "markers": [
+              {
+                "value": 249.7696,
+                "axis": "y",
+                "label": "mean 249.7696"
+              }
+            ],
+            "caption": "Standard deviation 0.028 mL on a 250 mL flask — 0.011 % relative, which is why the flask contributes so little to the total uncertainty."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The weighing bottle with the dried AgNO3 had a mass of 19.9481 g and the empty bottle 17.7888 g, so the observed mass was 2.1593 g. The buoyancy correction raises it to 2.159527 g, or 0.0127128 mol. Divided by the calibrated 249.7696 mL that gives 0.0509 M."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "m(AgNO3) = 19.9481 - 17.7888 = 2.1593 g  ->  corrected 2.159527 g",
+            "n = 2.159527 / 169.87 = 0.0127128 mol",
+            "c = 0.0127128 mol / (249.7696 x 10^-3 L) = 0.050898 M = 0.0509 M"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The sacrificial titration of 0.1254 g required 41.65 mL. The three careful titrations used 41.90 to 42.14 mL, consuming 0.00213 to 0.00215 mol of chloride each."
+        },
+        {
+          "type": "table",
+          "caption": "Table 2 — Titration of unknown #340 with 0.0509 M AgNO3. Sample masses buoyancy corrected (rho = 2.17 g/mL)",
+          "headers": [
+            "Trial",
+            "Mass (g)",
+            "Corr. mass (g)",
+            "Initial (mL)",
+            "Final (mL)",
+            "AgNO3 (mL)",
+            "n Cl- (mol)",
+            "Cl- (%)"
+          ],
+          "rows": [
+            [
+              "1",
+              "0.1263",
+              "0.126342",
+              "0.21",
+              "42.35",
+              "42.14",
+              "0.002145",
+              "60.1816"
+            ],
+            [
+              "2",
+              "0.1251",
+              "0.125142",
+              "0.10",
+              "42.00",
+              "41.90",
+              "0.002133",
+              "60.4129"
+            ],
+            [
+              "3",
+              "0.1255",
+              "0.125542",
+              "0.40",
+              "42.32",
+              "41.92",
+              "0.002134",
+              "60.2491"
+            ]
+          ],
+          "align": [
+            "left",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right"
+          ]
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "bar",
+            "title": "Mass percent chloride in each replicate",
+            "yUnit": "weight percent chloride",
+            "xKey": "trial",
+            "xLabel": "Unknown #340, three careful titrations",
+            "domain": [
+              60.05,
+              60.55
+            ],
+            "series": [
+              {
+                "key": "percent",
+                "label": "% Cl-",
+                "role": "primary"
+              }
+            ],
+            "data": [
+              {
+                "trial": "Trial 1",
+                "percent": 60.1816
+              },
+              {
+                "trial": "Trial 2",
+                "percent": 60.4129
+              },
+              {
+                "trial": "Trial 3",
+                "percent": 60.2491
+              }
+            ],
+            "markers": [
+              {
+                "value": 60.2812,
+                "axis": "y",
+                "label": "mean 60.28"
+              },
+              {
+                "value": 60.4012,
+                "axis": "y",
+                "label": "+1s 60.40"
+              },
+              {
+                "value": 60.1612,
+                "axis": "y",
+                "label": "-1s 60.16"
+              }
+            ],
+            "caption": "Trial 1 gave the lowest chloride content even though its end point was recorded as slightly overshot. An overshoot adds titrant, so it should push a result high, not low."
+          }
+        },
+        {
+          "type": "table",
+          "caption": "Table 3 — Results in the format required by the lab manual",
+          "headers": [
+            "Analyte",
+            "1",
+            "2",
+            "3",
+            "Average",
+            "s / %RSD"
+          ],
+          "rows": [
+            [
+              "AgNO3 concentration (M)",
+              "",
+              "",
+              "",
+              "0.0509",
+              "—"
+            ],
+            [
+              "Cl- in unknown (mass %)",
+              "60.1816",
+              "60.4129",
+              "60.2491",
+              "60.2812",
+              "0.12 / 0.20"
+            ]
+          ],
+          "align": [
+            "left",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calculations",
+      "label": "05",
+      "title": "Calculations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Shown for trial 2; the other two were treated identically."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "V(AgNO3) = 42.00 - 0.10 = 41.90 mL",
+            "n(Cl-) = 0.050898 mol/L x 0.04190 L = 2.1328 x 10^-3 mol",
+            "m(Cl-) = 2.1328 x 10^-3 mol x 35.45 g/mol = 0.075602 g",
+            "% Cl- = (0.075602 / 0.125142) x 100 = 60.4129 %"
+          ]
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "mean = (60.1816 + 60.4129 + 60.2491) / 3 = 60.2812 %",
+            "s = 0.1158 %  (reported as 0.12)",
+            "%RSD = (0.1158 / 60.2812) x 100 = 0.19 %  (reported as 0.20)",
+            "95% CI = t s / sqrt(n) = 4.303 x 0.1158 / 1.732 = +/- 0.288 %  -> +/- 0.30 %"
+          ]
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "Pure NaCl reference:  35.45 / 58.44 = 60.66 %",
+            "Ratio:  60.2812 / 60.66 = 0.9938  -> the mean is 99.4 % of pure NaCl"
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "The reference is not an answer",
+          "text": "60.66 % is the chloride content of pure NaCl, and the result sits 0.4 % below it. That is consistent with a sample that is mostly NaCl, but it is only an illustration — the titration measures total chloride and cannot say which chloride salts are present. A mixture of NaCl and KCl would land at the same number."
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "label": "06",
+      "title": "Discussion & Error Analysis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The three replicates agree to a relative standard deviation of 0.20 %, with s = 0.12 % and a 95 % confidence interval on the mean of 60.28 % ± 0.30 % (t = 4.303, 2 df). That is about what a precipitation titration with a visual end point should deliver: the end point can be located to roughly one drop, about 0.04 mL, which is 0.1 % of the 42 mL used."
+        },
+        {
+          "type": "paragraph",
+          "text": "The interesting part is that the estimated measurement uncertainty does not account for the observed spread. Summed in quadrature, the recognised sources come to about 0.10 %, roughly half of the observed 0.20 %. The replicate scatter is therefore not fully explained by the balance, the buret and the flask — something else varies between the three samples."
+        },
+        {
+          "type": "table",
+          "caption": "Table 4 — Estimated sources of random uncertainty for a single titration (trial 2 values; reading errors assumed as noted)",
+          "headers": [
+            "Source",
+            "Relative uncertainty (%)"
+          ],
+          "rows": [
+            [
+              "Volumetric flask volume (SD of 3 weighings)",
+              "0.011"
+            ],
+            [
+              "Mass of AgNO3 (two readings, ± 0.1 mg each)",
+              "0.006"
+            ],
+            [
+              "Mass of sample (one reading, ± 0.1 mg)",
+              "0.080"
+            ],
+            [
+              "Buret (two readings, ± 0.01 mL each)",
+              "0.034"
+            ],
+            [
+              "End point (one half drop, about 0.02 mL)",
+              "0.048"
+            ],
+            [
+              "Combined, root sum of squares",
+              "0.10"
+            ],
+            [
+              "Observed RSD of the three replicates",
+              "0.20"
+            ]
+          ],
+          "align": [
+            "left",
+            "right"
+          ]
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "bar",
+            "title": "The budget does not close",
+            "yUnit": "relative uncertainty, %",
+            "xKey": "source",
+            "xLabel": "Estimated individual contributions against the observed scatter",
+            "domain": [
+              0,
+              0.24
+            ],
+            "series": [
+              {
+                "key": "size",
+                "label": "Relative uncertainty",
+                "role": "accent"
+              }
+            ],
+            "data": [
+              {
+                "source": "AgNO3 mass",
+                "size": 0.006
+              },
+              {
+                "source": "Flask volume",
+                "size": 0.011
+              },
+              {
+                "source": "Buret reading",
+                "size": 0.034
+              },
+              {
+                "source": "End point",
+                "size": 0.048
+              },
+              {
+                "source": "Sample mass",
+                "size": 0.08
+              },
+              {
+                "source": "Combined",
+                "size": 0.1
+              }
+            ],
+            "markers": [
+              {
+                "value": 0.2,
+                "axis": "y",
+                "label": "observed RSD 0.20"
+              }
+            ],
+            "caption": "Sample mass dominates the budget, and the combined estimate still reaches only half of the observed 0.20 %. The missing half has to come from the end point, from differences between the samples, or from moisture taken up during weighing."
+          }
+        },
+        {
+          "type": "callout",
+          "label": "Anomaly: the overshot titration that came out low",
+          "text": "The notebook for trial 1 says the end point was \"a little bit too pink\" — that is, slightly overshot. An overshoot adds titrant and should make that trial read high. Trial 1 instead gave the lowest result, 60.18 % against 60.41 and 60.25 %. The overshoot therefore cannot explain the difference between trials, and if anything the true value for trial 1 would be even lower. Inhomogeneity of the solid, loss during transfer, or a misread buret cannot be separated from the data recorded."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "No buret correction. The manual requires one, but the buret was not calibrated here. A correction of the size found in Experiment 2, up to ± 0.06 mL, would change the volume by up to 0.14 % and the result by up to ± 0.09 percentage points — the same size as the standard deviation, so this is a real systematic gap.",
+            "Dextrin about ten times the specified amount. The recorded masses were 1.004, 0.999, 1.000 and 1.003 g against the 0.1 g in the manual. The manual states that the exact mass is not critical, so the end point should be unaffected, but it is worth recording as a deviation.",
+            "A single standard solution. Every titration used the same AgNO3, so any error in its concentration — purity of the solid, transfer, flask volume, temperature — shifts all replicates equally and is invisible in the standard deviation. The flask calibration rested on a single temperature of 20.0 °C, though the density of water changes by only about 0.02 % per °C.",
+            "Light and observer judgment. AgCl darkens in light and the pink can fade or appear early if the flasks are exposed. The solutions were kept out of direct sunlight, but the color was judged by eye and varies between observers."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The corrections that were applied are small but not zero. Calibrating the flask changes the volume, and so the AgNO3 concentration, by 0.09 %. The buoyancy correction raises the mass of AgNO3 by 0.01 % and the sample masses by 0.03 %. Both are smaller than the replicate precision, but they are the same size as individual terms in the uncertainty budget, which is why they were required."
+        },
+        {
+          "type": "paragraph",
+          "text": "A better version of this experiment would calibrate the buret and apply its correction, run more than three replicates so the standard deviation itself carries more than two degrees of freedom, judge the color against a white background next to a reference flask held just past the end point, add the dextrin and indicator only near the end point if photodecomposition appears, and weigh the sample by difference from a closed weighing bottle to cut moisture uptake."
+        }
+      ]
+    }
+  ],
+  "takeaways": [
+    "Mean chloride in unknown #340 was 60.28 % (s = 0.12 %, RSD 0.20 %), which is 99.4 % of the chloride in pure NaCl.",
+    "The estimated measurement budget reaches only 0.10 % against an observed 0.20 % scatter, so the extra variation comes from the end point, the samples themselves, or moisture during weighing.",
+    "No buret correction was applied, and that omission alone could shift the result by ± 0.09 percentage points — comparable to the whole standard deviation."
+  ],
+  "companion": {
+    "slug": "gravimetric-determination-of-chloride",
+    "label": "gravimetric chloride",
+    "text": "The same element, determined a completely different way. That experiment weighed AgCl to constant mass and found 55.03 % in unknown #361; this one titrates to a pink adsorption end point and finds 60.28 % in unknown #340."
+  }
+}

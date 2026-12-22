@@ -1,0 +1,88 @@
+[
+  {
+    "title": "Cosmetic Formulation",
+    "icon": "ri-brush-line",
+    "note": "Where I'm headed",
+    "items": [
+      "Anhydrous balms and structured oil gels",
+      "Wax and butter crystallization control",
+      "Texture, gloss and spreadability evaluation",
+      "Single-variable formulation studies"
+    ]
+  },
+  {
+    "title": "Volumetric & Titration",
+    "icon": "ri-test-tube-line",
+    "note": "Where the numbers start",
+    "items": [
+      "Acid-base and complexometric titration",
+      "Buret and micropipette calibration",
+      "Gravimetric analysis",
+      "Uncertainty and statistical analysis"
+    ]
+  },
+  {
+    "title": "Spectroscopy",
+    "icon": "ri-line-chart-line",
+    "note": "Reading the signal",
+    "items": [
+      "UV-Vis and micro-volume spectrophotometry",
+      "IR interpretation",
+      "1H and 13C NMR interpretation",
+      "External calibration and standard addition"
+    ]
+  },
+  {
+    "title": "Separation & Purification",
+    "icon": "ri-filter-3-line",
+    "note": "Getting to one spot",
+    "items": [
+      "TLC and column chromatography",
+      "Liquid-liquid extraction and distillation",
+      "Recrystallization and vacuum filtration",
+      "Melting-point determination"
+    ]
+  },
+  {
+    "title": "Biochemical Techniques",
+    "icon": "ri-microscope-line",
+    "note": "Bench work",
+    "items": [
+      "Centrifugation and gel electrophoresis",
+      "PCR and protein assays",
+      "Solution preparation and serial dilution",
+      "Buffer preparation and pH measurement"
+    ]
+  },
+  {
+    "title": "Organic Synthesis",
+    "icon": "ri-flask-line",
+    "note": "Small scale, big care",
+    "items": [
+      "Reflux and anhydrous technique",
+      "Air-sensitive Grignard chemistry",
+      "Drying agents and desiccator handling",
+      "Yield and purity assessment"
+    ]
+  },
+  {
+    "title": "Programming & Tools",
+    "icon": "ri-code-s-slash-line",
+    "note": "Making data legible",
+    "items": [
+      "Python and data analysis",
+      "HTML, CSS, JavaScript",
+      "Excel, Word, PowerPoint",
+      "InDesign, Illustrator, Photoshop"
+    ]
+  },
+  {
+    "title": "Languages",
+    "icon": "ri-translate-2",
+    "note": "Spoken & written",
+    "items": [
+      "Chinese (native)",
+      "English (professional proficiency)"
+    ]
+  }
+]

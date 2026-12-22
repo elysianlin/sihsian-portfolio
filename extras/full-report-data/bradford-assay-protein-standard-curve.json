@@ -1,0 +1,700 @@
+{
+  "title": "Protein by the Bradford Assay",
+  "course": "CHEM 250L — Analytical Chemistry",
+  "keywords": [
+    "Bradford assay",
+    "Coomassie G-250",
+    "Standard curve",
+    "BSA",
+    "Confidence interval",
+    "Limit of quantitation"
+  ],
+  "abstract": "The protein concentration of two unknown solutions (C and D) was determined with the Bradford colorimetric assay. Bovine serum albumin standards (0.1, 0.2, 0.4, 0.8 and 1.0 mg/mL) were prepared by dilution of a 2 mg/mL stock; 10 µL of each standard, of the blank, and of the unknowns was mixed with 2.0 mL of 1× Bradford reagent and the absorbance was read at 595 nm. After subtracting the blank (0.2383), the standard curve was A = (0.2922 ± 0.0169)c + (0.0332 ± 0.0103) with R² = 0.9901 (sy = 0.0131, n = 5), which meets the course requirement of R² > 0.97. Unknown C (A = 0.501) contained 0.7855 mg/mL (95 % CI ± 0.165 mg/mL). Unknown D was measured twice and gave 0.2517 and 0.3167 mg/mL (mean 0.2842 mg/mL, 95 % CI ± 0.126 mg/mL); that concentration lies below the quantitation limit of the curve (0.45 mg/mL), so it is less reliable. The wide intervals come from a calibration with only five single-point standards, and the two measurements of D differ by 23 %.",
+  "metrics": [
+    {
+      "value": "0.9901",
+      "label": "R² of the curve",
+      "note": "requirement was 0.97"
+    },
+    {
+      "value": "0.7855",
+      "label": "Unknown C (mg/mL)",
+      "note": "95 % CI ± 0.165"
+    },
+    {
+      "value": "0.2842",
+      "label": "Unknown D (mg/mL)",
+      "note": "mean of two trials"
+    },
+    {
+      "value": "0.45",
+      "label": "Quantitation limit",
+      "note": "mg/mL, 10 sy / m"
+    }
+  ],
+  "sections": [
+    {
+      "id": "introduction",
+      "label": "01",
+      "title": "Introduction & Objectives",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The concentration of protein in a solution has to be known before experiments on that protein — purification, labeling, enzyme kinetics, electrophoresis — can be planned. Several assays are in common use. Absorbance of ultraviolet light at 280 nm measures the aromatic side chains of tyrosine and tryptophan directly, but it is affected by nucleic acids and by proteins poor in those residues. The biuret, Lowry and bicinchoninic acid assays all rest on the reduction of copper(II) by peptide bonds in alkaline solution and detection of the copper(I) product; they are sensitive but are disturbed by reducing and chelating agents and by some buffers."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Bradford assay, used here, is based on the dye Coomassie Brilliant Blue G-250. It is quick, sensitive, and tolerant of many reducing agents, but it is disturbed by detergents and its response depends on the amino acid composition of the protein — which is why the unknown is always quantified against a standard protein rather than against a pure extinction coefficient."
+        },
+        {
+          "type": "numbers",
+          "items": [
+            "Prepare five BSA standards from a 2 mg/mL stock by dilution, covering 0.1–1.0 mg/mL.",
+            "React 10 µL of each standard, the water blank, and each unknown with 2.0 mL of 1× Bradford reagent.",
+            "Measure the absorbance at 595 nm and subtract the blank from every reading.",
+            "Fit a least-squares line, then convert the unknown absorbances to concentrations with c = (A − b)/m.",
+            "Report each concentration with the calibration uncertainty from Harris Eq. 4-27 and a 95 % confidence interval."
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "The requirement",
+          "text": "This course accepts a standard curve when R² > 0.97. R² alone, though, says nothing about whether the response is linear or whether the unknown sits inside the calibrated range — both of which turned out to matter here."
+        }
+      ]
+    },
+    {
+      "id": "theory",
+      "label": "02",
+      "title": "Background & Theory",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In the acidic Bradford reagent, which contains about 8.5 % phosphoric acid, the dye exists in a cationic, reddish-brown form with an absorption maximum near 465 nm. When the dye binds to protein — mainly through electrostatic interactions with the basic side chains of arginine, lysine and histidine, and through hydrophobic contacts with aromatic residues — it is stabilized as the blue anionic form, and its absorption maximum shifts to about 595 nm. The increase in absorbance at 595 nm is therefore a measure of how much dye is bound, and it rises with protein concentration. The blank, with no protein, is expected to stay reddish-brown; tubes with more protein should look bluer."
+        },
+        {
+          "type": "spectrum",
+          "spectrum": {
+            "kind": "proton",
+            "title": "Why the assay reads at 595 nm",
+            "xDomain": [
+              400,
+              700
+            ],
+            "xUnit": "nm",
+            "xLabel": "Wavelength, reversed axis as printed in the report's Figure 1",
+            "height": 260,
+            "tickStep": 50,
+            "traces": [
+              {
+                "label": "Free dye, cationic form",
+                "role": "accent",
+                "peaks": [
+                  {
+                    "position": 465,
+                    "height": 0.92,
+                    "width": 26
+                  }
+                ]
+              },
+              {
+                "label": "Dye bound to protein, anionic form",
+                "role": "primary",
+                "peaks": [
+                  {
+                    "position": 595,
+                    "height": 0.88,
+                    "width": 30
+                  }
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "position": 595,
+                "label": "595 nm read here"
+              }
+            ],
+            "caption": "Binding to protein moves the absorption maximum from 465 nm to 595 nm, so the assay is measuring the bound dye rather than the protein itself.",
+            "note": "Schematic, redrawn from the report's Figure 1 — the report explicitly labels that figure as not measured data."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Because the absorbance does not come from the protein but from a dye–protein complex whose formation depends on temperature, reagent concentration and reaction time, the unknown must be measured alongside a set of standards made from a known protein under exactly the same conditions. A straight line A = mc + b is fitted by least squares, and the unknown follows from c = (A − b)/m."
+        },
+        {
+          "type": "paragraph",
+          "text": "The unknown can only be determined accurately if its absorbance falls inside the range of the standards, because the dye response is not strictly linear — it curves over at high protein concentration. The quality of the fit is judged by R² and by the standard deviation of the residuals sy."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "A = m c + b        (least squares, blank-corrected)",
+            "c = (A - b) / m    (unknown from its absorbance)",
+            "LOD = 3 sy / m ;  LOQ = 10 sy / m"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "procedure",
+      "label": "03",
+      "title": "Experimental Procedure",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Safety: the Bradford reagent contains 8.5 % concentrated phosphoric acid, so goggles and gloves were worn while pipetting it; skin exposed to the reagent was washed with soap and water."
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "BSA standards",
+              "text": "A 2 mg/mL BSA stock was diluted with distilled water to 1.0 mL of each standard. The 0.1–1.0 mg/mL range was chosen from the lab reading so that unknowns of moderate concentration would fall inside the curve."
+            },
+            {
+              "title": "Working reagent",
+              "text": "The Bradford reagent is supplied as a 2× concentrate, so a 1× working reagent was made in each reaction tube by mixing 1000 µL of water with 1000 µL of 2× reagent. Seven or more tubes were set up, all with the same amount of reagent."
+            },
+            {
+              "title": "Adding the sample",
+              "text": "Only after every tube was prepared was 10 µL of sample added: standards 1–5, 10 µL of water for the blank, and 10 µL of each unknown. Each tube was mixed immediately by gentle pipetting up and down, without making bubbles."
+            },
+            {
+              "title": "Timing",
+              "text": "Samples were added at fixed intervals (every 30 s) and measured in the same order, so that every tube had a similar reaction time. Tubes stood 5–10 min at room temperature before reading."
+            },
+            {
+              "title": "Measurement",
+              "text": "Absorbance was read at 595 nm in a glass cuvette on a SpectroVis spectrophotometer, from the lowest concentration upward, then the unknowns. The blank read 0.2383 and was subtracted from every standard and unknown."
+            },
+            {
+              "title": "Data treatment",
+              "text": "The line was fitted with LINEST and also by hand from the sums; sy, sm and sb were calculated, and unknown concentrations came from c = (A − b)/m with the uncertainty from Harris Eq. 4-27 and t = 3.182 for n − 2 = 3 degrees of freedom."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Table 1 — Dilution of the 2 mg/mL BSA stock to prepare the standards",
+          "headers": [
+            "Microtube",
+            "2 mg/mL BSA (µL)",
+            "dH2O (µL)",
+            "BSA (mg/mL)"
+          ],
+          "rows": [
+            [
+              "1",
+              "500",
+              "500",
+              "1.0"
+            ],
+            [
+              "2",
+              "400",
+              "600",
+              "0.8"
+            ],
+            [
+              "3",
+              "200",
+              "800",
+              "0.4"
+            ],
+            [
+              "4",
+              "100",
+              "900",
+              "0.2"
+            ],
+            [
+              "5",
+              "50",
+              "950",
+              "0.1"
+            ]
+          ],
+          "align": [
+            "left",
+            "right",
+            "right",
+            "right"
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "Dilution in the cuvette",
+          "text": "The 10 µL of sample is diluted 201-fold into the 2.01 mL reaction mixture, so the standards in the cuvette actually contained only about 0.50, 1.00, 1.99, 3.98 and 4.98 µg/mL of BSA. The reported concentrations are those of the solutions as supplied, because the unknowns were handled exactly like the standards and no separate dilution factor applies."
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "label": "04",
+      "title": "Results",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Table 2 — Absorbance at 595 nm of the BSA standards. Blank read 0.2383; corrected A = measured A minus blank",
+          "headers": [
+            "BSA (mg/mL)",
+            "Measured A",
+            "Corrected A",
+            "Fitted A",
+            "Residual"
+          ],
+          "rows": [
+            [
+              "0.1",
+              "0.2966",
+              "0.0583",
+              "0.0624",
+              "−0.0041"
+            ],
+            [
+              "0.2",
+              "0.3299",
+              "0.0916",
+              "0.0916",
+              "0.0000"
+            ],
+            [
+              "0.4",
+              "0.4001",
+              "0.1619",
+              "0.1501",
+              "+0.0118"
+            ],
+            [
+              "0.8",
+              "0.4886",
+              "0.2503",
+              "0.2670",
+              "−0.0166"
+            ],
+            [
+              "1.0",
+              "0.5727",
+              "0.3344",
+              "0.3254",
+              "+0.0090"
+            ]
+          ],
+          "align": [
+            "right",
+            "right",
+            "right",
+            "right",
+            "right"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The absorbance rises with BSA concentration from 0.2383 for the blank to 0.5727 for the 1.0 mg/mL standard. The least-squares line over the blank-corrected values is A = (0.2922 ± 0.0169)c + (0.0332 ± 0.0103) with R² = 0.9901, sy = 0.0131, n = 5 and 3 degrees of freedom."
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "line",
+            "title": "Bradford standard curve at 595 nm",
+            "yUnit": "blank-corrected absorbance",
+            "xKey": "c",
+            "xType": "number",
+            "xLabel": "BSA concentration in the cuvette, mg/mL as supplied",
+            "domain": [
+              0,
+              0.36
+            ],
+            "series": [
+              {
+                "key": "observed",
+                "label": "Measured, blank-corrected",
+                "role": "primary"
+              },
+              {
+                "key": "fit",
+                "label": "Least-squares fit",
+                "role": "accent",
+                "dashed": true
+              }
+            ],
+            "data": [
+              {
+                "c": 0,
+                "observed": 0,
+                "fit": 0.0332
+              },
+              {
+                "c": 0.1,
+                "observed": 0.0583,
+                "fit": 0.0624
+              },
+              {
+                "c": 0.2,
+                "observed": 0.0916,
+                "fit": 0.0916
+              },
+              {
+                "c": 0.4,
+                "observed": 0.1619,
+                "fit": 0.1501
+              },
+              {
+                "c": 0.8,
+                "observed": 0.2503,
+                "fit": 0.267
+              },
+              {
+                "c": 1,
+                "observed": 0.3344,
+                "fit": 0.3254
+              }
+            ],
+            "caption": "A = 0.2922c + 0.0332, R² = 0.9901. The drawn-out dashed intercept at zero protein is the fit's positive offset — the line does not pass through the blank."
+          }
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "line",
+            "title": "Is the response actually linear?",
+            "yUnit": "absorbance per mg/mL (mL/mg)",
+            "xKey": "c",
+            "xType": "number",
+            "xLabel": "BSA concentration, mg/mL",
+            "domain": [
+              0,
+              0.65
+            ],
+            "series": [
+              {
+                "key": "factor",
+                "label": "Corrected A divided by concentration",
+                "role": "accent"
+              }
+            ],
+            "data": [
+              {
+                "c": 0.1,
+                "factor": 0.583
+              },
+              {
+                "c": 0.2,
+                "factor": 0.458
+              },
+              {
+                "c": 0.4,
+                "factor": 0.405
+              },
+              {
+                "c": 0.8,
+                "factor": 0.313
+              },
+              {
+                "c": 1,
+                "factor": 0.334
+              }
+            ],
+            "caption": "If the response were linear, this ratio would be flat at the slope. It falls from 0.58 to about 0.32 — the calibration is concave, which is exactly what a positive intercept implies."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The curve passes the R² > 0.97 criterion and the residuals are small — the largest is 0.0166, about 5 % of the corrected absorbance of the highest standard. The detection limit (3sy/m) is 0.13 mg/mL and the quantitation limit (10sy/m) is 0.45 mg/mL."
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "diverging",
+            "title": "Residuals of the five standards",
+            "yUnit": "A observed − A fitted",
+            "xKey": "standard",
+            "xLabel": "BSA standard, mg/mL",
+            "series": [
+              {
+                "key": "residual",
+                "label": "Residual",
+                "role": "primary"
+              }
+            ],
+            "data": [
+              {
+                "standard": "0.1",
+                "residual": -0.0041
+              },
+              {
+                "standard": "0.2",
+                "residual": 0
+              },
+              {
+                "standard": "0.4",
+                "residual": 0.0118
+              },
+              {
+                "standard": "0.8",
+                "residual": -0.0166
+              },
+              {
+                "standard": "1.0",
+                "residual": 0.009
+              }
+            ],
+            "caption": "RMS of these residuals is sy = 0.0131. The pattern is not random noise — the two lowest standards sit on one side and the middle of the range sits on the other, which is the signature of curvature rather than scatter."
+          }
+        },
+        {
+          "type": "table",
+          "caption": "Table 3 — Protein concentration of the unknown solutions. sx from Harris Eq. 4-27 with n = 5; 95 % CI uses t = 3.182 (3 df)",
+          "headers": [
+            "Unknown",
+            "Measured A",
+            "Corrected A",
+            "Conc. (mg/mL)",
+            "sx",
+            "95 % CI"
+          ],
+          "rows": [
+            [
+              "C",
+              "0.501",
+              "0.2627",
+              "0.7855",
+              "0.0517",
+              "± 0.165"
+            ],
+            [
+              "D, trial 1",
+              "0.345",
+              "0.1067",
+              "0.2517",
+              "0.051",
+              "± 0.163"
+            ],
+            [
+              "D, trial 2",
+              "0.364",
+              "0.1257",
+              "0.3167",
+              "0.050",
+              "± 0.160"
+            ],
+            [
+              "D, mean of 2",
+              "0.3545",
+              "0.1162",
+              "0.2842",
+              "0.0395",
+              "± 0.126"
+            ]
+          ],
+          "align": [
+            "left",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "All of the corrected absorbances lie inside the corrected range of the standards (0.0583–0.3344), so no extrapolation was necessary. The relative uncertainty is not comfortable, though: ± 21 % on C and ± 44 % on the mean of D."
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "bar",
+            "title": "Unknown concentrations against the limits of the curve",
+            "yUnit": "protein, mg/mL",
+            "xKey": "unknown",
+            "xLabel": "Error bars are the 95 % confidence intervals from Table 3",
+            "domain": [
+              0,
+              1.05
+            ],
+            "series": [
+              {
+                "key": "conc",
+                "label": "Protein concentration",
+                "role": "primary"
+              }
+            ],
+            "data": [
+              {
+                "unknown": "C",
+                "conc": 0.7855
+              },
+              {
+                "unknown": "D, trial 1",
+                "conc": 0.2517
+              },
+              {
+                "unknown": "D, trial 2",
+                "conc": 0.3167
+              },
+              {
+                "unknown": "D, mean",
+                "conc": 0.2842
+              }
+            ],
+            "markers": [
+              {
+                "value": 0.45,
+                "axis": "y",
+                "label": "LOQ 0.45"
+              },
+              {
+                "value": 0.13,
+                "axis": "y",
+                "label": "LOD 0.13"
+              }
+            ],
+            "caption": "C clears the quantitation limit by a wide margin. Both trials of D sit below it, so the number for D is an estimate rather than a measurement — and the two trials disagree by 23 %."
+          }
+        }
+      ]
+    },
+    {
+      "id": "calculations",
+      "label": "05",
+      "title": "Calculations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Shown for unknown C, which is the better-determined of the two."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "A(corrected) = 0.501 - 0.2383 = 0.2627",
+            "c = (0.2627 - 0.0332) / 0.2922 = 0.7855 mg/mL"
+          ]
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "sx = (sy / |m|) x sqrt( 1/k + 1/n + (ybar - ybar_all)^2 / (m^2 * sum(xi - xbar)^2) )",
+            "sx = (0.0131 / 0.2922) x sqrt( 1 + 1/3 + (0.2627 - 0.1793)^2 / (0.2922^2 x 0.6000) )",
+            "sx = 0.0517 mg/mL",
+            "95% CI = t sx = 3.182 x 0.0517 = 0.165 mg/mL"
+          ]
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "LOD = 3 sy / m = 3 x 0.0131 / 0.2922 = 0.13 mg/mL",
+            "LOQ = 10 sy / m = 10 x 0.0131 / 0.2922 = 0.45 mg/mL",
+            "D, trial 1: c = (0.1067 - 0.0332) / 0.2922 = 0.2517 mg/mL",
+            "D, trial 2: c = (0.1257 - 0.0332) / 0.2922 = 0.3167 mg/mL",
+            "D, mean of 2 readings: 0.2842 mg/mL, sx = 0.0395, 95% CI = 0.126 mg/mL"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The uncertainty in the slope is 5.8 % relative, which is the single biggest contributor to every confidence interval in the table — with five points and three degrees of freedom there is simply very little information about the line."
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "label": "06",
+      "title": "Discussion & Error Analysis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No manufacturer's stated protein content is available for these unknowns, so no percent error can be reported. The reliability of each result has to be judged from its confidence interval and from where it sits on the calibration, which is why the LOQ line in the figure above matters more than R² does."
+        },
+        {
+          "type": "paragraph",
+          "text": "Unknown C at 0.7855 mg/mL lies inside the calibrated range and well above the quantitation limit, and its interval of ± 21 % says the number is reasonably determined even though it was measured only once. There is a systematic worry attached to it, though: the calibration is concave, so a straight line reads high at the top of the range and low at the bottom, and C sits near the top."
+        },
+        {
+          "type": "paragraph",
+          "text": "Unknown D is the weak result. Its mean of 0.2842 mg/mL is above the detection limit but below the quantitation limit, in the region where the curve is steepest and least well described. The two trials differ by 23 % of their mean, yet the absorbances differ by only 0.019 — barely more than the scatter of the calibration itself (sy = 0.0131). Because the slope is small, 0.2922 absorbance units per mg/mL, a difference of that size moves the concentration by about 0.065 mg/mL. The wide interval (± 44 %) is the honest reflection of that."
+        },
+        {
+          "type": "callout",
+          "label": "The blue blank",
+          "text": "The blank was expected to be reddish-brown and the standards progressively bluer, but every tube including the blank looked blue, differing only slightly in depth. A blue blank is consistent with its high 595 nm absorbance (0.2383) and means a significant fraction of the dye was already in the blue form before any protein was added. Possible causes — protein or detergent contamination of the water, tubes, tips or cuvette; an aged or unusually dye-rich reagent; a delay before reading — cannot be separated from the records kept here."
+        },
+        {
+          "type": "paragraph",
+          "text": "That single observation explains most of the other weaknesses in this report. Because the dye was already partly blue, the corrected signal spans only 0.06 to 0.33 absorbance units across a tenfold concentration range. The response still graded with concentration well enough to pass, but the small working range reduces sensitivity and inflates the relative uncertainty everywhere — and it hurts the low-concentration unknown D worst of all."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Pipetting: the assay uses only 10 µL of sample, so a 0.2 µL pipetting error is already 2 % of the sample. The standards were built from 50–500 µL portions, and the 50 µL used for the 0.1 standard is the most affected. Viscous BSA solution can also cling to the tip.",
+            "Mixing and timing: color develops with time and incomplete mixing gives uneven color. The unknowns were read last, so a longer delay for them would push their absorbance slightly high relative to the standards.",
+            "Blank and instrument: a blank of 0.2383 is large compared with the lowest corrected standard (0.058) and was measured only once, so any error in it shifts the entire curve. Cuvette position and instrument drift are folded into the scatter.",
+            "Reagent and protein: batch-to-batch variation, reagent age, and differences between the amino acid composition of BSA and the unknown all affect the response, since the dye binds mainly to Arg, Lys and His. A detergent-containing sample would also read wrongly.",
+            "Curve shape: the straight line is an approximation of a curved response. A quadratic fit did not improve R² (0.9901 either way), so the line was kept as the course requires."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Table 4 — What would actually narrow these intervals",
+          "headers": [
+            "Change",
+            "What it fixes",
+            "Expected effect"
+          ],
+          "rows": [
+            [
+              "Triplicate standards and unknowns",
+              "Degrees of freedom in the fit",
+              "t drops from 3.182 (3 df) toward ~2.2 (15 df)"
+            ],
+            [
+              "More standards between 0.1 and 0.4 mg/mL",
+              "The steep, poorly described low end",
+              "Better determination of unknown D"
+            ],
+            [
+              "Measure D at 20 µL instead of 10 µL",
+              "D sits below the LOQ",
+              "Moves D into the calibrated range"
+            ],
+            [
+              "Fresh reagent and a clean water blank",
+              "The blue blank",
+              "Larger corrected range, better sensitivity"
+            ],
+            [
+              "Consistent 30 s spacing, unknowns read in sequence",
+              "Timing bias for later tubes",
+              "Removes a systematic offset"
+            ],
+            [
+              "New curve for every session",
+              "Day-to-day color development",
+              "Independent calibrations for each trial"
+            ]
+          ],
+          "align": [
+            "left",
+            "left",
+            "left"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The most useful improvement for D in particular would be to raise the amount of protein in the cuvette — 20 µL of sample, or the same volume with a less diluted reagent — so that its absorbance lands in the middle of the curve rather than at the bottom. Additional low standards would then be needed to describe that region properly."
+        },
+        {
+          "type": "paragraph",
+          "text": "One bookkeeping issue is worth recording: a single standard curve was used for all of these measurements, including repeated trials. The reading material points out that the curve must be remade every time the assay is repeated because color development changes from day to day. The unknowns were read in the same session as the standards so the data presented here are internally consistent, but the three trials of the proficiency requirement are not independent calibrations."
+        }
+      ]
+    }
+  ],
+  "takeaways": [
+    "The standard curve passes at R² = 0.9901 (requirement 0.97), but the ratio A/c falls from 0.58 to 0.31, so the response is concave and the line is an approximation.",
+    "Unknown C (0.7855 mg/mL, ± 21 %) is trustworthy; unknown D (0.2842 mg/mL) sits below the 0.45 mg/mL quantitation limit and its two trials differ by 23 %.",
+    "The blank was already blue at 0.2383 absorbance, which compressed the working range and is the most likely single cause of the wide confidence intervals."
+  ]
+}

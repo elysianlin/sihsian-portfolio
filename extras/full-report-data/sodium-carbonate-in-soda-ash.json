@@ -1,0 +1,867 @@
+{
+  "title": "Sodium Carbonate in Soda Ash",
+  "course": "CHEM 220L — Quantitative Analysis",
+  "keywords": [
+    "Acid-base titration",
+    "Buret calibration",
+    "Primary standard",
+    "Bromocresol green",
+    "Buoyancy correction"
+  ],
+  "abstract": "An HCl solution of about 0.1 M was standardized against primary-standard sodium carbonate and then used to determine the mass percent Na2CO3 in a soda ash sample (Unknown #246) by titration to the bromocresol green end point, with dissolved CO2 removed by boiling. The buret was calibrated first by weighing the water delivered in five 10 mL intervals, twice; the interval corrections ran from -0.050 mL to +0.036 mL and their mean was 0.00167 mL. All masses were corrected for buoyancy. Three standardization titrations gave 0.1096, 0.1100 and 0.1092 M HCl (mean 0.1096 M, s = 0.00039 M, RSD 0.35 %). Three titrations of the unknown gave 47.08 %, 47.12 % and 47.18 % Na2CO3 (mean 47.12 %, s = 0.050 %, RSD 0.11 %). The indicator correction was never measured. Because the systematic effects that can be evaluated — mainly applying the buret correction as a single average instead of reading it per volume — all lower the mean, the result is better quoted as about 47.1 % than as 47.12 %.",
+  "metrics": [
+    {
+      "value": "47.12 %",
+      "label": "Mean Na2CO3",
+      "note": "n = 3, unknown #246"
+    },
+    {
+      "value": "0.050 %",
+      "label": "Standard deviation",
+      "note": "%RSD 0.11"
+    },
+    {
+      "value": "0.1096 M",
+      "label": "Standardized HCl",
+      "note": "%RSD 0.35"
+    },
+    {
+      "value": "-0.16",
+      "label": "Worst-case shift",
+      "note": "percentage points"
+    }
+  ],
+  "sections": [
+    {
+      "id": "introduction",
+      "label": "01",
+      "title": "Introduction & Objectives",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Neutralization titrations determine the amount of an acid or base by reacting it with a standard solution. HCl made by diluting concentrated acid cannot be prepared to an exactly known concentration, because the concentrated acid is of uncertain strength and its volatility changes it with time. The solution must therefore be standardized against a primary standard: a substance of high purity, stable in air and on drying, and with a large molar mass so that weighing errors are small relative to the amount of substance. Anhydrous sodium carbonate, dried at 110 °C, is such a standard for acids."
+        },
+        {
+          "type": "numbers",
+          "items": [
+            "Calibrate the buret by weighing the water delivered in five 10 mL intervals, twice.",
+            "Standardize approximately 0.1 M HCl against dried primary-standard Na2CO3.",
+            "Titrate a soda ash unknown to the bromocresol green end point, boiling to expel CO2.",
+            "Correct masses for buoyancy and volumes for the buret calibration.",
+            "Report mean, standard deviation and %RSD, and test how sensitive the answer is to each treatment choice."
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "The point of this experiment",
+          "text": "The replicate precision here is 0.11 %, but the corrections that could be evaluated all pull the mean the same direction. Precision and accuracy come apart completely, and this report treats them separately rather than quoting 47.12 % as if it were the truth."
+        }
+      ]
+    },
+    {
+      "id": "background",
+      "label": "02",
+      "title": "Background & Theory",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Carbonate is a dibasic base, protonated in two steps with pKa2 = 10.33 and pKa1 = 6.35. The overall reaction consumes two moles of HCl per mole of Na2CO3. The titration curve therefore has two steps: one near the hydrogen carbonate equivalence point at about pH 8.3, and one at the carbonic acid equivalence point, near pH 4 in a closed system and higher once the CO2 escapes."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "CO3^2- + H+ -> HCO3-        (pKa2 = 10.33)",
+            "HCO3- + H+ -> H2CO3 -> CO2 + H2O    (pKa1 = 6.35)",
+            "Na2CO3 + 2 HCl -> 2 NaCl + H2O + CO2",
+            "c(HCl) = 2 m(Na2CO3) / [ M(Na2CO3) x V(HCl) ]"
+          ]
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "line",
+            "title": "Calculated carbonate titration curve",
+            "yUnit": "pH",
+            "xKey": "v",
+            "xType": "number",
+            "xLabel": "Volume of 0.1096 M HCl added, mL — 0.2262 g Na2CO3 in 50 mL, closed system",
+            "domain": [
+              2,
+              12
+            ],
+            "series": [
+              {
+                "key": "ph",
+                "label": "Calculated pH",
+                "role": "primary"
+              }
+            ],
+            "data": [
+              {
+                "v": 0,
+                "ph": 11.48
+              },
+              {
+                "v": 2,
+                "ph": 11.27
+              },
+              {
+                "v": 5,
+                "ph": 10.79
+              },
+              {
+                "v": 10,
+                "ph": 10.31
+              },
+              {
+                "v": 15,
+                "ph": 9.81
+              },
+              {
+                "v": 18,
+                "ph": 9.25
+              },
+              {
+                "v": 19,
+                "ph": 8.73
+              },
+              {
+                "v": 19.5,
+                "ph": 8.34
+              },
+              {
+                "v": 20,
+                "ph": 7.91
+              },
+              {
+                "v": 25,
+                "ph": 6.75
+              },
+              {
+                "v": 30,
+                "ph": 6.28
+              },
+              {
+                "v": 35,
+                "ph": 5.76
+              },
+              {
+                "v": 37,
+                "ph": 5.4
+              },
+              {
+                "v": 38,
+                "ph": 5.06
+              },
+              {
+                "v": 38.5,
+                "ph": 4.73
+              },
+              {
+                "v": 38.9,
+                "ph": 3.98
+              },
+              {
+                "v": 39.5,
+                "ph": 3.15
+              },
+              {
+                "v": 41,
+                "ph": 2.61
+              },
+              {
+                "v": 44,
+                "ph": 2.23
+              },
+              {
+                "v": 45,
+                "ph": 2.16
+              }
+            ],
+            "markers": [
+              {
+                "value": 19.5,
+                "axis": "x",
+                "label": "1st eq 19.5 mL"
+              },
+              {
+                "value": 38.9,
+                "axis": "x",
+                "label": "2nd eq 38.9 mL"
+              },
+              {
+                "value": 5.4,
+                "axis": "y",
+                "label": "BCG blue end 5.4"
+              },
+              {
+                "value": 3.8,
+                "axis": "y",
+                "label": "BCG acid end 3.8"
+              }
+            ],
+            "caption": "The second step is used because it is sharper and corresponds to the full two-proton stoichiometry. Bromocresol green changes between pH 3.8 and 5.4, so the visible color change brackets the second equivalence point.",
+            "note": "Calculated from pKa1, pKa2 and the concentrations printed in the report — not measured data."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Near the second equivalence point the solution contains dissolved CO2 and H2CO3, a weak acid that holds the pH low enough for the indicator to change before the real equivalence point. The titration is therefore stopped at the first appearance of green, boiled for 2–3 minutes to expel CO2, and cooled. If excess acid was not added, the solution returns to blue and the titration is finished with a few more drops until the green appears again with no dissolved CO2 present. If the solution stays green or yellow after boiling, acid was overshot and the sample is discarded."
+        },
+        {
+          "type": "callout",
+          "label": "Why boiling is not optional",
+          "text": "Without the boil, the end point is reached early and the calculated mass percent is low. With it, the pH break at the true equivalence point is steep and the green is reproducible. The volume added after boiling — 0.1, 0.12 and 0.3 mL across the three replicates — is counted in the total."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "V(true) = m(water) / rho(water)",
+            "correction = V(true) - V(reading)",
+            "V(corrected) = V(reading) + correction"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The buret reads slightly differently from the volume it actually delivers. The error is found by weighing the water delivered between two readings and converting the mass to volume with the density of water at the measured temperature. The correction is then plotted against the buret reading so that any volume can be corrected individually. The indicator correction is a separate matter: the volume of acid needed to make a solution of 0.05 M NaCl change color, with no analyte present, and is subtracted from every titration volume."
+        }
+      ]
+    },
+    {
+      "id": "procedure",
+      "label": "03",
+      "title": "Experimental Procedure",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Safety: the SDS for bromocresol green, hydrochloric acid, sodium carbonate and sodium chloride were reviewed. Goggles were worn, acid was always added to water, and the titrated solutions were flushed down the sink with running water."
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Approximately 0.1 M HCl",
+              "text": "About 10 mL of concentrated HCl was added to about 1 L of purified water, mixed, and stored in a labeled glass bottle. Note the error recorded in the discussion: 10 mL of 1 M HCl was added first by mistake, then 9 mL of concentrated acid."
+            },
+            {
+              "title": "Buret calibration",
+              "text": "The buret was rinsed, checked for droplets, filled, and the tip bubbles cleared by draining quickly. The meniscus was set just below 0.00 mL and the hanging drop touched off. After 5 minutes to check for leaks, about 10 mL was drained at less than 20 mL/min into a dry stoppered 125 mL flask, 30 s allowed for the film to drain, the final reading estimated to 0.01 mL, and the flask weighed. Repeating for 10–20, 20–30, 30–40 and 40–50 mL without emptying the flask, then the whole sequence a second time. Water temperature 22 °C, density interpolated to 0.997743 g/mL."
+            },
+            {
+              "title": "Standardization",
+              "text": "Primary-standard Na2CO3 was dried about 2 h at 110 °C and cooled in a desiccator. Four portions of 0.20–0.25 g were weighed to 0.1 mg, buoyancy corrected with rho = 2.53 g/mL, dissolved in about 50 mL of water, and 5–8 drops of bromocresol green added. One sacrificial titration found the approximate volume; three careful ones were stopped at the first blue-to-green change, boiled 2–3 min, cooled until warm, and finished to green again."
+            },
+            {
+              "title": "Unknown soda ash",
+              "text": "The same procedure was repeated with unknown #246, using rho = 2.31 g/mL for the buoyancy correction of the soda ash."
+            },
+            {
+              "title": "Indicator correction",
+              "text": "About 100 mL of 0.05 M NaCl with 3–5 drops of indicator was to be titrated to the same color change, in triplicate, with the average volume subtracted from every titration. This step was not carried out."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Table 1 — Calibration of the buret at 22 °C (rho water = 0.997743 g/mL). Correction = true volume delivered minus reading",
+          "headers": [
+            "Interval",
+            "Run 1 reading (mL)",
+            "Run 1 corr. (mL)",
+            "Run 2 reading (mL)",
+            "Run 2 corr. (mL)"
+          ],
+          "rows": [
+            [
+              "1 (0–10)",
+              "9.80",
+              "-0.0212",
+              "9.70",
+              "-0.0500"
+            ],
+            [
+              "2 (10–20)",
+              "9.80",
+              "-0.0308",
+              "10.10",
+              "-0.0194"
+            ],
+            [
+              "3 (20–30)",
+              "9.98",
+              "+0.0331",
+              "10.00",
+              "+0.0261"
+            ],
+            [
+              "4 (30–40)",
+              "10.06",
+              "+0.0317",
+              "10.01",
+              "+0.0361"
+            ],
+            [
+              "5 (40–50)",
+              "9.96",
+              "+0.0087",
+              "9.99",
+              "+0.0025"
+            ],
+            [
+              "Mean",
+              "",
+              "+0.0043",
+              "",
+              "-0.0010"
+            ]
+          ],
+          "align": [
+            "left",
+            "right",
+            "right",
+            "right",
+            "right"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The two runs agreed within 0.05 mL for every interval, the largest difference being 0.029 mL in interval 1, so no interval was repeated. The overall mean of the two runs was 0.00167 mL."
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "label": "04",
+      "title": "Results",
+      "blocks": [
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "line",
+            "title": "Buret correction curve",
+            "yUnit": "cumulative correction, mL",
+            "xKey": "v",
+            "xType": "number",
+            "xLabel": "Cumulative buret reading, mL — true minus reading",
+            "domain": [
+              "auto",
+              "auto"
+            ],
+            "series": [
+              {
+                "key": "run1",
+                "label": "Run 1",
+                "role": "primary"
+              },
+              {
+                "key": "run2",
+                "label": "Run 2",
+                "role": "accent",
+                "dashed": true
+              }
+            ],
+            "data": [
+              {
+                "v": 9.8,
+                "run1": -0.0212,
+                "run2": -0.05
+              },
+              {
+                "v": 19.6,
+                "run1": -0.052,
+                "run2": -0.0694
+              },
+              {
+                "v": 29.58,
+                "run1": -0.0189,
+                "run2": -0.0433
+              },
+              {
+                "v": 39.64,
+                "run1": 0.0128,
+                "run2": -0.0072
+              },
+              {
+                "v": 49.6,
+                "run1": 0.0215,
+                "run2": -0.0047
+              }
+            ],
+            "markers": [
+              {
+                "value": 0,
+                "axis": "y",
+                "label": "zero correction"
+              }
+            ],
+            "caption": "Both runs are negative through 10–30 mL and close to zero by 40–50 mL. The standardization volumes (about 39 mL) sit near zero; the unknown volumes (about 19.5 mL) sit near -0.06 mL — which is exactly why one average correction is not enough."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The three standardization titrations are in Table 2. The largest titration volume, trial 3 at 40.20 mL, also needed the most acid added after boiling, 0.3 mL, and is the point most exposed to a small error in finding the end point."
+        },
+        {
+          "type": "table",
+          "caption": "Table 2 — Standardization of HCl against Na2CO3. V(read) is the total HCl added, including the portion added after boiling",
+          "headers": [
+            "Trial",
+            "Mass (g)",
+            "m_corr (g)",
+            "n Na2CO3 (mol)",
+            "V(read) (mL)",
+            "V_corr (L)",
+            "[HCl] (M)"
+          ],
+          "rows": [
+            [
+              "1",
+              "0.2230",
+              "0.2230687",
+              "0.0021046",
+              "38.40",
+              "0.038402",
+              "0.109612"
+            ],
+            [
+              "2",
+              "0.2262",
+              "0.2262697",
+              "0.0021348",
+              "38.82",
+              "0.038822",
+              "0.109982"
+            ],
+            [
+              "3",
+              "0.2326",
+              "0.2326716",
+              "0.0021952",
+              "40.20",
+              "0.040202",
+              "0.109212"
+            ],
+            [
+              "Mean",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "0.109602"
+            ]
+          ],
+          "align": [
+            "left",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right"
+          ]
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "bar",
+            "title": "Standardized HCl concentration",
+            "yUnit": "molarity, M",
+            "xKey": "trial",
+            "xLabel": "Three standardization titrations against dried Na2CO3",
+            "domain": [
+              0.109,
+              0.1101
+            ],
+            "series": [
+              {
+                "key": "conc",
+                "label": "[HCl]",
+                "role": "primary"
+              }
+            ],
+            "data": [
+              {
+                "trial": "Trial 1",
+                "conc": 0.109612
+              },
+              {
+                "trial": "Trial 2",
+                "conc": 0.109982
+              },
+              {
+                "trial": "Trial 3",
+                "conc": 0.109212
+              }
+            ],
+            "markers": [
+              {
+                "value": 0.109602,
+                "axis": "y",
+                "label": "mean 0.10960"
+              },
+              {
+                "value": 0.109992,
+                "axis": "y",
+                "label": "+1s"
+              },
+              {
+                "value": 0.109212,
+                "axis": "y",
+                "label": "-1s"
+              }
+            ],
+            "caption": "Trial 3 is the lowest concentration and the one with the largest volume and the largest post-boiling addition — a 0.05 mL end-point error would be only 0.12 % of that 40.2 mL, yet the three results still spread by 0.35 % RSD."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The unknown titrations required 19.24 to 19.63 mL, about half the standardization volumes, as expected because the samples were of similar mass but only about half Na2CO3."
+        },
+        {
+          "type": "table",
+          "caption": "Table 3 — Mass percent Na2CO3 in soda ash unknown #246 (mean [HCl] = 0.109602 M)",
+          "headers": [
+            "Trial",
+            "Mass (g)",
+            "V(read) (mL)",
+            "n HCl (mol)",
+            "n Na2CO3 (mol)",
+            "Na2CO3 (g)",
+            "wt %"
+          ],
+          "rows": [
+            [
+              "1",
+              "0.2374",
+              "19.24",
+              "0.0021089",
+              "0.0010545",
+              "0.111761",
+              "47.0772"
+            ],
+            [
+              "2",
+              "0.2420",
+              "19.63",
+              "0.0021517",
+              "0.0010758",
+              "0.114026",
+              "47.1184"
+            ],
+            [
+              "3",
+              "0.2401",
+              "19.50",
+              "0.0021374",
+              "0.0010687",
+              "0.113271",
+              "47.1768"
+            ]
+          ],
+          "align": [
+            "left",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right"
+          ]
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "bar",
+            "title": "Mass percent Na2CO3 in each replicate",
+            "yUnit": "weight percent Na2CO3",
+            "xKey": "trial",
+            "xLabel": "Unknown #246, three careful titrations",
+            "domain": [
+              46.98,
+              47.24
+            ],
+            "series": [
+              {
+                "key": "percent",
+                "label": "% Na2CO3",
+                "role": "primary"
+              }
+            ],
+            "data": [
+              {
+                "trial": "Trial 1",
+                "percent": 47.0772
+              },
+              {
+                "trial": "Trial 2",
+                "percent": 47.1184
+              },
+              {
+                "trial": "Trial 3",
+                "percent": 47.1768
+              }
+            ],
+            "markers": [
+              {
+                "value": 47.124,
+                "axis": "y",
+                "label": "mean 47.124"
+              },
+              {
+                "value": 47.174,
+                "axis": "y",
+                "label": "+1s"
+              },
+              {
+                "value": 47.074,
+                "axis": "y",
+                "label": "-1s"
+              }
+            ],
+            "caption": "A 0.10 percentage-point spread, all three inside the ± 1s band. That tight cluster is real — but it says nothing about whether the number is right, only that it is reproducible."
+          }
+        },
+        {
+          "type": "table",
+          "caption": "Table 4 — Replicate results as reported in the lab manual format",
+          "headers": [
+            "Analyte",
+            "1",
+            "2",
+            "3",
+            "Average",
+            "Std. dev.",
+            "%RSD"
+          ],
+          "rows": [
+            [
+              "HCl (M)",
+              "0.1096",
+              "0.1100",
+              "0.1092",
+              "0.1096",
+              "0.00039",
+              "0.35"
+            ],
+            [
+              "Na2CO3 in soda ash (%)",
+              "47.08",
+              "47.12",
+              "47.18",
+              "47.12",
+              "0.050",
+              "0.11"
+            ]
+          ],
+          "align": [
+            "left",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calculations",
+      "label": "05",
+      "title": "Calculations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Standardization, trial 2, then the unknown, trial 2."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "m_corr = 0.2262 x (1 - 0.001/8.0) / (1 - 0.001/2.53) = 0.2262697 g",
+            "n(Na2CO3) = 0.2262697 / 105.9888 = 2.1348 x 10^-3 mol",
+            "n(HCl) = 2 x 2.1348 x 10^-3 = 4.2697 x 10^-3 mol",
+            "[HCl] = 4.2697 x 10^-3 / 0.038822 = 0.10998 M"
+          ]
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "n(HCl) = 0.109602 x 0.019632 = 2.1517 x 10^-3 mol",
+            "n(Na2CO3) = 2.1517 x 10^-3 / 2 = 1.0758 x 10^-3 mol",
+            "m(Na2CO3) = 1.0758 x 10^-3 x 105.9888 = 0.114026 g",
+            "% Na2CO3 = (0.114026 / 0.2420) x 100 = 47.1184 %"
+          ]
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "mean = (47.0772 + 47.1184 + 47.1768) / 3 = 47.1241 %",
+            "s = 0.0498 %   %RSD = 0.106 %",
+            "Standardization: mean 0.109602 M, s = 0.00038 M, %RSD = 0.35 %"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "label": "06",
+      "title": "Discussion & Error Analysis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The replicate precision is good for both analytes: 0.35 % RSD on the standardization and 0.11 % on the unknown. The three unknown results follow the order of sample mass only partially — 0.2374, 0.2420 and 0.2401 g against 47.08, 47.12 and 47.18 % — so the small spread cannot be attributed to a mass effect. A precision of 0.1 % is roughly what the end-point reading alone allows."
+        },
+        {
+          "type": "paragraph",
+          "text": "Accuracy cannot be checked directly, because the true Na2CO3 content of unknown #246 is not known. All that can be said is that about 47 % is well below pure soda ash, so the rest of the sample must be material that does not react with acid in the same way — NaCl or an inert diluent — or NaHCO3 and NaOH that would change the stoichiometry. This titration cannot distinguish between those possibilities, so accuracy rests entirely on the systematic effects below."
+        },
+        {
+          "type": "table",
+          "caption": "Table 5 — Effect of alternative treatments on the reported means. Each row changes only the item named, then recalculates the whole data set",
+          "headers": [
+            "Treatment",
+            "Mean [HCl] (M)",
+            "Mean wt %",
+            "Change (points)"
+          ],
+          "rows": [
+            [
+              "As reported",
+              "0.10960",
+              "47.12",
+              "+0.00"
+            ],
+            [
+              "Standard density 2.53 g/mL",
+              "0.10960",
+              "47.12",
+              "-0.00"
+            ],
+            [
+              "Corrected mass in denominator",
+              "0.10960",
+              "47.11",
+              "-0.01"
+            ],
+            [
+              "Interval-specific buret correction",
+              "0.10961",
+              "46.98",
+              "-0.15"
+            ],
+            [
+              "Indicator correction, 0.05 mL",
+              "0.10974",
+              "47.06",
+              "-0.06"
+            ],
+            [
+              "Density + denominator + interval",
+              "0.10960",
+              "46.96",
+              "-0.16"
+            ]
+          ],
+          "align": [
+            "left",
+            "right",
+            "right",
+            "right"
+          ]
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "bar",
+            "title": "How far the answer moves with each treatment",
+            "yUnit": "mean mass percent Na2CO3",
+            "xKey": "treatment",
+            "xLabel": "Every alternative treatment lowers the mean — none raises it",
+            "domain": [
+              46.9,
+              47.2
+            ],
+            "series": [
+              {
+                "key": "percent",
+                "label": "Mean wt %",
+                "role": "accent"
+              }
+            ],
+            "data": [
+              {
+                "treatment": "As reported",
+                "percent": 47.12
+              },
+              {
+                "treatment": "Density 2.53",
+                "percent": 47.12
+              },
+              {
+                "treatment": "Corrected denominator",
+                "percent": 47.11
+              },
+              {
+                "treatment": "Indicator 0.05 mL",
+                "percent": 47.06
+              },
+              {
+                "treatment": "Interval buret corr.",
+                "percent": 46.98
+              },
+              {
+                "treatment": "All three",
+                "percent": 46.96
+              }
+            ],
+            "markers": [
+              {
+                "value": 47.124,
+                "axis": "y",
+                "label": "reported 47.124"
+              }
+            ],
+            "caption": "The cluster sits below the reported value in every case. The systematic uncertainty (up to 0.16 points) is more than three times the replicate standard deviation of 0.050, so the mean is better quoted as about 47.1 %."
+          }
+        },
+        {
+          "type": "callout",
+          "label": "The missing indicator correction",
+          "text": "The NaCl blank titration was never run — the notebook records \"forgot doing indicator correction\" — although the manual requires it. Because the correction acts on volumes of about 38 mL in the standardization and about 19 mL in the unknown, it does not cancel; it lowers the mass percent by about 0.06 points for every 0.05 mL of indicator volume. The value of that volume is unknown, so the reported result may be slightly high."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "One average buret correction. The calculation added the same 0.00167 mL to every volume, but the manual requires reading the correction for each volume from the calibration curve. At the unknown volumes that correction is about -0.06 mL and near zero at the standardization volumes; applying it lowers the mass percent by 0.15 points. This is the largest of the corrections that could be evaluated.",
+            "Wrong density for the standard. The soda ash value of 2.31 g/mL was used for primary-standard Na2CO3 instead of 2.53 g/mL. The effect is about 4 × 10^-5 relative, or -0.002 points: negligible, but wrong.",
+            "Uncorrected mass in the denominator. The mass percent was divided by the balance mass of the unknown while the numerator used a buoyancy-corrected mass. The effect is -0.015 points.",
+            "Acid preparation error. 10 mL of 1 M HCl was added by mistake and 9 mL of concentrated acid afterward. This changes only the nominal concentration, not the standardized value, but it means the solution was not the intended 0.1 M and that the standardization — not the label — is the only real knowledge of its concentration.",
+            "End-point judgment. The blue-to-green change is subjective and the volume added after boiling varied from 0.1 to 0.3 mL. Titrating dropwise near the end, viewing against a white background next to a reference flask, would cut this.",
+            "Only three replicates. Each standard deviation rests on two degrees of freedom, so the s values themselves are poorly known."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Read together, the numbers in Table 5 make a specific claim: the random error is small, but the systematic error that can be evaluated is larger than the random error, and it is one-directional. That is why the mean should be quoted as about 47.1 %, with the true value more likely slightly below the reported 47.12 % than above it. The 0.11 % RSD describes the titration, not the answer."
+        },
+        {
+          "type": "paragraph",
+          "text": "The improvements follow directly. Run the indicator blank in triplicate and subtract it, apply the buret correction per volume from the fitted curve instead of as a single average, use 2.53 g/mL for the primary standard, put the corrected mass in the denominator, and add replicates so the standard deviations carry more than two degrees of freedom. None of these is difficult; together they would remove the largest known bias."
+        }
+      ]
+    }
+  ],
+  "takeaways": [
+    "HCl was standardized at 0.1096 M (RSD 0.35 %) and unknown #246 contains 47.12 % Na2CO3 (replicates 47.08, 47.12, 47.18 %; s = 0.050 %, RSD 0.11 %).",
+    "Every alternative treatment that could be evaluated lowers the mean, the worst being the interval-specific buret correction at -0.15 points — 0.16 points in combination.",
+    "The systematic uncertainty is larger than the replicate scatter, so the honest answer is about 47.1 %, more likely below the reported figure than above it."
+  ],
+  "companion": {
+    "slug": "mass-khp-by-potentiometric-titration",
+    "label": "Base side: potentiometric KHP",
+    "text": "The other half of the same bench: an NaOH solution standardized against KHP and three unknowns read with a glass pH electrode instead of an indicator. The buret calibration is literally the same table — five 10 mL intervals, twice, mean +0.0017 mL — which is why the two reports make a useful pair."
+  }
+}

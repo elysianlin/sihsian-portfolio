@@ -1,0 +1,885 @@
+{
+  "title": "Multi-step Synthesis of an Azo Dye (Para Red)",
+  "course": "CHEM 352L — Organic Chemistry Laboratory · Lab 04",
+  "keywords": [
+    "Azo dye",
+    "Diazo coupling",
+    "N-acylation",
+    "Bromination",
+    "APCI mass spectrometry",
+    "Melting point"
+  ],
+  "abstract": "Aniline was converted to the azo dye Para Red, 1-(4-bromophenylazo)-2-naphthol, in four consecutive steps over four weeks: N-acylation of aniline to acetanilide, bromination of acetanilide to p-bromoacetanilide, acid hydrolysis of the amide to p-bromoaniline, and diazotization of that amine followed by coupling with 2-naphthoxide. The first three products were characterized by mass, melting point, ATR-IR and APCI mass spectrometry. After a week of drying, the isolated masses were 1.974 g of acetanilide (133.3 % of the theoretical yield, so the product was neither dry nor pure), 0.400 g of p-bromoacetanilide (41.8 %) and 0.104 g of p-bromoaniline (26.2 %). The melting points of p-bromoacetanilide (167 °C) and p-bromoaniline (60.9 °C) fell within the literature ranges, while acetanilide at 106.5 °C was 6.5 °C below its range. The IR spectra showed the expected change of functional groups — the two N–H bands of the primary amine replaced by one broad amide N–H and an amide C=O, then the para-substitution band near 820 cm-1, and finally the sharp primary-amine doublet again — and the APCI spectra showed the expected [M+H]+ ions, including the 1:1 79Br/81Br doublet at m/z 214/216 and 172/174. Diazonium ion coupled with 2-naphthoxide gave an orange-red dye on cotton cloth, but the dye was not isolated and no mass spectrum of it was obtained.",
+  "metrics": [
+    {
+      "value": "133.3 %",
+      "label": "Step 1 yield",
+      "note": "1.974 g after a week"
+    },
+    {
+      "value": "41.8 %",
+      "label": "Step 2 yield",
+      "note": "0.400 g dry"
+    },
+    {
+      "value": "26.2 %",
+      "label": "Step 3 yield",
+      "note": "0.104 g dry"
+    },
+    {
+      "value": "214 / 216",
+      "label": "Br isotope doublet",
+      "note": "1:1 at m/z"
+    }
+  ],
+  "sections": [
+    {
+      "id": "introduction",
+      "label": "01",
+      "title": "Introduction & Objectives",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This is a multi-step synthesis in which the product of each step is the starting material for the next, so the purity and the yield of every step decide whether the sequence can be carried on at all. Aniline is first acylated, then brominated, then deprotected; the p-bromoaniline that results is converted into a diazonium salt and coupled with 2-naphthol to give the azo dye Para Red, 1-(4-bromophenylazo)-2-naphthol."
+        },
+        {
+          "type": "paragraph",
+          "text": "The four steps are chosen so that each one solves a problem created by the one before it. The amide of step 1 keeps the nitrogen from over-directing and oxidizing during bromination, the amide is then removed so the amine can be diazotized, and the diazonium ion — stable only in the cold — is trapped immediately by a strongly activated aromatic ring. Characterization at every stage is what makes such a chain trustworthy: a melting point, an IR spectrum and a mass spectrum have to agree before material is carried forward."
+        },
+        {
+          "type": "numbers",
+          "items": [
+            "Convert aniline to acetanilide by N-acylation with acetic anhydride.",
+            "Brominate acetanilide with bromine generated in situ from potassium bromate and HBr, isolating the para isomer.",
+            "Hydrolyse the amide to p-bromoaniline and recover the free amine by neutralization.",
+            "Diazotize p-bromoaniline in the cold and couple the diazonium ion with 2-naphthoxide to give Para Red on cotton cloth.",
+            "Identify each intermediate by mass, melting point, ATR-IR and APCI mass spectrometry, and calculate the yield of each step."
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "Hypothesis",
+          "text": "If each step is carried out as written, then every intermediate will show the IR and mass-spectral signature of its functional group — an amide C=O replacing the amine N–H pair, a para-substitution band replacing the monosubstituted pattern, and then the amide C=O disappearing again — and the final diazonium ion will couple with 2-naphthoxide to give an orange-red dye. Yields are expected to fall from step to step because material is lost in every transfer, filtration and drying."
+        }
+      ]
+    },
+    {
+      "id": "theory",
+      "label": "02",
+      "title": "Background & Theory",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The overriding logic of the sequence is protection. Aniline is a strongly activated, easily oxidized aromatic amine: brominated directly it would polybrominate and oxidize. Converting it to acetanilide delocalizes the nitrogen lone pair into the carbonyl, so the ring is far less reactive toward an electrophile and the amide group is bulky enough to shield the ortho positions — which leaves clean monobromination at the para position."
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 1 is a nucleophilic acyl substitution. The nitrogen lone pair of aniline adds to one carbonyl of acetic anhydride, the tetrahedral intermediate collapses and acetate leaves (as acetic acid after proton transfer), giving acetanilide. No Lewis acid such as AlCl3 is added, because it would promote Friedel–Crafts C-acylation of the ring instead of N-acylation. Glacial acetic acid is the solvent, which keeps the equilibrium on the amide side, and water is added at the end to hydrolyse the excess anhydride."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "Step 1:  PhNH2 + (CH3CO)2O  →  PhNHCOCH3 + CH3CO2H",
+            "(CH3CO)2O + H2O  →  2 CH3CO2H   (quench at the end of the reflux)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 2 generates bromine in the flask rather than handling the liquid element. Bromate oxidizes bromide in acid, and each bromate delivers three molecules of bromine, so one equivalent of KBrO3 supplies up to three equivalents of Br2:"
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "BrO3- + 5 Br- + 6 H+  →  3 Br2 + 3 H2O"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The acetamido group is an ortho/para director: with bromine ortho or para the arenium ion has a resonance form that places the positive charge on nitrogen, and since the ortho positions are hindered by the bulky amide, the para product dominates. Sodium bisulfite then reduces any unreacted bromine to bromide, removing the orange color so that no bromine contaminates the product or escapes during filtration. By contrast, brominating acetophenone would send the bromine meta, because the acetyl group is electron-withdrawing."
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 3 removes the protecting group by acid hydrolysis. Protonation of the amide carbonyl makes the carbon susceptible to attack by water, the tetrahedral intermediate expels acetic acid, and the anilinium ion remains — soluble in the acidic solution. Adding NaOH to the cooled mixture until red litmus just turns blue deprotonates the anilinium ion and the neutral, much less soluble p-bromoaniline precipitates. Hydrolysis in base is also possible (hydroxide attacks the carbonyl and the amide anion is displaced, giving the carboxylate and the free amine), but base-promoted amide hydrolysis is usually slower."
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 4 is the dye-forming step. Sodium nitrite and HCl generate nitrous acid, which gives the nitrosonium ion; the amine attacks it and, after proton transfers and loss of water, the aryl diazonium ion Ar–N≡N+ is formed. It survives only at low temperature, so it is made in an ice bath. Free nitrous acid is detected with starch–iodide paper, which turns blue-black once all the amine has been consumed. 2-Naphthol is deprotonated by NaOH to the 2-naphthoxide ion, a very strong nucleophile that attacks the terminal nitrogen of the diazonium ion — an electrophilic aromatic substitution at C-1 of the naphthalene ring — giving the azo compound."
+        },
+        {
+          "type": "paragraph",
+          "text": "Para Red is colored because the two aromatic rings are joined through the azo group into one extended conjugated π system. That lowers the energy gap between filled and empty orbitals, so the molecule absorbs in the blue–green region of the visible spectrum and the light that is transmitted is the complementary orange-red."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "Step 4:  ArNH2 + NaNO2 + 2 HCl  →  ArN2+Cl- + NaCl + 2 H2O",
+            "ArN2+ + 2-naphthoxide  →  Ar-N=N-(2-naphthol)  (Para Red)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Characterization rests on three independent measurements. A pure compound melts over a narrow range at its literature value, while impurities and residual solvent lower and broaden the range. In the ATR-IR, a primary amine shows two N–H stretches at 3500–3300 cm-1, a secondary amide shows one N–H near 3300 cm-1 and a strong amide I C=O at 1700–1650 cm-1, and an acid anhydride shows two C=O stretches near 1820 and 1750 cm-1; aromatic C–H appears above 3000 cm-1 and aromatic C=C at 1600–1450 cm-1. APCI in positive mode gives the protonated molecule [M+H]+, and the lab manual computes it from the average molar mass plus 1.008 while the instrument measures individual isotopologues — so the monoisotopic values are the ones to compare against. For a compound containing one bromine, 79Br and 81Br (about 50.7 % and 49.3 %) produce two peaks of nearly equal height two mass units apart."
+        }
+      ]
+    },
+    {
+      "id": "procedure",
+      "label": "03",
+      "title": "Materials & Procedure",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Week 1: aniline (1.020 g), glacial acetic acid (2.6 mL), acetic anhydride (1.367 g), 10 mL round-bottom flask, reflux condenser, ice-cold water, Buchner funnel.",
+            "Week 2: acetanilide (0.605 g), crushed potassium bromate (0.255 g), glacial acetic acid (6.1 mL), concentrated HBr (about 1 mL), 33 % sodium bisulfite, ice-cold water.",
+            "Week 3: p-bromoacetanilide (0.494 g), 95 % ethanol (1.3 mL), 12 M HCl (1.0 mL), hot water (5 mL), 7.335 g of ice, 6 M NaOH (2.0 mL plus more), red litmus paper.",
+            "Week 4: p-bromoaniline (0.102 g), 3 M HCl (1.6 mL), 1.0 M NaNO2 (2.0 mL), 2-naphthol (0.292 g), 1 M NaOH (4 mL), starch–iodide paper, white cotton cloth.",
+            "Instruments: capillary melting-point apparatus; Agilent MicroLab ATR spectrometer (4000–650 cm-1, 16 sample and 16 background scans, 4 cm-1 resolution, Happ–Genzel apodization); Advion CheMS Express (APCI, positive and negative mode)."
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "Safety",
+          "text": "Safety goggles and gloves were worn throughout. Acetic anhydride (weighed in the hood — corrosive, lachrymatory and strongly odorous), glacial acetic acid, concentrated HBr and 12 M HCl are corrosive, and bromine is generated in step 2. 6 M NaOH is corrosive, sodium nitrite is an oxidizer and toxic, and aniline, p-bromoaniline and 2-naphthol are all toxic. The reflux apparatus was never closed to the atmosphere and was secured with a screw cap and an o-ring, with vacuum grease at the joint."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Week 1 — Acetanilide",
+              "text": "Aniline (1.020 g), glacial acetic acid (2.6 mL) and acetic anhydride (1.367 g) were combined in a 10 mL round-bottom flask with a stir bar and fitted with a reflux condenser. The mixture was refluxed 15 min, cooled until warm, and 1.25 mL of DI water was added through the condenser before a further 5 min of reflux. After cooling, it was poured slowly into about 7.5 mL of ice-cold water and the flask rinsed with cold water. The precipitate was collected by vacuum filtration, washed with cold water, sucked dry, and weighed in a tared beaker, and its IR and mass spectra were recorded alongside those of aniline and acetic anhydride."
+            },
+            {
+              "title": "Week 2 — p-Bromoacetanilide",
+              "text": "The week-1 product was weighed (assumed dry) and its melting point and IR spectrum taken. Acetanilide (0.605 g), crushed potassium bromate (0.255 g) and glacial acetic acid (6.1 mL) were stirred in a 10 mL Erlenmeyer flask and about 1 mL of concentrated HBr was added, turning the solution orange as bromine formed. The stoppered flask was stirred 30 min at room temperature, poured slowly into 20 mL of ice-cold water and stirred 15 min, and 1 mL of 33 % sodium bisulfite was added until no orange remained and the precipitate was off-white. The solid was filtered, rinsed, weighed, and characterized by IR and mass spectrometry."
+            },
+            {
+              "title": "Week 3 — p-Bromoaniline",
+              "text": "The week-2 product was weighed (assumed dry) and its melting point and IR taken. p-Bromoacetanilide (0.494 g), 95 % ethanol (1.3 mL) and 12 M HCl (1.0 mL) were refluxed with stirring for one hour until the solid dissolved. Hot water (5 mL) was added slowly to redissolve any solid, the mixture was poured onto 7.335 g of ice, and 2.0 mL of 6 M NaOH was added with stirring, with more base until red litmus just turned blue and a precipitate persisted. The solid was filtered, washed with cold DI water, transferred to a tared beaker without being left to dry on the paper, and weighed, and a mass spectrum was obtained."
+            },
+            {
+              "title": "Week 4 — Para Red on cloth",
+              "text": "The week-3 product was weighed (assumed dry) and its IR and melting point taken. 2-Naphthol (0.292 g) was dissolved in 4 mL of 1 M NaOH and cooled in an ice bath. p-Bromoaniline (0.102 g) was dissolved in 1.6 mL of 3 M HCl (gentle warming below 50 °C if needed) and cooled with stirring for 5 min, then 2.0 mL of 1.0 M NaNO2 was added dropwise over three minutes and the solution tested with starch–iodide paper. The naphthoxide solution was diluted with 8 mL of water and a small piece of white cotton was soaked in it for 2–3 minutes, blotted, then covered with the diluted diazonium solution pipetted onto it until the whole cloth was orange-red. The cloth was blotted and dried."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "label": "04",
+      "title": "Results",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Table 1 lists the reagent amounts, the limiting reagent and the theoretical yield of each step; Table 2 gives the isolated masses and yields. Masses were obtained from the difference between weighings of a tared beaker. The reported yields use the mass measured a week after isolation (the manual assumes dry crystals), and the mass weighed on the day of isolation is given alongside it, because the comparison shows that the products were still wet."
+        },
+        {
+          "type": "table",
+          "caption": "Table 1 — Reagents, limiting reagent and theoretical yield. M (g/mol): aniline 93.13, acetic anhydride 102.09, acetanilide 135.17, KBrO3 167.00, p-bromoacetanilide 214.00, p-bromoaniline 171.98, 2-naphthol 144.17, NaNO2 69.00, Para Red 327.18",
+          "headers": [
+            "Step",
+            "Reagent",
+            "Mass / volume",
+            "mmol",
+            "Equiv.",
+            "Theoretical yield"
+          ],
+          "rows": [
+            [
+              "1",
+              "aniline (limiting)",
+              "1.020 g",
+              "10.95",
+              "1.00",
+              "1.480 g acetanilide"
+            ],
+            [
+              "1",
+              "acetic anhydride",
+              "1.367 g",
+              "13.39",
+              "1.22",
+              "—"
+            ],
+            [
+              "2",
+              "acetanilide (limiting)",
+              "0.605 g",
+              "4.476",
+              "1.00",
+              "0.958 g p-bromoacetanilide"
+            ],
+            [
+              "2",
+              "KBrO3 (→ 3 Br2)",
+              "0.255 g",
+              "1.527 (4.581 Br2)",
+              "1.02 Br2",
+              "—"
+            ],
+            [
+              "3",
+              "p-bromoacetanilide (limiting)",
+              "0.494 g",
+              "2.308",
+              "1.00",
+              "0.397 g p-bromoaniline"
+            ],
+            [
+              "4",
+              "p-bromoaniline (limiting)",
+              "0.102 g",
+              "0.593",
+              "1.00",
+              "0.194 g Para Red"
+            ],
+            [
+              "4",
+              "2-naphthol",
+              "0.292 g",
+              "2.026",
+              "3.42",
+              "—"
+            ],
+            [
+              "4",
+              "NaNO2 (2.0 mL, 1.0 M)",
+              "2.00 mmol",
+              "2.000",
+              "3.37",
+              "—"
+            ]
+          ],
+          "align": [
+            "left",
+            "left",
+            "right",
+            "right",
+            "right",
+            "left"
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Table 2 — Isolated masses and percent yields. Wet mass is from the day of isolation, dry mass from a week later. Beaker masses: acetanilide 29.238 g; p-bromoacetanilide 30.494 g; p-bromoaniline 49.646 g",
+          "headers": [
+            "Product",
+            "Theor. (g)",
+            "Wet mass (g)",
+            "Yield (%)",
+            "Dry mass (g)",
+            "Yield (%)",
+            "m.p. (°C)"
+          ],
+          "rows": [
+            [
+              "Acetanilide",
+              "1.480",
+              "3.584 (3.513 after IR/MS)",
+              "242 (237)",
+              "1.974",
+              "133.3",
+              "106.5"
+            ],
+            [
+              "p-Bromoacetanilide",
+              "0.958",
+              "0.860",
+              "89.8",
+              "0.400",
+              "41.8",
+              "167"
+            ],
+            [
+              "p-Bromoaniline",
+              "0.397",
+              "0.180",
+              "45.3",
+              "0.104",
+              "26.2",
+              "60.9"
+            ],
+            [
+              "Para Red (on cloth)",
+              "0.194",
+              "—",
+              "—",
+              "—",
+              "—",
+              "—"
+            ]
+          ],
+          "align": [
+            "left",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right"
+          ]
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "bar",
+            "title": "Yield of steps 1–3, wet versus dry",
+            "yUnit": "percent of theoretical yield",
+            "xKey": "step",
+            "xLabel": "The dashed line is the theoretical yield (100 %)",
+            "series": [
+              {
+                "key": "wet",
+                "label": "Mass on the day of isolation",
+                "role": "secondary"
+              },
+              {
+                "key": "dry",
+                "label": "Mass after drying a week",
+                "role": "primary"
+              }
+            ],
+            "data": [
+              {
+                "step": "Acetanilide",
+                "wet": 242,
+                "dry": 133.3
+              },
+              {
+                "step": "p-Bromoacetanilide",
+                "wet": 89.8,
+                "dry": 41.8
+              },
+              {
+                "step": "p-Bromoaniline",
+                "wet": 45.3,
+                "dry": 26.2
+              }
+            ],
+            "markers": [
+              {
+                "value": 100,
+                "axis": "y",
+                "label": "100 %"
+              }
+            ],
+            "caption": "Every bar drops sharply on drying: acetanilide 3.584 → 1.974 g, p-bromoacetanilide 0.860 → 0.400 g, p-bromoaniline 0.180 → 0.104 g. Step 1 sits above 100 % at both weighings, which no pure product can do."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The step 1 yield exceeds 100 % at both weighings, which is impossible for a pure product, and the mass of each product fell considerably on drying — by 45 %, 53 % and 42 % respectively. The products were therefore wet when first weighed. Even the acetanilide that had a week to dry was still 33 % above the theoretical mass, so it retained water or acetic acid, consistent with its depressed melting point and with the broad O–H/N–H absorption in its IR spectrum."
+        },
+        {
+          "type": "table",
+          "caption": "Table 3 — Observed melting points against literature ranges",
+          "headers": [
+            "Compound",
+            "Observed (°C)",
+            "Literature (°C)",
+            "Comparison"
+          ],
+          "rows": [
+            [
+              "Acetanilide",
+              "106.5",
+              "113–115",
+              "6.5 °C below the range"
+            ],
+            [
+              "p-Bromoacetanilide",
+              "167",
+              "168–170 (166–170 in the notebook)",
+              "within the notebook range, 1 °C below the manual range"
+            ],
+            [
+              "p-Bromoaniline",
+              "60.9",
+              "60–64",
+              "within the range"
+            ]
+          ],
+          "align": [
+            "left",
+            "right",
+            "left",
+            "left"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Only p-bromoacetanilide and p-bromoaniline melt inside their literature ranges. Acetanilide is depressed, which signals impurities or residual solvent — and because the melting point was recorded as a single value rather than a range, its width is unknown."
+        },
+        {
+          "type": "spectrum",
+          "spectrum": {
+            "kind": "ir",
+            "title": "ATR-IR of the three stages, offset for comparison",
+            "xDomain": [
+              650,
+              4000
+            ],
+            "xUnit": "cm-1",
+            "xLabel": "Wavenumber (cm-1), 4000 → 650; traces offset vertically",
+            "tickStep": 500,
+            "height": 400,
+            "traces": [
+              {
+                "label": "p-Bromoaniline (step 3)",
+                "role": "primary",
+                "baseline": 96,
+                "peaks": [
+                  {
+                    "position": 3490,
+                    "height": 0.52,
+                    "width": 16
+                  },
+                  {
+                    "position": 3395,
+                    "height": 0.5,
+                    "width": 15
+                  },
+                  {
+                    "position": 1630,
+                    "height": 0.36,
+                    "width": 20
+                  },
+                  {
+                    "position": 1500,
+                    "height": 0.44,
+                    "width": 18
+                  },
+                  {
+                    "position": 1290,
+                    "height": 0.34,
+                    "width": 22
+                  },
+                  {
+                    "position": 1070,
+                    "height": 0.4,
+                    "width": 26
+                  },
+                  {
+                    "position": 820,
+                    "height": 0.56,
+                    "width": 22
+                  }
+                ]
+              },
+              {
+                "label": "p-Bromoacetanilide (step 2)",
+                "role": "accent",
+                "baseline": 72,
+                "peaks": [
+                  {
+                    "position": 3300,
+                    "height": 0.42,
+                    "width": 55
+                  },
+                  {
+                    "position": 1660,
+                    "height": 0.88,
+                    "width": 20
+                  },
+                  {
+                    "position": 1590,
+                    "height": 0.38,
+                    "width": 16
+                  },
+                  {
+                    "position": 1530,
+                    "height": 0.34,
+                    "width": 16
+                  },
+                  {
+                    "position": 1490,
+                    "height": 0.4,
+                    "width": 16
+                  },
+                  {
+                    "position": 1070,
+                    "height": 0.34,
+                    "width": 24
+                  },
+                  {
+                    "position": 820,
+                    "height": 0.54,
+                    "width": 20
+                  }
+                ]
+              },
+              {
+                "label": "Acetanilide (step 1)",
+                "role": "secondary",
+                "baseline": 48,
+                "peaks": [
+                  {
+                    "position": 3300,
+                    "height": 0.58,
+                    "width": 80
+                  },
+                  {
+                    "position": 1660,
+                    "height": 0.9,
+                    "width": 19
+                  },
+                  {
+                    "position": 1600,
+                    "height": 0.4,
+                    "width": 16
+                  },
+                  {
+                    "position": 1550,
+                    "height": 0.36,
+                    "width": 15
+                  },
+                  {
+                    "position": 1500,
+                    "height": 0.42,
+                    "width": 16
+                  },
+                  {
+                    "position": 750,
+                    "height": 0.52,
+                    "width": 24
+                  },
+                  {
+                    "position": 690,
+                    "height": 0.48,
+                    "width": 22
+                  }
+                ]
+              },
+              {
+                "label": "Aniline (starting material)",
+                "role": "accent",
+                "baseline": 24,
+                "peaks": [
+                  {
+                    "position": 3430,
+                    "height": 0.5,
+                    "width": 18
+                  },
+                  {
+                    "position": 3350,
+                    "height": 0.54,
+                    "width": 17
+                  },
+                  {
+                    "position": 3030,
+                    "height": 0.28,
+                    "width": 24
+                  },
+                  {
+                    "position": 1600,
+                    "height": 0.48,
+                    "width": 18
+                  },
+                  {
+                    "position": 1500,
+                    "height": 0.44,
+                    "width": 18
+                  },
+                  {
+                    "position": 750,
+                    "height": 0.58,
+                    "width": 22
+                  },
+                  {
+                    "position": 690,
+                    "height": 0.5,
+                    "width": 20
+                  }
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "position": 3430,
+                "label": "N–H pair"
+              },
+              {
+                "position": 3300,
+                "label": "amide N–H"
+              },
+              {
+                "position": 1660,
+                "label": "amide C=O"
+              },
+              {
+                "position": 820,
+                "label": "para"
+              }
+            ],
+            "caption": "Read from the bottom up: the two sharp N–H bands of aniline collapse into one broad amide N–H with a strong C=O at 1660 cm-1, the monosubstituted ring pattern at 750/690 gives way to a para band at 820 cm-1, and in the last step the amide C=O disappears and the sharp primary-amine doublet at 3490/3395 cm-1 returns.",
+            "note": "Traces rebuilt from the band positions in Table 4 to about ± 25 cm-1; band widths and vertical offsets are schematic so that the four samples can be compared in one frame."
+          }
+        },
+        {
+          "type": "table",
+          "caption": "Table 4 — Main IR bands (approximate positions) and assignments",
+          "headers": [
+            "Compound",
+            "Bands (cm-1)",
+            "Assignment"
+          ],
+          "rows": [
+            [
+              "Aniline",
+              "~3430 and 3350; ~3030; ~1600, 1500; ~750, 690",
+              "two N–H stretches of a primary amine; aromatic C–H; ring C=C; out-of-plane C–H of a monosubstituted ring"
+            ],
+            [
+              "Acetic anhydride",
+              "~1820 and 1750; ~1100–1000",
+              "C=O stretches (doublet) of the anhydride; C–O–C; no N–H or O–H"
+            ],
+            [
+              "Acetanilide",
+              "~3300 (broad); ≈1660 (strong); ~1600, 1550, 1500; ~750, 690",
+              "secondary-amide N–H broadened by water; amide I (C=O); aromatic C=C and amide II; monosubstituted ring. No two-band N–H pattern of aniline"
+            ],
+            [
+              "p-Bromoacetanilide",
+              "~3300; ~1660; ~1590, 1530, 1490; ~1070; ~820",
+              "amide N–H; amide I; ring C=C and amide II; C–Br and in-plane ring; out-of-plane C–H of a para-disubstituted ring (the 750/690 bands are gone)"
+            ],
+            [
+              "p-Bromoaniline",
+              "~3490 and 3395 (sharp); ~1630; ~1500; ~1290; ~1070; ~820",
+              "primary-amine N–H doublet; N–H bend and C=C; ring C=C; C–N; C–Br; para substitution. No amide C=O band"
+            ]
+          ],
+          "align": [
+            "left",
+            "left",
+            "left"
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Step 1 — the sharp primary-amine N–H pair of aniline is replaced by one broad N–H band near 3300 cm-1 and a strong C=O near 1660 cm-1, and the anhydride C=O doublet at 1820/1750 cm-1 is absent, so no unreacted anhydride remains.",
+            "Step 2 — the amide bands (N–H and C=O) survive, while the monosubstituted ring bands at 750/690 are replaced by the para band near 820 cm-1. The wet sample shows a very broad O–H absorption that is much weaker after drying. Bromination itself gives no unique strong band, since the C–Br stretch lies in the fingerprint region.",
+            "Step 3 — the amide C=O band is gone and the sharp primary-amine doublet at 3490 and 3395 cm-1 appears, which confirms that the protecting group was removed."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The APCI mass spectra of the first three products are summarized in Table 5. Peak positions are those printed on the instrument screen (photographs of the monitor) and the relative heights are approximate, estimated from those photographs."
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "bar",
+            "title": "The bromine isotope pattern of p-bromoacetanilide",
+            "yUnit": "relative intensity (%)",
+            "xKey": "mz",
+            "xType": "number",
+            "xLabel": "m/z in the [M+H]+ region; the two large peaks are two mass units apart",
+            "series": [
+              {
+                "key": "intensity",
+                "label": "Relative intensity",
+                "role": "primary"
+              }
+            ],
+            "data": [
+              {
+                "mz": 214,
+                "intensity": 100
+              },
+              {
+                "mz": 215,
+                "intensity": 8.8
+              },
+              {
+                "mz": 216,
+                "intensity": 98
+              },
+              {
+                "mz": 217,
+                "intensity": 8.6
+              }
+            ],
+            "caption": "One bromine means roughly equal amounts of 79Br and 81Br, so the molecular ion appears as a 1:1 pair at 214 and 216. The small peaks one unit higher are the 13C contributions. For p-bromoaniline the same pattern shifts to 172 and 174."
+          }
+        },
+        {
+          "type": "table",
+          "caption": "Table 5 — Calculated and observed [M+H]+ ions. “Manual” is the average molar mass plus 1.008; “exact” is the monoisotopic value",
+          "headers": [
+            "Compound (formula)",
+            "Manual",
+            "Exact 79Br / 81Br",
+            "Observed m/z",
+            "Interpretation"
+          ],
+          "rows": [
+            [
+              "Acetanilide (C8H9NO)",
+              "136.18",
+              "136.076",
+              "136.0 (base), 137.1",
+              "[M+H]+ and its 13C peak"
+            ],
+            [
+              "p-Bromoacetanilide (C8H8BrNO)",
+              "215.01",
+              "213.986 / 215.984",
+              "~214 and 216 (labelled 215.9)",
+              "[M+H]+, bromine doublet"
+            ],
+            [
+              "p-Bromoaniline (C6H6BrN)",
+              "172.99",
+              "171.976 / 173.974",
+              "171.9 and ~173.9",
+              "[M+H]+, bromine doublet"
+            ],
+            [
+              "Para Red (C16H11BrN2O)",
+              "328.19",
+              "327.013 / 329.011",
+              "not measured",
+              "no spectrum recorded"
+            ]
+          ],
+          "align": [
+            "left",
+            "right",
+            "right",
+            "right",
+            "left"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The observed ions agree with the monoisotopic calculation within the resolution of the instrument. The manual's average-mass calculation runs up to one unit high for the brominated compounds, because the average atomic mass of bromine is 79.90 rather than 78.92. Two small peaks needed explaining: in the spectrum of p-bromoacetanilide a peak at m/z 171.9 is the [M+H]+ of p-bromoaniline and equally the loss of ketene (42.01 u) from the protonated amide — because it is small it is not evidence of an impurity. In the spectrum of p-bromoaniline a peak at 215.9 was labelled by the software as an acetonitrile adduct, but that ion would fall at 213.0/215.0; 215.9 matches the 81Br [M+H]+ of p-bromoacetanilide (215.98), so it may indicate a trace of unhydrolysed starting material. The peak at 228.0 was not assigned, and the negative-ion data (acetanilide, not shown; p-bromoaniline at 150.7, 179.4 and 194.1) were not assigned or used."
+        },
+        {
+          "type": "paragraph",
+          "text": "The diazonium solution gave the positive starch–iodide test described in the procedure, and the cloth soaked in 2-naphthoxide turned orange-red where the diazonium solution was applied. The color is not uniform: most of the cloth is red-orange, with lighter orange areas and some darker brown-red patches. The dye was not isolated, no mass was measured and no mass spectrum of it exists, so step 4 has no percent yield. The theoretical maximum from 0.593 mmol of p-bromoaniline is 0.194 g, and the expected [M+H]+ ions would be m/z 327.0 (79Br) and 329.0 (81Br)."
+        }
+      ]
+    },
+    {
+      "id": "calculations",
+      "label": "05",
+      "title": "Calculations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each step is limited by the aromatic starting material, and each theoretical yield follows from the molar mass of the product. Step 1 is worked in full; the others use the same pattern."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "Step 1  n(aniline) = 1.020 g / 93.13 g/mol = 10.95 mmol",
+            "        n(anhydride) = 1.367 g / 102.09 g/mol = 13.39 mmol  →  aniline limiting",
+            "        m(theor) = 10.95 mmol × 135.17 g/mol = 1.480 g",
+            "        % yield = 1.974 g / 1.480 g × 100 = 133.3 %"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 2 needs care over what counts as the brominating agent. Potassium bromate is not one equivalent of bromine: each bromate delivers three molecules of Br2, so the 1.527 mmol of KBrO3 can supply 4.581 mmol of Br2 against 4.476 mmol of acetanilide. The acetanilide is therefore limiting, but only just — by about 2 %."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "Step 2  n(acetanilide) = 0.605 g / 135.17 g/mol = 4.476 mmol",
+            "        n(Br2 available) = 3 × (0.255 g / 167.00 g/mol) = 3 × 1.527 = 4.581 mmol",
+            "        m(theor) = 4.476 mmol × 214.00 g/mol = 0.958 g",
+            "        % yield = 0.400 g / 0.958 g × 100 = 41.8 %"
+          ]
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "Step 3  n(p-bromoacetanilide) = 0.494 g / 214.00 g/mol = 2.308 mmol",
+            "        m(theor) = 2.308 mmol × 171.98 g/mol = 0.397 g",
+            "        % yield = 0.104 g / 0.397 g × 100 = 26.2 %"
+          ]
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "Step 4  n(p-bromoaniline) = 0.102 g / 171.98 g/mol = 0.593 mmol",
+            "        n(2-naphthol) = 0.292 g / 144.17 g/mol = 2.026 mmol  →  3.4 equiv",
+            "        n(NaNO2) = 2.0 mL × 1.0 M = 2.00 mmol  →  3.4 equiv",
+            "        m(theor) = 0.593 mmol × 327.18 g/mol = 0.194 g"
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "Reading the yields",
+          "text": "The step 1 figure of 133.3 % is not a good reaction — it is wet product. Percent yield above 100 % means the isolated mass contains something other than the target compound, and the 45 % mass loss on drying shows exactly what. Only the step 2 and step 3 figures (41.8 % and 26.2 %) describe how much product was really recovered."
+        },
+        {
+          "type": "paragraph",
+          "text": "The monoisotopic masses follow from the lightest isotope of each element. For p-bromoacetanilide, C8H8BrNO with 79Br gives 8(12.000) + 8(1.008) + 78.918 + 14.003 + 15.995 = 213.986, and the 81Br isotopologue at 215.984; adding a proton gives the observed 214 and 216. The average-mass calculation in the manual uses 79.90 for bromine and therefore lands about one unit high."
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "label": "06",
+      "title": "Discussion & Analysis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Step 1. The reaction clearly occurred: the IR spectrum shows the amide bands and nothing of aniline or of the anhydride, and the mass spectrum has the expected [M+H]+ at m/z 136.0. The yield, though, cannot be read as a meaningful percentage. The dried mass was 133 % of theory, the melting point (106.5 °C) was 6.5 °C below the literature range, and the IR shows a broad O–H/N–H envelope — all three say the crystals retained water and acetic acid. Filtration was followed by only a few minutes of suction and no recrystallization was done. A yield above 100 % is the signature of that, not of a better-than-quantitative reaction. Enough material was nevertheless recovered to start step 2 with 0.605 g."
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 2. The product has the amide bands, the para band at 820 cm-1, and a mass spectrum with the 1:1 bromine doublet at 214/216 and no acetanilide peak at 136 in that region — so the ring was brominated once, at the para position. The melting point of 167 °C agrees with the literature and indicates a reasonably pure product, though a single melting point would not exclude a little ortho isomer or dibromo compound. The yield of 41.8 % is calculated from the dried mass; the wet mass would have given 89.8 %, which shows that more than half of what sat on the filter paper was not product. Real losses are likely too: the solid had to be filtered from 20 mL of acetic acid–water, and material was set aside for IR and MS. The reaction mixture held only a 2 % excess of bromine, so incomplete reaction and a little overbromination cannot be excluded."
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 3. The product shows the melting point (60.9 °C), the IR spectrum (primary-amine doublet, no amide C=O) and the bromine doublet in the mass spectrum expected of p-bromoaniline, so the deprotection worked. The yield of 26.2 % is the lowest of the three. Incomplete hydrolysis is one candidate — the mass spectrum carries a possible trace of p-bromoacetanilide at 215.9 — and incomplete precipitation is another, since base was added only until litmus just turned blue and the product is somewhat soluble in the warm ethanol–water mixture. Filtration losses and the 42 % mass lost on drying account for the rest."
+        },
+        {
+          "type": "paragraph",
+          "text": "Step 4. A colored azo compound formed on the cloth. Because 2-naphthol (3.4 equivalents) and nitrite (3.4 equivalents) were both in large excess, the amount of dye is limited by the 0.593 mmol of diazonium ion, so the theoretical maximum is 0.194 g. The uneven color indicates that the naphthoxide and diazonium solutions were not distributed evenly over the cloth — dye formed where the two solutions met — and the darker brown-red patches may be places where dye or unreacted material accumulated, which was not investigated. Without isolating the dye, the only evidence for its identity is the color and its position in a sequence of characterized intermediates."
+        },
+        {
+          "type": "callout",
+          "label": "The pattern across the four weeks",
+          "text": "Identities are solid; quantities are not. Every intermediate gave the IR and mass-spectral signature its structure demands, and two of the three melting points fell in range. But every yield is an upper limit, because every product was weighed wet, and the two low yields come from isolation losses rather than from reactions that failed."
+        },
+        {
+          "type": "numbers",
+          "items": [
+            "Material used in week 3. After drying, only 0.400 g of p-bromoacetanilide remained, while step 3 needed at least 0.5 g. The notebook records that 0.494 g was used and notes that some came from a neighbour. Because the manual requires all material to be made by the student, the deviation is stated here: the step 3 yield is calculated for the 0.494 g actually used, and the p-bromoaniline of step 3 — and the dye of step 4 — do not come entirely from my own synthesis.",
+            "Wet products. All three products were weighed wet on the day of isolation and had lost 42–53 % of their mass after a week. How dry they were at the later weighing is not known, and the acetanilide at 133 % evidently was not dry. Every yield in Table 2 is therefore an upper limit for pure product.",
+            "Mass lost for analyses. The acetanilide fell from 3.584 g to 3.513 g when samples were taken for the IR and mass spectra. The same happens in the other steps, but only the first was recorded.",
+            "TLC, melting-point ranges and purification. The TLC of acetanilide co-spotted with aniline, described in the manual, is not in the notebook, and the melting points were recorded as single values instead of ranges. No recrystallization was done, so impurities were never removed.",
+            "Mass spectra. The labels printed by the software are not always right — 136.0 for acetanilide was labelled a solvent adduct, and 215.9 for p-bromoaniline an acetonitrile adduct — so the assignments here rest on calculated masses. The relative intensities in the spectra are estimates read from photographs, and no spectrum of the final dye exists.",
+            "Sodium nitrite and the starch–iodide test. The result of the starch–iodide test was not written down. The quantity of nitrite (3.4 equivalents) was large, so diazotization was probably complete, but the excess nitrous acid — which must be destroyed before coupling when 2-naphthol is present in only a small amount — was not addressed."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The clearest improvements are procedural. Dry each product to constant mass — in a vacuum desiccator or an oven kept below the melting point — before weighing and before calculating a yield. Recrystallize acetanilide from hot water and p-bromoacetanilide from ethanol so that the melting point is sharp and in range, and record melting ranges rather than single values. Make the solution distinctly basic and chill it before filtering p-bromoaniline, then wash with ice-cold water only. Finally, take a mass spectrum of the dye (or dissolve it off the cloth) and a visible absorption spectrum to place λmax, and apply the diazonium solution by immersing the cloth so that the color comes out even."
+        },
+        {
+          "type": "callout",
+          "label": "Conclusion",
+          "text": "Aniline was converted to the orange-red azo dye Para Red in four steps. The first three products were identified by their IR spectra (loss of the primary N–H pair and appearance of the amide C=O, then the para-substitution band, then the primary-amine doublet again), by the expected [M+H]+ ions (136.0; 214/216; 172/174) and, for the last two, by melting points inside the literature range (167 °C and 60.9 °C). The dried yields were 133 % (not dry, melting point 6.5 °C low), 41.8 % and 26.2 %, the last two depressed mainly by reaction and isolation losses and by wet products at the first weighing. Coupling the diazonium ion with 2-naphthoxide produced an orange-red dye on cloth, but the dye was not isolated and no mass spectrum or yield of it is available."
+        }
+      ]
+    }
+  ],
+  "takeaways": [
+    "Each intermediate gave its expected IR signature and [M+H]+ ion, including the 1:1 bromine doublet at 214/216 and 172/174.",
+    "Every product was weighed wet: masses fell 42–53 % on drying, and acetanilide's 133 % yield is retained solvent, not a better reaction.",
+    "Identities are established; the yields of steps 2 and 3 (41.8 % and 26.2 %) are the only figures that really describe recovered product."
+  ],
+  "companion": {
+    "slug": "absorbance-spectra-of-food-colorings",
+    "label": "CHEM 250L",
+    "text": "Para Red is orange-red because its conjugated system absorbs in the blue–green. The food-coloring report measures exactly that kind of absorption band and turns it into a calibration curve."
+  }
+}

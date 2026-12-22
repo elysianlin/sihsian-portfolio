@@ -1,0 +1,31 @@
+{
+  "marquee": [
+    "Anhydrous formulation",
+    "Gravimetric analysis",
+    "Acid-base titration",
+    "UV-Vis spectroscopy",
+    "IR & NMR interpretation",
+    "Thin-layer chromatography",
+    "PCR & gel electrophoresis",
+    "Recrystallization",
+    "Uncertainty budgets"
+  ],
+  "strengths": [
+    "Time management",
+    "Self-discipline",
+    "Communication",
+    "Attention to detail"
+  ],
+  "coursework": [
+    "General Chemistry I & II",
+    "Organic Chemistry I & II",
+    "Quantitative Analysis",
+    "General Biology I & II",
+    "Cosmetic Chemistry (CHEM 290R)",
+    "Biochemistry",
+    "Calculus I & Multivariable",
+    "Principles of Physics",
+    "Intro to Programming",
+    "Web Frontend Development"
+  ]
+}

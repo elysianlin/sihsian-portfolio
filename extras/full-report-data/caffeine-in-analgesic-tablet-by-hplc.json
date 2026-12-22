@@ -1,0 +1,538 @@
+{
+  "title": "Caffeine in an Analgesic Tablet by HPLC",
+  "course": "CHEM 250L — Analytical Chemistry",
+  "keywords": [
+    "Reversed-phase HPLC",
+    "UV-vis detection",
+    "Acetaminophen",
+    "Caffeine",
+    "Calibration curve",
+    "Weight percent"
+  ],
+  "abstract": "Reversed-phase HPLC with UV-vis absorbance detection was used to separate acetaminophen and caffeine in a commercial analgesic caplet and to determine the mass percent of caffeine. Five caffeine standards (0.00625, 0.0125, 0.0250, 0.0500 and 0.100 mg mL-1, made by serial dilution of a 0.100 mg mL-1 stock) gave a single dominant peak between 4.048 and 4.060 min, and the least-squares line was y = 1101.8x + 6.83 with R2 = 0.9875. The tablet solution (0.149 g of ground powder dissolved and diluted to 1000 mL) showed a peak at 2.547 min that matched the acetaminophen standard (2.538 min) and a peak at 4.053 min that matched the caffeine standards; symmetry factors were 1.21-1.26 and plate numbers about 11 500 (caffeine) and 15 300 (acetaminophen). The caffeine peak area of 19.0524 mAU min corresponds to 0.01109 ± 0.0057 mg mL-1, that is 11.09 mg of caffeine in the flask and 7.44 % by mass of the tablet powder, reported as 7.4 ± 3.8 wt %. The relative uncertainty of about 52 % comes chiefly from the scatter of only five single-injection standards about the line, and it is the honest limit of this result.",
+  "metrics": [
+    {
+      "value": "7.4 ± 3.8 %",
+      "label": "Caffeine by mass",
+      "note": "in the ground tablet"
+    },
+    {
+      "value": "0.9875",
+      "label": "R² of the curve",
+      "note": "five caffeine standards"
+    },
+    {
+      "value": "0.01109",
+      "label": "mg mL-1 in the flask",
+      "note": "± 0.0057, 95 % interval"
+    },
+    {
+      "value": "52 %",
+      "label": "Relative uncertainty",
+      "note": "dominant limit on the result"
+    }
+  ],
+  "sections": [
+    {
+      "id": "introduction",
+      "label": "01",
+      "title": "Introduction & Objectives",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Over-the-counter headache tablets usually combine two or more active ingredients so that one dose does several jobs at once. Acetaminophen is the analgesic and antipyretic; caffeine is a central-nervous-system stimulant that constricts blood vessels and speeds drug absorption, which is why it is added to headache formulations to prolong relief. Because both are present in one small tablet, neither can be measured by a technique that only sees total absorbance — the two signals would simply add together."
+        },
+        {
+          "type": "paragraph",
+          "text": "High-performance liquid chromatography solves that by separating the mixture first. A liquid mobile phase is pumped at high pressure through a column packed with a stationary phase, and each component divides its time between the two phases according to polarity. In the reversed-phase mode used here the stationary phase is non-polar (a C18 layer on silica) and the mobile phase is the more polar mixture, so the more polar compound is carried through faster and the less polar compound is retained longer. Only after the column does a detector see one compound at a time."
+        },
+        {
+          "type": "paragraph",
+          "text": "Detection here is ultraviolet-visible absorbance at 215 nm, where both actives absorb, and the resulting peak area is proportional to the amount injected. Retention time identifies the compound, peak area quantifies it against standards run under identical conditions. That two-part logic is the whole method, and this report leans on both halves: the tablet is identified by matching retention times, and the caffeine is quantified by interpolation on a five-point curve."
+        },
+        {
+          "type": "numbers",
+          "items": [
+            "Prepare a set of caffeine standards spanning roughly a decade in concentration by serial dilution of a single stock.",
+            "Separate acetaminophen and caffeine on a C18 column with an isocratic acetonitrile mobile phase and detect at 215 nm.",
+            "Identify the two actives in the tablet by matching their retention times to the standards, not by assuming the peak order.",
+            "Convert the tablet's caffeine peak area into a concentration through the calibration line, then into a mass percent of the tablet.",
+            "State the result with a propagated uncertainty and identify which part of the measurement actually limits it."
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "The honest headline",
+          "text": "A calibration that passes on R² can still hand back an answer whose interval spans half its own value. Here the caffeine content is 7.4 wt % and the interval is ± 3.8 wt %: the number is real, but the precision is set by the calibration, not by the tablet."
+        }
+      ]
+    },
+    {
+      "id": "theory",
+      "label": "02",
+      "title": "Background & Theory",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Retention in reversed-phase HPLC follows polarity. Water is the strong (polar) solvent and acetonitrile the weaker one; the mobile phase here is about 11 % acetonitrile buffered with a little triethylamine and acetic acid, which keeps the silanol groups on the silica from interacting with basic analytes and producing tailed peaks. Acetaminophen carries a phenol and an amide and is the more polar of the two actives, so it spends less time associated with the C18 chains and elutes first. Caffeine is less polar and retained longer. That predicted order is exactly what the chromatograms show, and it is worth noticing that the identification is supported by the chemical argument as well as by the retention time."
+        },
+        {
+          "type": "paragraph",
+          "text": "Both compounds absorb in the ultraviolet because of their aromatic rings and carbonyl groups. At 215 nm the absorption is strong and both analytes respond, which is why that wavelength was chosen; the mobile phase is also largely water, and acetonitrile was preferred over methanol partly because its ultraviolet cut-off lies lower, so the background does not swamp the analyte signal. According to the Beer-Lambert law the absorbance of the flow cell is proportional to concentration over a limited range, and the integrator turns that absorbance-time profile into a peak whose area is proportional to the amount of analyte that passed through."
+        },
+        {
+          "type": "paragraph",
+          "text": "Quantification is by external standards: a series of solutions of known caffeine concentration is injected under identical conditions, and a least-squares line of area against concentration is fitted. The unknown is then computed as c = (A - b)/m. The fit only describes the range it covers, which is why the tablet response must fall inside the standards rather than beyond them, and the scatter of the standards about the line - summarized by R2 and by the standard error of the slope - is what eventually determines the uncertainty of the unknown."
+        },
+        {
+          "type": "paragraph",
+          "text": "Two chromatographic descriptors are also reported here. Efficiency is the plate count N, and peak symmetry is the ratio As of the half-widths of a peak at 10 % of its height; both matter because a badly shaped or poorly efficient peak is integrated less reproducibly, which feeds straight into the area and therefore into the answer."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "N = 5.545 (tR / w1/2)^2       (plate count from the half-height width)",
+            "As = B / A  at 10 % height     (symmetry factor, 1.00 = ideal)",
+            "A = m c + b                    (external calibration, least squares per Harris)",
+            "c = (A - b) / m                (unknown by interpolation)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "procedure",
+      "label": "03",
+      "title": "Experimental Procedure",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Safety: acetonitrile is flammable and toxic by inhalation and skin contact, and the mobile phase also contains acetic acid and triethylamine. All mobile-phase preparation and waste handling were done in the fume hood with nitrile gloves and goggles, and organic waste went into the halogen-free solvent container.",
+            "The 0.22 µm nylon syringe filters were flushed with purified water and then with a little of the solution before filling a vial, so that filter extractables did not enter the sample.",
+            "All standards and samples were stored in capped amber vials, because the actives and the dye-free mobile phase are both unnecessary exposures to light."
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Mobile phase",
+              "text": "220 mL of acetonitrile, 4.0 mL of triethylamine and 4.0 mL of acetic acid were diluted to 2 L with purified water, giving about 11 % acetonitrile by volume, and the mixture was degassed before use."
+            },
+            {
+              "title": "Caffeine standards",
+              "text": "A 0.100 mg mL-1 caffeine stock was prepared in purified water. Standards of 0.0500, 0.0250, 0.0125 and 0.00625 mg mL-1 were then made by serial dilution, each time diluting 5.00 mL to 10.00 mL with a volumetric pipet and flask, rinsing the pipet between solutions."
+            },
+            {
+              "title": "Acetaminophen solution",
+              "text": "About 0.05 mg mL-1 acetaminophen was dissolved in purified water in a 250 mL volumetric flask, mixed thoroughly, and about 1 mL was filtered into a capped amber vial."
+            },
+            {
+              "title": "Tablet sample",
+              "text": "The coating was scraped off one caplet with a razor blade and the tablet ground to a fine powder with a clean mortar and pestle. A 0.149 g portion was stirred in 250 mL of purified water and heated gently for 20-30 min with occasional mixing; part of the tablet never dissolved. After cooling, the mixture was transferred quantitatively to a 1000 mL volumetric flask, made to the mark and mixed, then about 1 mL was filtered into an amber vial."
+            },
+            {
+              "title": "Chromatography",
+              "text": "Solutions were injected in the order 0.00625, 0.0125, 0.0250, 0.0500 and 0.100 mg mL-1 caffeine, then acetaminophen, then the tablet. Every solution was loaded as 200 µL, of which the instrument injected 20 µL and used the remainder to rinse the syringe and transfer line."
+            },
+            {
+              "title": "Data treatment",
+              "text": "Retention time and peak area were recorded for every peak. The caffeine standards were fitted by least squares, the tablet's two peaks were assigned by retention-time match, and the caffeine concentration was obtained from the line with its uncertainty propagated through the mass-percent calculation."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Table 1 — Chromatographic conditions as run",
+          "headers": [
+            "Parameter",
+            "Setting"
+          ],
+          "rows": [
+            [
+              "Column",
+              "Thermo Acclaim 300 C18, 150 × 4.6 mm, 3 µm particles, 300 Å pores"
+            ],
+            [
+              "Column temperature",
+              "25.1 °C"
+            ],
+            [
+              "Mobile phase",
+              "Acetonitrile / water / triethylamine / acetic acid, about 11 % acetonitrile"
+            ],
+            [
+              "Flow rate",
+              "1.000 mL min-1 (system pressure about 3370 psi)"
+            ],
+            [
+              "Detection",
+              "UV-vis absorbance at 215 nm"
+            ],
+            [
+              "Injection",
+              "20 µL from a 200 µL load; remainder rinses syringe and line"
+            ],
+            [
+              "Run order",
+              "Caffeine standards low to high, acetaminophen, tablet"
+            ]
+          ],
+          "align": [
+            "left",
+            "left"
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Table 2 — Serial dilution of the caffeine stock",
+          "headers": [
+            "Solution",
+            "Transfer",
+            "Caffeine (mg mL-1)"
+          ],
+          "rows": [
+            [
+              "Stock",
+              "0.100 mg mL-1 prepared directly",
+              "0.100"
+            ],
+            [
+              "Standard 1",
+              "5.00 mL to 10.00 mL",
+              "0.0500"
+            ],
+            [
+              "Standard 2",
+              "5.00 mL to 10.00 mL",
+              "0.0250"
+            ],
+            [
+              "Standard 3",
+              "5.00 mL to 10.00 mL",
+              "0.0125"
+            ],
+            [
+              "Standard 4",
+              "5.00 mL to 10.00 mL",
+              "0.00625"
+            ]
+          ],
+          "align": [
+            "left",
+            "left",
+            "right"
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "Why the load loop matters",
+          "text": "200 µL was loaded to inject 20 µL, so the syringe and the transfer line were rinsed with the same solution between runs. That is a deliberate guard against carry-over from the concentrated 0.100 mg mL-1 standard into whatever follows it, which would otherwise show up as a slightly high peak in the next chromatogram."
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "label": "04",
+      "title": "Results",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Table 3 — The peaks that were recorded, transcribed from the peak tables",
+          "headers": [
+            "Solution",
+            "Peak",
+            "Retention time (min)",
+            "Peak area (mAU min)"
+          ],
+          "rows": [
+            [
+              "Acetaminophen standard",
+              "Acetaminophen",
+              "2.538",
+              "30.2973"
+            ],
+            [
+              "Tablet solution",
+              "Acetaminophen",
+              "2.547",
+              "57.5700"
+            ],
+            [
+              "Tablet solution",
+              "Caffeine",
+              "4.053",
+              "19.0524"
+            ],
+            [
+              "Caffeine standards",
+              "Caffeine",
+              "4.048 - 4.060",
+              "rises with concentration"
+            ]
+          ],
+          "align": [
+            "left",
+            "left",
+            "right",
+            "right"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Each caffeine standard produced one dominant peak between 4.048 and 4.060 min, and the small peaks between 2.5 and 3.8 min stayed below 0.3 mAU min, so they were ignored. The peak areas rise with concentration and give the least-squares line y = 1101.8x + 6.83 with R2 = 0.9875. The residuals are not random: the two lowest standards and the highest standard fall below the line, while the 0.0250 and 0.0500 mg mL-1 standards lie above it. That alternating pattern is the first hint that the uncertainty in the answer will be large."
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "line",
+            "title": "Caffeine calibration as printed",
+            "yUnit": "peak area (mAU min)",
+            "xKey": "c",
+            "xType": "number",
+            "xLabel": "Caffeine concentration, mg mL-1",
+            "domain": [
+              0,
+              0.11
+            ],
+            "series": [
+              {
+                "key": "fit",
+                "label": "y = 1101.8x + 6.83 (R² = 0.9875)",
+                "role": "primary"
+              }
+            ],
+            "data": [
+              {
+                "c": 0,
+                "fit": 6.83
+              },
+              {
+                "c": 0.00625,
+                "fit": 13.72
+              },
+              {
+                "c": 0.0125,
+                "fit": 20.6
+              },
+              {
+                "c": 0.025,
+                "fit": 34.38
+              },
+              {
+                "c": 0.05,
+                "fit": 61.92
+              },
+              {
+                "c": 0.1,
+                "fit": 117.01
+              }
+            ],
+            "markers": [
+              {
+                "value": 0.01109,
+                "axis": "x",
+                "label": "tablet: 0.01109 mg mL-1"
+              }
+            ],
+            "caption": "The positive intercept of 6.83 mAU min means the printed line does not pass through the origin. The tablet's caffeine concentration sits between the two lowest standards, just 0.0048 mg mL-1 above the bottom of the calibrated range.",
+            "note": "The individual standard peak areas were not part of the transcribed peak table, so this figure plots the regression exactly as reported rather than inventing scatter points."
+          }
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "bar",
+            "title": "Retention times: identification by matching, not by assumption",
+            "yUnit": "retention time (min)",
+            "xKey": "peak",
+            "xLabel": "Peak identity in each injection",
+            "series": [
+              {
+                "key": "rt",
+                "label": "Retention time",
+                "role": "primary"
+              }
+            ],
+            "data": [
+              {
+                "peak": "Acetaminophen standard",
+                "rt": 2.538
+              },
+              {
+                "peak": "Tablet, first peak",
+                "rt": 2.547
+              },
+              {
+                "peak": "Tablet, second peak",
+                "rt": 4.053
+              }
+            ],
+            "caption": "The tablet's early peak differs from the acetaminophen standard by only 0.009 min and its late peak sits inside the 4.048-4.060 min window of every caffeine standard. Both assignments also agree with the expected polarity order on a C18 column."
+          }
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "bar",
+            "title": "Peak areas of the recorded signals",
+            "yUnit": "peak area (mAU min)",
+            "xKey": "peak",
+            "xLabel": "Area is only comparable between injections of similar solutions",
+            "series": [
+              {
+                "key": "area",
+                "label": "Peak area",
+                "role": "secondary"
+              }
+            ],
+            "data": [
+              {
+                "peak": "Acetaminophen standard",
+                "area": 30.2973
+              },
+              {
+                "peak": "Tablet acetaminophen",
+                "area": 57.57
+              },
+              {
+                "peak": "Tablet caffeine",
+                "area": 19.0524
+              }
+            ],
+            "caption": "The tablet's acetaminophen peak is nearly twice the standard's, so the tablet carries substantially more acetaminophen than the 0.05 mg mL-1 reference solution. The caffeine peak was not used to judge the tablet's caffeine content directly; it was converted through the curve."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Peak shape and efficiency were good and consistent: symmetry factors fell between 1.21 and 1.26, the plate count was about 11 500 for caffeine and 15 300 for acetaminophen. In other words, the column was not the problem. Whatever limits this measurement lies in the calibration and the sample preparation, not in the separation."
+        },
+        {
+          "type": "callout",
+          "label": "The one number that sets the precision",
+          "text": "The tablet's caffeine concentration is 0.01109 ± 0.0057 mg mL-1. The interval is about half the value itself, so although the answer is 7.4 wt %, the data are only capable of saying that the true content is somewhere roughly between 4 and 11 wt %."
+        }
+      ]
+    },
+    {
+      "id": "calculations",
+      "label": "05",
+      "title": "Calculations",
+      "blocks": [
+        {
+          "type": "formula",
+          "lines": [
+            "c = (A - b) / m = (19.0524 - 6.83) / 1101.8 = 0.01109 mg mL-1",
+            "s(c) = 0.0057 mg mL-1  (from the calibration and 3 degrees of freedom)",
+            "m(caffeine) = 0.01109 mg mL-1 x 1000 mL = 11.09 mg",
+            "wt % = (11.09 mg / 149 mg) x 100 = 7.44 %",
+            "propagated interval: (11.09 ± 5.7) mg in 149 mg -> 7.4 ± 3.8 %",
+            "relative uncertainty: 0.0057 / 0.01109 = 0.514, i.e. about 52 %"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The dilution chain deserves a note, because it is easy to double-count it. The standards were made by serial dilution, but the reported concentrations are those of the standards as injected, so no further dilution factor belongs in the calculation. The tablet's own dilution is already built into the 1000 mL flask volume: the concentration measured is the concentration in the flask, and multiplying by 1000 mL returns the mass that came from the 0.149 g portion."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "N(caffeine) = 5.545 (4.053 / w1/2)^2 ~ 11 500",
+            "N(acetaminophen) = 5.545 (2.547 / w1/2)^2 ~ 15 300",
+            "As = 1.21 to 1.26 for all tablet and standard peaks"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The relative uncertainty of the slope is about 6.5 % (71.6 in 1101.8), which looks tolerable on its own. It becomes 52 % in the concentration because the unknown peak sits close to the intercept, where the line's position is least well known, and because only five standards leave three degrees of freedom. Small wonder that the interval is wide: the measurement is genuinely being made in the least favourable part of the curve."
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "label": "06",
+      "title": "Discussion & Error Analysis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The concentration obtained by interpolation is 0.01109 mg mL-1, and it lies inside the calibration range of 0.00625 to 0.100 mg mL-1, so no extrapolation was involved. Its relative uncertainty of about 52 % is nevertheless the central fact of this report. It comes from the scatter of the standards about the line combined with the fact that only five standards - three degrees of freedom - were used. The tablet peak falls between the two lowest standards, both of which sit below the line, so if the detector's response in that region really is lower than the fitted line, the true concentration is slightly higher than 0.01109 mg mL-1. The direction of that bias is known; its size is not."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sample preparation contributed its own share. The 5.00 mL pipet could not reach the solution at the bottom of the 10.00 mL flasks used for the 0.0250 and 0.0125 mg mL-1 standards, so those solutions had to be poured into a separate container to be transferred, which is an extra opportunity for contamination. The amber vials were rinsed with purified water but not fully dried, so residual water could have diluted some standards slightly. On the tablet side, part of the powder never dissolved even after gentle heating, so the extraction of caffeine may have been incomplete - that would bias the result low, in the opposite direction to the calibration effect described above. Finally, 0.149 g of one ground tablet is a small sample: it cannot be assumed to represent the whole tablet, let alone the batch."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Calibration scatter: with five standards, the residual pattern alternates above and below the line instead of scattering randomly, so the linear model is being asked to do more than the data support.",
+            "Injection precision: every solution was injected once, so the precision of a single peak area could not be evaluated at all - the between-injection repeatability never enters the uncertainty budget because it was never measured.",
+            "Serial dilution: each step multiplies the previous error by another 5.00 mL transfer, and the two lowest standards carry the accumulated error of three or four dilution steps.",
+            "Undissolved tablet: an unknown fraction of the powder, plausibly including some of the active, never went into solution, which makes the reported mass percent a lower bound rather than an estimate with symmetric error.",
+            "Representative sampling: the caffeine is not necessarily distributed evenly through a compressed caplet, so the portion taken may not match the tablet average.",
+            "Temperature and mobile phase: the column was held at 25.1 °C, but retention times shifted by up to 0.012 min between the standards themselves, which is small but shows the run was not perfectly stable."
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Table 4 — What would actually narrow the ± 3.8 wt % interval",
+          "headers": [
+            "Change",
+            "What it fixes",
+            "Expected effect"
+          ],
+          "rows": [
+            [
+              "Inject each standard and the tablet three times",
+              "No precision estimate at all",
+              "Adds real degrees of freedom to the curve"
+            ],
+            [
+              "Add standards at 0.0100 and 0.0150 mg mL-1",
+              "The tablet sits between the two lowest standards",
+              "Interpolate where the sample actually is"
+            ],
+            [
+              "Dilute the tablet further, or inject more",
+              "Sample sits at the bottom of the curve",
+              "Move the peak into the well-described middle"
+            ],
+            [
+              "Dissolve the tablet fully before dilution",
+              "Incomplete extraction",
+              "Removes a known low bias"
+            ],
+            [
+              "Dry the amber vials before use",
+              "Residual water in the standards",
+              "Removes a random dilution error"
+            ],
+            [
+              "Weigh two or three portions of powder",
+              "Single-portion representativeness",
+              "Shows whether the tablet is homogeneous"
+            ]
+          ],
+          "align": [
+            "left",
+            "left",
+            "left"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The most valuable single change is not better glassware but replicate injections. As it stands the uncertainty budget contains the calibration scatter and the volumetric glassware, but nothing that represents the instrument's own repeatability, because that was never sampled. Adding triplicates to the standards and to the tablet would raise the degrees of freedom in the fit and, at the same time, give a direct check on whether the alternating residuals are real curvature or just noise."
+        },
+        {
+          "type": "callout",
+          "label": "What the experiment does establish",
+          "text": "The separation is sound: two actives resolved in an isocratic 11 % acetonitrile run, with symmetry factors near 1.2 and plate counts above 11 000, and both peaks identified by retention time matching plus the expected polarity order. The caffeine content of 7.4 ± 3.8 wt % is a defensible estimate from a single-injection, five-point calibration - and its interval honestly reports how little replication stands behind it."
+        }
+      ]
+    }
+  ],
+  "takeaways": [
+    "Reversed-phase HPLC at 215 nm resolved the tablet's two actives - acetaminophen at 2.547 min and caffeine at 4.053 min - matching the standards to within 0.009 min.",
+    "The five-standard curve, y = 1101.8x + 6.83 with R² = 0.9875, gives 0.01109 ± 0.0057 mg mL-1 caffeine, i.e. 11.09 mg in the flask and 7.4 ± 3.8 wt % of the tablet powder.",
+    "The 52 % relative uncertainty is a calibration problem, not a separation problem: five single injections, three degrees of freedom, and a sample peak sitting next to the intercept."
+  ]
+}

@@ -1,0 +1,1188 @@
+{
+  "title": "Fischer Esterification: Synthesis of Isopentyl Acetate",
+  "course": "CHEM 352L — Organic Chemistry Laboratory · Lab 03",
+  "keywords": [
+    "Fischer esterification",
+    "Isopentyl acetate",
+    "Reflux",
+    "IR spectroscopy",
+    "NMR integration",
+    "Percent yield"
+  ],
+  "abstract": "Isopentyl acetate, the ester responsible for the banana odor, was prepared by a sulfuric-acid-catalyzed Fischer esterification of isopentyl alcohol (1.305 g, 14.80 mmol) with an excess of glacial acetic acid (3.1 mL, 54.15 mmol, 3.66 equivalents) under 10 min of reflux. The crude product was washed with 5 % sodium bicarbonate and water, dried over anhydrous sodium sulfate, and isolated as 1.115 g of liquid. Isopentyl alcohol was the limiting reagent, giving a theoretical yield of 1.927 g and a percent yield of 57.86 %. The IR spectrum of the product shows a strong ester C=O stretch near 1740 cm-1 and C–O stretches near 1240 and 1050 cm-1, with no broad O–H band, which distinguishes it from both starting materials. The 1H NMR integrals (6.33 : 2.90 : 3.39 : 2.00 for the 0.9, 1.3–1.8, 2.0 and 4.1 ppm regions) match the expected 6 : 3 : 3 : 2 pattern within 13 %, and the APT 13C spectrum shows the six expected carbon signals with the correct CH3/CH and CH2/C phases. The spectra show a pure ester; the missing 42 % is attributed to the equilibrium, to the short reaction time, and to losses in the extractions and transfers.",
+  "metrics": [
+    {
+      "value": "57.86 %",
+      "label": "Percent yield",
+      "note": "1.115 g isolated"
+    },
+    {
+      "value": "1.927 g",
+      "label": "Theoretical yield",
+      "note": "alcohol limiting"
+    },
+    {
+      "value": "3.66×",
+      "label": "Acetic acid excess",
+      "note": "54.15 mmol charged"
+    },
+    {
+      "value": "1740 cm-1",
+      "label": "Ester C=O",
+      "note": "no O–H band"
+    }
+  ],
+  "sections": [
+    {
+      "id": "introduction",
+      "label": "01",
+      "title": "Introduction & Objectives",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Esters are formed from a carboxylic acid and an alcohol, and many of them have strong, pleasant odors. Isopentyl (isoamyl) acetate has a characteristic banana-like odor and is used as a flavoring and as an alarm pheromone component of honeybees. In this experiment it was prepared by a Fischer esterification of isopentyl alcohol (3-methyl-1-butanol) with glacial acetic acid, catalyzed by concentrated sulfuric acid."
+        },
+        {
+          "type": "paragraph",
+          "text": "The reaction is reversible, so a strategy is needed to push the equilibrium toward the ester. Here water is not removed; instead the alcohol is the limiting reagent and acetic acid is used in large excess. The crude product was purified by liquid–liquid extraction, which removes the excess acetic acid and the sulfuric acid catalyst, and was characterized by IR and NMR spectroscopy."
+        },
+        {
+          "type": "numbers",
+          "items": [
+            "Synthesize isopentyl acetate from isopentyl alcohol and glacial acetic acid by acid-catalyzed esterification.",
+            "Remove the excess acetic acid and the catalyst by extraction, and dry the organic layer.",
+            "Determine the limiting reagent, the theoretical yield and the percent yield.",
+            "Assess the identity and purity of the product by IR and NMR (1H and APT 13C)."
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "Hypothesis",
+          "text": "If isopentyl alcohol is refluxed with a 3.7-fold excess of acetic acid and an acid catalyst, then the equilibrium is shifted toward the ester and a moderate-to-good yield of isopentyl acetate will be isolated. The product's IR spectrum should lack the broad O–H band of the alcohol and acid and show a strong ester C=O band, and the NMR spectra should match the six-carbon, five-signal pattern of the ester."
+        }
+      ]
+    },
+    {
+      "id": "theory",
+      "label": "02",
+      "title": "Background & Theory",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Fischer esterification combines a carboxylic acid and an alcohol under acid catalysis to give an ester and water. The equilibrium constant for a primary alcohol with acetic acid is of the order of 4, so with equimolar reactants the equilibrium conversion is only about two thirds. Le Chatelier's principle says that adding more of one reactant shifts the equilibrium toward product, so acetic acid was used in about 3.7-fold excess. The sulfuric acid is a catalyst: it protonates the carbonyl and also binds some of the water formed."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "CH3COOH + (CH3)2CHCH2CH2OH --(H2SO4, heat)--> CH3COOCH2CH2CH(CH3)2 + H2O",
+            "K = [ester][H2O] / ([acid][alcohol]) ≈ 4"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The acid-catalyzed mechanism has five steps. The carbonyl oxygen of acetic acid is protonated, giving a resonance-stabilized carbocation in which the positive charge is shared by the carbon and the two oxygens. The alcohol oxygen then attacks the electrophilic carbon. A proton transfer makes one hydroxyl group a good leaving group (-OH2+); the neutral species CH3C(OH)2OR in equilibrium with it is the tetrahedral intermediate. Water leaves, regenerating a second resonance-stabilized carbocation, the protonated ester, and deprotonation gives the ester and regenerates the catalyst. Every step is reversible."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Step 1 — Carbonyl protonation gives a resonance-stabilized carbocation.",
+            "Step 2 — Alcohol oxygen attacks the electrophilic carbonyl carbon.",
+            "Step 3 — Proton transfer converts a hydroxyl into the leaving group -OH2+ (tetrahedral intermediate).",
+            "Step 4 — Loss of water gives the protonated ester.",
+            "Step 5 — Deprotonation gives isopentyl acetate and regenerates H2SO4."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "After reflux the mixture contains the ester, excess acetic acid, sulfuric acid, water and a little unreacted alcohol. Washing with 5 % sodium bicarbonate converts acetic and sulfuric acids to water-soluble sodium salts. The bubbling of CO2 signals that acid is still present, so the bicarbonate washes were vented often. A final water wash removes remaining bicarbonate and salts. The ester is less dense than water and stays in the top layer; it is dried over anhydrous sodium sulfate."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "CH3COOH + NaHCO3 → CH3COONa + H2O + CO2 (gas)"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The product should show an ester C=O stretch at 1735–1750 cm-1 and C–O stretches between 1000 and 1300 cm-1, and no broad O–H band (alcohol 3200–3600 cm-1, carboxylic acid broad 2500–3300 cm-1). The 1H NMR spectrum of CH3COOCH2CH2CH(CH3)2 should give five signals with integral ratio 6 : 3 : 3 : 2, since the 1.5–1.7 ppm region contains CH and CH2 together: a (CH3)2 doublet near 0.9 ppm (6H), CH and CH2 multiplets near 1.5–1.7 ppm (3H), an acetyl CH3 singlet near 2.0 ppm (3H), and an OCH2 triplet near 4.1 ppm (2H), shifted down from about 3.6 ppm in the alcohol. The APT 13C spectrum should show six signals: C=O, OCH2 and CH2 with one phase, and CH, the two equivalent CH3 and the acetyl CH3 with the opposite phase."
+        }
+      ]
+    },
+    {
+      "id": "procedure",
+      "label": "03",
+      "title": "Materials & Procedure",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Table 1 — Reagents (masses and volumes from the notebook)",
+          "headers": [
+            "Compound",
+            "M (g/mol)",
+            "d (g/mL)",
+            "b.p. (°C)",
+            "Amount",
+            "mmol",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Isopentyl alcohol",
+              "88.15",
+              "0.81",
+              "131",
+              "1.305 g",
+              "14.80",
+              "limiting"
+            ],
+            [
+              "Glacial acetic acid",
+              "60.05",
+              "1.049",
+              "118",
+              "3.1 mL (3.252 g)",
+              "54.15",
+              "excess"
+            ],
+            [
+              "Sulfuric acid (conc.)",
+              "98.08",
+              "1.84",
+              "—",
+              "8 drops",
+              "—",
+              "catalyst"
+            ],
+            [
+              "Isopentyl acetate",
+              "130.18",
+              "0.876",
+              "142",
+              "—",
+              "14.80 (theor.)",
+              "product"
+            ],
+            [
+              "Water",
+              "18.02",
+              "1.00",
+              "100",
+              "—",
+              "—",
+              "by-product"
+            ]
+          ],
+          "align": [
+            "left",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right",
+            "left"
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Other materials: 5 % aqueous sodium bicarbonate, distilled water, anhydrous sodium sulfate, spin bar.",
+            "Equipment: 10 mL round-bottom flask, water-cooled reflux condenser, hot plate/stirrer with clamp and stand, 10 mL graduated cylinder, centrifuge tube, pipettes, tared conical vial, balance.",
+            "IR: Agilent MicroLab ATR spectrometer, 4000–650 cm-1, 16 sample and 16 background scans, 4 cm-1 resolution, Happ–Genzel apodization.",
+            "NMR: Magritek Spinsolve 60 MHz benchtop spectrometer — 1H at 4 scans, 90° pulse, 6.55 s acquisition, 15 s repetition; APT 13C at 16 scans, 45° pulse, 3 s repetition. About 1 mL of the neat product was used in the NMR tube.",
+            "Safety: glacial acetic acid and concentrated sulfuric acid are corrosive, so they were measured carefully, vials were capped immediately after each addition, and the sulfuric acid was handled in the hood. The condenser must never be capped, because that would create a closed, heated, acidic system under pressure. Safety goggles and gloves were worn throughout, the hands were washed after touching the sulfuric acid container, and the bicarbonate extractions were vented frequently."
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Charge the flask",
+              "text": "In a clean, dry 10 mL round-bottom flask, 1.305 g of isopentyl alcohol, about 3.1 mL of glacial acetic acid, 8 drops of concentrated sulfuric acid and a spin bar were combined; the flask was capped after each addition."
+            },
+            {
+              "title": "Set up reflux",
+              "text": "The flask was secured over the hot plate and a reflux condenser was attached uncapped, with cooling water in at the bottom and out at the top."
+            },
+            {
+              "title": "Reflux",
+              "text": "The mixture was stirred at reflux for 10 min (heat setting ≈ 5), then removed from the heat and cooled to room temperature."
+            },
+            {
+              "title": "Extract",
+              "text": "The product was transferred to a centrifuge tube and extracted three times with 2 mL portions of 5 % sodium bicarbonate, shaking gently with frequent venting, and once with 1 mL of water. After each extraction the lower aqueous layer was removed with a pipette."
+            },
+            {
+              "title": "Dry",
+              "text": "A pea-sized scoop of anhydrous sodium sulfate was added to the top organic layer; more was added until the liquid was clear."
+            },
+            {
+              "title": "Weigh and characterize",
+              "text": "The dried product was transferred to a tared conical vial and weighed, and the percent yield was calculated. IR spectra of the alcohol, the acid and the product, plus 1H and APT 13C NMR spectra of the product, were recorded."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "label": "04",
+      "title": "Results",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "During the reflux set-up the reaction mixture was a clear liquid. The extraction layers separated with the product as the top (organic) layer and the aqueous layers as bottom layers, and after the fourth extraction no acetic acid odor was detected. The amount of bubbling during the bicarbonate washes and the reflux temperature were not recorded."
+        },
+        {
+          "type": "table",
+          "caption": "Table 2 — Mass of isolated product and percent yield",
+          "headers": [
+            "Quantity",
+            "Value"
+          ],
+          "rows": [
+            [
+              "Tared conical vial",
+              "24.254 g"
+            ],
+            [
+              "Vial with product",
+              "25.369 g"
+            ],
+            [
+              "Mass of crude product (dried)",
+              "1.115 g"
+            ],
+            [
+              "Theoretical yield (limiting reagent: isopentyl alcohol)",
+              "1.927 g"
+            ],
+            [
+              "Percent yield",
+              "57.86 %"
+            ]
+          ],
+          "align": [
+            "left",
+            "right"
+          ]
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "bar",
+            "title": "Mass balance of the esterification",
+            "yUnit": "grams of ester",
+            "xKey": "stage",
+            "xLabel": "Ester, as the theoretical maximum, the isolated product, and the shortfall",
+            "series": [
+              {
+                "key": "grams",
+                "label": "Mass (g)",
+                "role": "primary"
+              }
+            ],
+            "data": [
+              {
+                "stage": "Theoretical",
+                "grams": 1.927
+              },
+              {
+                "stage": "Isolated",
+                "grams": 1.115
+              },
+              {
+                "stage": "Not isolated",
+                "grams": 0.812
+              }
+            ],
+            "caption": "Only 57.86 % of the 1.927 g maximum was actually weighed. The 0.812 g gap is the target of the discussion below."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Table 3 gives the main bands read from the printed spectra. Positions are read from the printouts to about ± 25 cm-1, and the printed peak tables were left empty. Only a very weak absorption remains above 3000 cm-1 in the product spectrum, so no significant amount of the alcohol or of acetic acid survives the work-up."
+        },
+        {
+          "type": "table",
+          "caption": "Table 3 — Main IR bands of the three samples",
+          "headers": [
+            "Sample",
+            "O–H",
+            "sp3 C–H",
+            "C=O",
+            "C–O"
+          ],
+          "rows": [
+            [
+              "Isopentyl alcohol",
+              "~3330 (broad, strong)",
+              "~2955, 2870",
+              "absent",
+              "~1055"
+            ],
+            [
+              "Glacial acetic acid",
+              "3500–2500 (very broad)",
+              "overlapped by O–H",
+              "~1705 (strong)",
+              "~1290 (with ~1410 bend)"
+            ],
+            [
+              "Product (isopentyl acetate)",
+              "absent",
+              "~2960, 2875",
+              "~1740 (strong)",
+              "~1240 (strong), ~1050"
+            ]
+          ],
+          "align": [
+            "left",
+            "left",
+            "left",
+            "left",
+            "left"
+          ]
+        },
+        {
+          "type": "spectrum",
+          "spectrum": {
+            "kind": "ir",
+            "title": "IR spectra: product above the two starting materials",
+            "xDomain": [
+              650,
+              4000
+            ],
+            "xUnit": "cm-1",
+            "xLabel": "Wavenumber (cm-1), 4000 → 650; traces are offset vertically",
+            "tickStep": 500,
+            "height": 400,
+            "traces": [
+              {
+                "label": "Product — isopentyl acetate",
+                "role": "primary",
+                "baseline": 94,
+                "peaks": [
+                  {
+                    "position": 2962,
+                    "height": 0.55,
+                    "width": 22
+                  },
+                  {
+                    "position": 2874,
+                    "height": 0.4,
+                    "width": 20
+                  },
+                  {
+                    "position": 1740,
+                    "height": 1,
+                    "width": 15
+                  },
+                  {
+                    "position": 1464,
+                    "height": 0.34,
+                    "width": 13
+                  },
+                  {
+                    "position": 1384,
+                    "height": 0.28,
+                    "width": 11
+                  },
+                  {
+                    "position": 1367,
+                    "height": 0.24,
+                    "width": 10
+                  },
+                  {
+                    "position": 1240,
+                    "height": 0.74,
+                    "width": 26
+                  },
+                  {
+                    "position": 1050,
+                    "height": 0.62,
+                    "width": 30
+                  },
+                  {
+                    "position": 848,
+                    "height": 0.14,
+                    "width": 16
+                  }
+                ]
+              },
+              {
+                "label": "Isopentyl alcohol",
+                "role": "accent",
+                "baseline": 61,
+                "peaks": [
+                  {
+                    "position": 3330,
+                    "height": 0.82,
+                    "width": 86
+                  },
+                  {
+                    "position": 2960,
+                    "height": 0.55,
+                    "width": 26
+                  },
+                  {
+                    "position": 2875,
+                    "height": 0.42,
+                    "width": 24
+                  },
+                  {
+                    "position": 1465,
+                    "height": 0.32,
+                    "width": 15
+                  },
+                  {
+                    "position": 1383,
+                    "height": 0.3,
+                    "width": 13
+                  },
+                  {
+                    "position": 1058,
+                    "height": 0.8,
+                    "width": 32
+                  },
+                  {
+                    "position": 1020,
+                    "height": 0.45,
+                    "width": 20
+                  }
+                ]
+              },
+              {
+                "label": "Glacial acetic acid",
+                "role": "secondary",
+                "baseline": 28,
+                "peaks": [
+                  {
+                    "position": 3030,
+                    "height": 0.78,
+                    "width": 175
+                  },
+                  {
+                    "position": 1705,
+                    "height": 0.95,
+                    "width": 20
+                  },
+                  {
+                    "position": 1412,
+                    "height": 0.38,
+                    "width": 18
+                  },
+                  {
+                    "position": 1290,
+                    "height": 0.7,
+                    "width": 40
+                  },
+                  {
+                    "position": 1170,
+                    "height": 0.32,
+                    "width": 22
+                  }
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "position": 3330,
+                "label": "O–H absent",
+                "angle": -90
+              },
+              {
+                "position": 2962,
+                "label": "sp3 C–H",
+                "angle": -90
+              },
+              {
+                "position": 1740,
+                "label": "1740 C=O"
+              },
+              {
+                "position": 1240,
+                "label": "1240"
+              },
+              {
+                "position": 1050,
+                "label": "1050"
+              }
+            ],
+            "caption": "The product trace keeps the ester C=O at 1740 cm-1 and the two C–O stretches at 1240 and 1050 cm-1, while the broad O–H envelope of the alcohol (3330 cm-1) and of the acid (2500–3300 cm-1) is gone.",
+            "note": "Traces rebuilt from the band positions in Table 3; band widths and the vertical offsets are schematic so the three samples can be compared in one frame."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The 1H spectrum (4 scans, 60 MHz) was integrated in four windows. Normalizing the OCH2 window to 2.00 gives integrals of 6.33, 2.90 and 3.39 for the other three windows. The water peak near 4.8 ppm is not part of the product, and no signal appears between about 9 and 13 ppm, where a carboxylic acid proton would appear."
+        },
+        {
+          "type": "table",
+          "caption": "Table 4 — 1H NMR integrals of the product and assignments",
+          "headers": [
+            "Window (ppm)",
+            "Integral",
+            "Expected H",
+            "Multiplicity",
+            "Assignment"
+          ],
+          "rows": [
+            [
+              "0.75–1.16",
+              "6.33",
+              "6",
+              "doublet",
+              "(CH3)2CH"
+            ],
+            [
+              "1.25–1.83",
+              "2.90",
+              "3",
+              "multiplets",
+              "CH2 and CH"
+            ],
+            [
+              "1.91–2.15",
+              "3.39",
+              "3",
+              "singlet",
+              "CH3C(=O)O"
+            ],
+            [
+              "3.78–4.32",
+              "2.00",
+              "2",
+              "triplet",
+              "OCH2"
+            ],
+            [
+              "Total",
+              "14.62",
+              "14",
+              "—",
+              "—"
+            ]
+          ],
+          "align": [
+            "left",
+            "right",
+            "right",
+            "left",
+            "left"
+          ]
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "bar",
+            "title": "1H NMR integrals: observed versus expected",
+            "yUnit": "relative integral",
+            "xKey": "window",
+            "xLabel": "Integration window (ppm), normalized to the OCH2 signal at 2.00",
+            "series": [
+              {
+                "key": "observed",
+                "label": "Observed integral",
+                "role": "primary"
+              },
+              {
+                "key": "expected",
+                "label": "Expected hydrogens",
+                "role": "accent"
+              }
+            ],
+            "data": [
+              {
+                "window": "0.9",
+                "observed": 6.33,
+                "expected": 6
+              },
+              {
+                "window": "1.3–1.8",
+                "observed": 2.9,
+                "expected": 3
+              },
+              {
+                "window": "2.0",
+                "observed": 3.39,
+                "expected": 3
+              },
+              {
+                "window": "4.1",
+                "observed": 2,
+                "expected": 2
+              }
+            ],
+            "caption": "Every window lands within 13 % of the expected hydrogen count, and the total is 14.62 against 14 (+4.4 %). The acetyl window at 2.0 ppm is the one that overshoots."
+          }
+        },
+        {
+          "type": "spectrum",
+          "spectrum": {
+            "kind": "proton",
+            "title": "1H NMR of the product with the integration staircase",
+            "xDomain": [
+              0.4,
+              4.95
+            ],
+            "xUnit": "ppm",
+            "xLabel": "d (ppm) from TMS, aromatic-to-aliphatic window; the dashed staircase is the running integral",
+            "tickStep": 0.5,
+            "height": 320,
+            "showIntegral": true,
+            "traces": [
+              {
+                "label": "Product, 1H (4 scans)",
+                "role": "primary",
+                "baseline": 0,
+                "peaks": [
+                  {
+                    "position": 0.92,
+                    "multiplicity": "d",
+                    "coupling": 0.112,
+                    "height": 1,
+                    "width": 0.012,
+                    "integral": 6
+                  },
+                  {
+                    "position": 1.55,
+                    "multiplicity": "q",
+                    "coupling": 0.09,
+                    "height": 0.34,
+                    "width": 0.02,
+                    "integral": 2
+                  },
+                  {
+                    "position": 1.68,
+                    "multiplicity": "m",
+                    "height": 0.22,
+                    "width": 0.04,
+                    "integral": 1
+                  },
+                  {
+                    "position": 2.04,
+                    "multiplicity": "s",
+                    "height": 0.68,
+                    "width": 0.011,
+                    "integral": 3
+                  },
+                  {
+                    "position": 4.1,
+                    "multiplicity": "t",
+                    "coupling": 0.115,
+                    "height": 0.55,
+                    "width": 0.012,
+                    "integral": 2
+                  },
+                  {
+                    "position": 4.78,
+                    "multiplicity": "s",
+                    "height": 0.12,
+                    "width": 0.022
+                  }
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "position": 0.92,
+                "label": "6.33 H"
+              },
+              {
+                "position": 1.55,
+                "label": "2.90 H"
+              },
+              {
+                "position": 2.04,
+                "label": "3.39 H"
+              },
+              {
+                "position": 4.1,
+                "label": "2.00 H"
+              },
+              {
+                "position": 4.78,
+                "label": "H2O"
+              }
+            ],
+            "caption": "The spectrum resolves four product signals: the (CH3)2 doublet at 0.92 ppm, the overlapping CH2/CH multiplets at 1.5–1.7 ppm, the acetyl singlet at 2.04 ppm and the OCH2 triplet at 4.10 ppm. Nothing appears between 9 and 13 ppm, so there is no carboxylic acid proton.",
+            "note": "Peak positions, multiplicities and integrals come from the printed 60 MHz spectrum; line widths are schematic and the small 4.78 ppm singlet is residual water, which is not part of the product."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The APT spectrum (16 scans) shows six numbered signals for the seven carbons, because the two methyl carbons of the isopropyl end are equivalent. Three point up (CH and CH3 carbons) and three point down (C=O and CH2 carbons), as expected for isopentyl acetate. The shifts in Table 5 are taken from the peak listing of the spectrum, and the relative heights of the lines in Figure 5 come from the same listing."
+        },
+        {
+          "type": "table",
+          "caption": "Table 5 — APT 13C signals of isopentyl acetate",
+          "headers": [
+            "d (ppm)",
+            "Carbon",
+            "APT phase",
+            "Rel. height"
+          ],
+          "rows": [
+            [
+              "169.1",
+              "C=O",
+              "down",
+              "-12.4"
+            ],
+            [
+              "61.5",
+              "OCH2",
+              "down",
+              "-46.6"
+            ],
+            [
+              "36.5",
+              "CH2 (middle)",
+              "down",
+              "-40.7"
+            ],
+            [
+              "24.1",
+              "CH",
+              "up",
+              "+36.9"
+            ],
+            [
+              "21.2",
+              "(CH3)2 (2 C)",
+              "up",
+              "+64.8"
+            ],
+            [
+              "19.1",
+              "CH3C=O",
+              "up",
+              "+26.7"
+            ]
+          ],
+          "align": [
+            "right",
+            "left",
+            "left",
+            "right"
+          ]
+        },
+        {
+          "type": "spectrum",
+          "spectrum": {
+            "kind": "carbon",
+            "title": "APT 13C spectrum: three carbons up, three down",
+            "xDomain": [
+              5,
+              185
+            ],
+            "xUnit": "ppm",
+            "xLabel": "d (ppm); upward signals are CH and CH3, downward signals are C=O and CH2",
+            "tickStep": 20,
+            "height": 290,
+            "traces": [
+              {
+                "label": "13C APT (16 scans)",
+                "role": "primary",
+                "baseline": 0,
+                "peaks": [
+                  {
+                    "position": 169.1,
+                    "phase": -1,
+                    "height": 0.45,
+                    "width": 0.9
+                  },
+                  {
+                    "position": 61.5,
+                    "phase": -1,
+                    "height": 1,
+                    "width": 0.85
+                  },
+                  {
+                    "position": 36.5,
+                    "phase": -1,
+                    "height": 0.85,
+                    "width": 0.9
+                  },
+                  {
+                    "position": 24.1,
+                    "phase": 1,
+                    "height": 0.78,
+                    "width": 0.8
+                  },
+                  {
+                    "position": 21.2,
+                    "phase": 1,
+                    "height": 1,
+                    "width": 0.7
+                  },
+                  {
+                    "position": 19.1,
+                    "phase": 1,
+                    "height": 0.62,
+                    "width": 0.7
+                  }
+                ]
+              }
+            ],
+            "annotations": [
+              {
+                "position": 169.1,
+                "label": "169",
+                "angle": -90
+              },
+              {
+                "position": 61.5,
+                "label": "61.5",
+                "angle": -90
+              },
+              {
+                "position": 36.5,
+                "label": "36.5",
+                "angle": -90
+              },
+              {
+                "position": 24.1,
+                "label": "24.1",
+                "angle": -90
+              },
+              {
+                "position": 21.2,
+                "label": "21.2",
+                "angle": -90
+              },
+              {
+                "position": 19.1,
+                "label": "19.1",
+                "angle": -90
+              }
+            ],
+            "caption": "Six signals, six carbons: the carbonyl at 169.1 ppm and the two CH2 carbons at 61.5 and 36.5 ppm point down, while the CH at 24.1 ppm and the two methyl environments at 21.2 and 19.1 ppm point up.",
+            "note": "The phases and shifts are drawn from the APT printout and its peak listing; peak widths are schematic because the printed spectrum was marked by hand."
+          }
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "diverging",
+            "title": "APT 13C phases: three down, three up",
+            "yUnit": "relative signal height",
+            "xKey": "carbon",
+            "xLabel": "Carbon assignment; shifts are 169.1, 61.5, 36.5, 24.1, 21.2 and 19.1 ppm",
+            "series": [
+              {
+                "key": "height",
+                "label": "Key relative height",
+                "role": "accent"
+              }
+            ],
+            "data": [
+              {
+                "carbon": "C=O",
+                "height": -12.4
+              },
+              {
+                "carbon": "OCH2",
+                "height": -46.6
+              },
+              {
+                "carbon": "CH2",
+                "height": -40.7
+              },
+              {
+                "carbon": "CH",
+                "height": 36.9
+              },
+              {
+                "carbon": "(CH3)2",
+                "height": 64.8
+              },
+              {
+                "carbon": "CH3CO",
+                "height": 26.7
+              }
+            ],
+            "caption": "Downward signals are the quaternary carbonyl and the two CH2 carbons; upward signals are CH and CH3. Six carbons with the right phases means one structure, not a mixture."
+          }
+        }
+      ]
+    },
+    {
+      "id": "calculations",
+      "label": "05",
+      "title": "Calculations",
+      "blocks": [
+        {
+          "type": "formula",
+          "lines": [
+            "n(alcohol) = 1.305 g / 88.15 g/mol = 0.014804 mol = 14.80 mmol",
+            "m(AcOH) = 3.1 mL × 1.049 g/mL = 3.252 g",
+            "n(AcOH) = 3.252 g / 60.05 g/mol = 0.05415 mol = 54.15 mmol"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The reaction is 1:1, so the ratio of the two charges identifies the limiting reagent."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "n(AcOH) / n(alcohol) = 54.15 / 14.80 = 3.66 equivalents",
+            "beyond stoichiometric excess = 2.66-fold"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Isopentyl alcohol is therefore the limiting reagent and acetic acid is present in 3.66 equivalents. The notebook calculation of the maximum from acetic acid, 7.0496 g, shows how much larger the acid-based amount is and confirms that the alcohol limits the product."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "m(theor) = 0.014804 mol × 130.18 g/mol = 1.927 g",
+            "m(product) = 25.369 − 24.254 = 1.115 g",
+            "% yield = (1.115 / 1.927) × 100 = 57.86 %",
+            "n(product) = 1.115 g / 130.18 g/mol = 8.57 mmol (of 14.80 mmol possible)"
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "Atom economy",
+          "text": "The only by-product is water, so atom economy is 130.18 / (88.15 + 60.05) × 100 = 87.8 %. A high atom economy does not mean a high yield — 57.86 % of the theoretical mass was actually isolated."
+        },
+        {
+          "type": "paragraph",
+          "text": "For A + B ⇌ C + D with K = x² / [(1 − x)(r − x)] and initial ratio r = n(AcOH) / n(alcohol), the conversion x of the alcohol is given by the quadratic solution below. With K = 4 (a typical literature value, not measured here) and r = 3.66 this gives x = 0.922, or 92 %, against x = 0.667 at r = 1."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "x = [K(1 + r) − √(K²(1 + r)² − 4K(K − 1)r)] / 2(K − 1)",
+            "K = 4, r = 3.66  →  x = 0.922"
+          ]
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "line",
+            "title": "Equilibrium conversion versus acid excess",
+            "yUnit": "conversion of alcohol (%)",
+            "xKey": "ratio",
+            "xType": "number",
+            "xLabel": "r = n(acetic acid) / n(isopentyl alcohol)",
+            "domain": [
+              0,
+              100
+            ],
+            "series": [
+              {
+                "key": "k4",
+                "label": "K = 4",
+                "role": "primary"
+              },
+              {
+                "key": "k3",
+                "label": "K = 3",
+                "role": "secondary",
+                "dashed": true
+              }
+            ],
+            "data": [
+              {
+                "ratio": 1,
+                "k4": 66.7,
+                "k3": 63.4
+              },
+              {
+                "ratio": 1.5,
+                "k4": 78.5,
+                "k3": 75
+              },
+              {
+                "ratio": 2,
+                "k4": 84.5,
+                "k3": 81.4
+              },
+              {
+                "ratio": 2.5,
+                "k4": 88,
+                "k3": 85.3
+              },
+              {
+                "ratio": 3,
+                "k4": 90.3,
+                "k3": 87.9
+              },
+              {
+                "ratio": 3.66,
+                "k4": 92.2,
+                "k3": 90.2
+              },
+              {
+                "ratio": 4,
+                "k4": 93,
+                "k3": 91.1
+              }
+            ],
+            "markers": [
+              {
+                "value": 3.66,
+                "axis": "x",
+                "label": "r = 3.66"
+              }
+            ],
+            "caption": "Moving from equimolar to 3.66 equivalents lifts the K = 4 equilibrium conversion from 67 % to 92 %. The measured 57.86 % sits well under the curve, so the shortfall is kinetics and handling, not equilibrium.",
+            "note": "K was not measured in this experiment; these curves are illustrative values from Eq. 3."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "With a reading uncertainty of 0.001 g for each weighing, the product mass carries u = √(2 × 0.001²) = 0.0014 g. Propagated through the yield calculation together with the alcohol mass, the combined uncertainty is well under one percentage point, so the balance is negligible compared with the losses discussed below."
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "label": "06",
+      "title": "Discussion & Analysis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The spectra show that the product is isopentyl acetate and that the washing removed the acids and the alcohol to an extent the instruments can detect: the IR spectrum has no O–H band and a strong ester C=O, the 1H integrals follow the 6 : 3 : 3 : 2 pattern, and the APT spectrum has six signals with the expected phases. The hypothesis is therefore supported for identity. It is only partly supported for yield: 57.86 % is moderate and in line with the equilibrium nature of the reaction, but well under the ≈ 92 % equilibrium conversion expected for K ≈ 4 and 3.7 equivalents of acid."
+        },
+        {
+          "type": "table",
+          "caption": "Table 6 — Features that confirm the ester and rule out the starting materials",
+          "headers": [
+            "Feature",
+            "Observed?",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Broad O–H near 3330 cm-1",
+              "no",
+              "alcohol absent"
+            ],
+            [
+              "Broad O–H 2500–3500 cm-1, C=O at 1705 cm-1",
+              "no",
+              "acetic acid absent"
+            ],
+            [
+              "C=O near 1740 cm-1",
+              "yes, strong",
+              "ester formed"
+            ],
+            [
+              "C–O near 1240 and 1050 cm-1",
+              "yes",
+              "ester C–O–C"
+            ],
+            [
+              "1H OCH2 at 4.1 ppm (2H)",
+              "yes",
+              "ester (alcohol CH2OH is near 3.6 ppm)"
+            ],
+            [
+              "1H singlet at 2.0 ppm (3H)",
+              "yes",
+              "acetyl CH3"
+            ],
+            [
+              "1H signal at 9–13 ppm",
+              "no",
+              "no COOH proton"
+            ],
+            [
+              "APT: six signals, 3 up / 3 down",
+              "yes",
+              "six unique carbons"
+            ]
+          ],
+          "align": [
+            "left",
+            "left",
+            "left"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The relative deviations of the integrals from the expected values are +5.5 % (0.9 ppm), −3.3 % (1.3–1.8 ppm), +13 % (2.0 ppm) and 0 % (4.1 ppm, the reference), and the total is 14.62 against 14 expected H (+4.4 %). The overshoot of the acetyl window could include a small contribution from residual acetic acid, whose CH3 appears near 2.1 ppm, or from baseline and phase error, but the absence of a COOH signal and of the acid C=O band in the IR argues that any residual acid is small."
+        },
+        {
+          "type": "callout",
+          "label": "Why 57.86 % is below the equilibrium limit",
+          "text": "The reaction was refluxed for only 10 minutes, so equilibrium may not have been reached — this is likely the largest single factor. The rest of the gap is mechanical and solubility loss on a very small scale, not a thermodynamic ceiling."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Short reflux — 10 minutes may be too little to reach equilibrium; likely the largest factor.",
+            "Mechanical losses — ester remains on the walls of the flask, centrifuge tube and pipettes, and part of the top layer can be removed with the aqueous layer during pipetting.",
+            "Solubility in the aqueous layers — the ester is slightly soluble in water (order of 2 g/L), and four washes totalling 9 mL can remove a small amount.",
+            "Volatility — some ester and alcohol can escape through the open top of the condenser or during transfer.",
+            "Hydrolysis — water formed in the reaction, and water added in the washes, can hydrolyze the ester back, especially in the acidic mixture before the bicarbonate wash."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The quantities recorded in the notebook leave four open points. (1) The volume of acetic acid was recorded as about 3.1 mL, measured in a graduated cylinder; this does not affect the yield, which is calculated from the limiting alcohol, but the number of equivalents is approximate. (2) The product was weighed immediately after drying over sodium sulfate, so any water or acetic acid still present would increase the mass — the small water signal in the 1H spectrum indicates a trace, and the yield may therefore be slightly overestimated. (3) No mass spectrum was recorded, so the molecular mass (130.18 g mol-1, C7H14O2) was not confirmed independently of the IR and NMR spectra. (4) The 13C shifts are taken from the peak listing of the spectrum, and the line positions and shapes in the plotted IR and 1H spectra are reconstructed from the printouts (about ± 25 cm-1 and ± 0.05 ppm), so the plots are representations of the spectra, not the original data."
+        },
+        {
+          "type": "paragraph",
+          "text": "A longer reflux — 45 to 60 minutes instead of 10 — would let the mixture approach equilibrium, and removing the water as it forms, with molecular sieves or a Dean–Stark trap, would shift the equilibrium itself; an even larger excess of acetic acid would push it the same way. Back-extracting the aqueous layers with a little ether or ethyl acetate would recover the ester that dissolves in them, and rinsing the sodium sulfate would reduce the product left behind on the drying agent. A simple distillation of the isolated ester would remove the last traces of alcohol and acid, and the odor, the CO2 evolution, the reflux temperature and the final volume should all be recorded next time."
+        },
+        {
+          "type": "callout",
+          "label": "Conclusion",
+          "text": "Isopentyl acetate was prepared by Fischer esterification of isopentyl alcohol with excess acetic acid in 57.86 % yield (1.115 g). The IR spectrum showed the ester C=O (1740 cm-1) and C–O (1240 cm-1) bands and no O–H band, and the 1H and 13C NMR spectra were consistent with the structure of isopentyl acetate, so the product is the ester and is free of significant amounts of the starting alcohol and of acetic acid. The yield could be improved by removing the water or by refluxing longer."
+        }
+      ]
+    },
+    {
+      "id": "pre-lab",
+      "label": "07",
+      "title": "Pre-Lab Questions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The five questions from the pre-lab assignment are answered below in the order they were asked, using the same equilibrium, mechanistic and spectroscopic arguments developed in sections 02 and 06."
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "How is the equilibrium shifted toward the ester?",
+              "text": "By using a large excess of one reactant, glacial acetic acid, which is also the solvent: raising the concentration of one reactant increases the amount of ester present at equilibrium (Le Chatelier's principle). Water is not removed in this experiment, so the acid excess and the choice of the cheaper reagent as the excess are what drive the conversion, with the alcohol as the limiting reagent."
+            },
+            {
+              "title": "What is the mechanism, and what are the tetrahedral intermediate and the resonance-stabilized carbocations?",
+              "text": "The mechanism is the acid-catalysed nucleophilic acyl substitution drawn in section 02. The tetrahedral intermediate is the species whose carbon carries two OH groups and one O+H–R group — the protonated form of the intermediate reached after proton transfer, at the point where one hydroxyl is about to leave as water. The resonance-stabilized carbocations are the protonated acetic acid and the protonated ester, each described by three contributors in which the positive charge is shared by the carbonyl carbon and the two oxygens."
+            },
+            {
+              "title": "Why is the reaction refluxed?",
+              "text": "Reflux holds the mixture at the boiling point of the solvent for an extended time without losing solvent, reagents or product, because the vapour condenses in the water-cooled condenser and returns to the flask. The higher temperature raises the rate of every step of the mechanism, and the condenser is left open so that no pressure builds up."
+            },
+            {
+              "title": "How is the remaining acetic acid removed?",
+              "text": "By extraction with aqueous sodium bicarbonate, which converts the acetic acid (and the sulfuric acid) into water-soluble sodium salts, sodium acetate being the main one, with the release of CO2. The final water wash removes the bicarbonate and the remaining water-soluble material, leaving the ester in the upper organic layer."
+            },
+            {
+              "title": "How do the IR spectra of the alcohol and of the ester differ?",
+              "text": "Isopentyl alcohol shows a broad O–H stretch at 3200–3600 cm-1 and a C–O stretch at 1000–1200 cm-1. The ester shows no broad O–H band but a strong C=O stretch at 1735–1750 cm-1 and C–O stretches at 1000–1300 cm-1. Both show the sp3 C–H stretch at 2850–3000 cm-1."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The answers describe what the experiment actually did: the acid was charged at 3.66 equivalents, the bicarbonate washes released visible CO2 that had to be vented, and the product spectrum lost the broad O–H band while gaining the 1740 cm-1 ester carbonyl and the 1240 cm-1 C–O band."
+        }
+      ]
+    }
+  ],
+  "takeaways": [
+    "The product's IR spectrum has a strong C=O at about 1740 cm-1 and no O–H band, so neither starting material survives the workup.",
+    "1H integrals of 6.33 : 2.90 : 3.39 : 2.00 and six APT signals with 3 up / 3 down match isopentyl acetate exactly.",
+    "57.86 % is below the ≈ 92 % equilibrium conversion, and the short 10-minute reflux is the most likely reason."
+  ]
+}

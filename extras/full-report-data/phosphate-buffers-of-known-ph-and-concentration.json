@@ -1,0 +1,835 @@
+{
+  "title": "Phosphate Buffers of Known pH and Concentration",
+  "course": "CHEM 250L — Experimental Chemistry",
+  "keywords": [
+    "Henderson–Hasselbalch",
+    "Davies equation",
+    "Ionic strength",
+    "Activity coefficient",
+    "Phosphate buffer"
+  ],
+  "abstract": "Five 100.0 mL phosphate buffers were prepared from sodium dihydrogen phosphate monohydrate (137.998 g/mol) and disodium hydrogen phosphate heptahydrate (268.07 g/mol), targeting pH 6.6, 6.8 and 7.0 at total phosphate concentrations of 0.100 M to 0.200 M. Masses were calculated with the Henderson–Hasselbalch equation at pKa2 = 7.20, and each buffer was measured with a calibrated Accumet pH meter. The measured pH of every unadjusted buffer was lower than its target by 0.37 ± 0.04 units (range 0.31–0.41). The deviation is explained quantitatively by the activity coefficients of the phosphate ions at the actual ionic strength of the solutions, 0.14 M to 0.31 M: the same equation corrected with the Davies equation reproduces the measured pH to within 0.04 units, mean difference +0.02 ± 0.02. Each buffer was then brought to its target with 8 to 22 drops of dilute NaOH, and the final pH was within 0.01 units of target in all five trials.",
+  "metrics": [
+    {
+      "value": "5",
+      "label": "Buffers prepared",
+      "note": "100.0 mL each"
+    },
+    {
+      "value": "0.37 ± 0.04",
+      "label": "pH below target",
+      "note": "all five, same direction"
+    },
+    {
+      "value": "0.04",
+      "label": "After Davies correction",
+      "note": "mean residual +0.02"
+    },
+    {
+      "value": "±0.01",
+      "label": "Final pH",
+      "note": "8–22 drops of NaOH"
+    }
+  ],
+  "sections": [
+    {
+      "id": "introduction",
+      "label": "01",
+      "title": "Introduction & Objectives",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A buffer is a mixture of a weak acid and its conjugate base that resists a change in pH when small amounts of strong acid or base are added. Two things have to be right for a buffer to be useful: the pH must be the value asked for, and the total concentration must be high enough that the solution has real capacity to absorb added acid or base. This experiment was the first step in a larger job — five phosphate buffers specified by pH and concentration, required downstream for the isolation of plasmid DNA."
+        },
+        {
+          "type": "numbers",
+          "items": [
+            "Calculate the masses of NaH2PO4·H2O and Na2HPO4·7H2O needed for five 100.0 mL buffers at specified pH and total phosphate concentration.",
+            "Prepare each buffer by weighing, dissolving and diluting to the mark in a volumetric flask.",
+            "Measure the pH of each buffer with a calibrated pH meter, and adjust to the target dropwise with dilute NaOH or HCl.",
+            "Compare the measured pH with the value predicted from the Henderson–Hasselbalch equation, and account for the difference."
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "The tension this report lives in",
+          "text": "The design of these buffers was arithmetically flawless and analytically wrong by almost four tenths of a pH unit. Nothing was misweighed. The equation itself is the approximation — it is written in concentrations, and the meter reads activities. Everything interesting in this report follows from that one sentence."
+        }
+      ]
+    },
+    {
+      "id": "background",
+      "label": "02",
+      "title": "Background & Theory",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Phosphoric acid is triprotic. Near neutral pH the only equilibrium that matters is the second dissociation, H2PO4- ⇌ H+ + HPO4(2-), with pKa2 ≈ 7.20. Sodium dihydrogen phosphate supplies the acid form and disodium hydrogen phosphate supplies the conjugate base, so the pair brackets pH 7 comfortably — a buffer is usually taken to be effective within about one pH unit of its pKa, here pH 6.2 to 8.2."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "pH = pKa + log([HPO4(2-)] / [H2PO4-]) = pKa + log([base] / [acid])"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "When pH equals pKa the two forms are present in equal amounts; below the pKa the acid dominates and above it the base does. Buffer capacity increases with total concentration C = [acid] + [base] and is largest when the two forms are comparable, roughly β ≈ 2.303·C·α(1-α), where α is the fraction in the base form. All five buffers in this experiment sit on the acidic side of pKa2, where α < 0.5."
+        },
+        {
+          "type": "paragraph",
+          "text": "The concentration specified for each buffer in this experiment is the total phosphate concentration C, not the ionic strength. The true ionic strength is larger, because ionic strength weights each ion by the square of its charge. Writing a for the molarity of NaH2PO4 and b for that of Na2HPO4, the ions present contribute Na+ (a), H2PO4- (a), Na+ (2b) and HPO4(2-) (b)."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "I = ½ Σ ci·zi² = ½ [a + a + 2b + b·4] = a + 3b"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A pH electrode does not respond to the concentration of hydronium; it responds to its activity. The activity coefficient γ of each ion depends on its charge and on the ionic strength, so the equilibrium written with activities gains a term the simple equation never had. At zero ionic strength the correction vanishes and the two equations coincide."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "pH = pKa + log([base]/[acid]) + log(γ(HPO4²⁻) / γ(H2PO4⁻))",
+            "log γi = -0.509·zi²·( √I/(1+√I) − 0.3·I )        (Davies equation)",
+            "log(γ₂₋/γ₁₋) = -3 × 0.509 × ( √I/(1+√I) − 0.3·I )"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The ratio of activity coefficients is less than one here, and its logarithm is negative, so the activity-corrected prediction is always lower than the concentration-only prediction. The doubly charged HPO4(2-) is stabilised far more by the ionic atmosphere than the singly charged H2PO4-, which is why the correction enters with a coefficient of 3 and why it grows with ionic strength. That is the whole mechanism behind the shortfall described below."
+        },
+        {
+          "type": "callout",
+          "label": "A design consequence, not just an explanation",
+          "text": "If activity coefficients are ignored at the design stage, the error is predictable in both sign and size — which means it can be designed out. Solving the same equation self-consistently, so that the ionic strength depends on the composition you are calculating, gives proportions very different from the simple ratio (Table 5, Discussion)."
+        }
+      ]
+    },
+    {
+      "id": "procedure",
+      "label": "03",
+      "title": "Experimental Procedure",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            "Safety: goggles were worn for the whole laboratory period and hands were washed as needed. The phosphate salts are of low hazard, but the NaOH and HCl used to adjust the pH are corrosive and were added dropwise.",
+            "Materials: NaH2PO4·H2O (M = 137.998 g/mol); Na2HPO4·7H2O (M = 268.07 g/mol); distilled water; dilute NaOH and HCl; analytical balance; weighing vessels and spatulas; 100.00 mL volumetric flasks; beakers; a stir rod; and an Accumet pH meter with a glass electrode and automatic temperature compensation probe.",
+            "The meter was calibrated before any measurement according to the instrument procedure, using standard buffers bracketing the expected pH with both the electrode and the ATC probe immersed."
+          ]
+        },
+        {
+          "type": "steps",
+          "items": [
+            {
+              "title": "Planning each buffer",
+              "text": "The base/acid ratio came from the Henderson–Hasselbalch equation at pKa2 = 7.20 and the target pH. For pH 6.8, r = 10^(6.8 − 7.2) = 0.398, so the acid form is in excess — as it must be for a pH below the pKa. The two concentrations follow from r and the total C, then the mass of each salt for 100.0 mL follows from m = c × 0.1000 L × M, using the molar mass of the actual hydrated salt. Three of the five trials had to differ from the first two in either concentration or pH, which is how trials 3, 4 and 5 were designed."
+            },
+            {
+              "title": "Weighing",
+              "text": "A clean, dry weighing vessel was tared, and the calculated mass of NaH2PO4·H2O was added with a clean spatula and recorded to 0.001 g. The dibasic salt was weighed in a second vessel. Reagent bottles were closed and the balance area wiped afterwards."
+            },
+            {
+              "title": "Dissolving and diluting",
+              "text": "About 80 mL of distilled water — deliberately short of the final volume — was added and stirred until both salts dissolved. The solution was transferred quantitatively to a 100.00 mL volumetric flask, the beaker rinsed into it with small portions of water, and water added until the meniscus bottom touched the mark at eye level. The flask was stoppered, inverted several times, and labelled with trial number, composition, pH and concentration."
+            },
+            {
+              "title": "Why dissolve before filling",
+              "text": "The solids were dissolved before the final volume was set for two reasons: dissolving them changes the volume of the solution, and a volume can only be set accurately once the solution is homogeneous. The pH must be measured after dilution for the same reason in reverse — the pH depends on the concentrations, so it cannot be read on a solution that is still short of its final volume."
+            },
+            {
+              "title": "Measuring and adjusting pH",
+              "text": "Enough buffer was poured into a clean beaker to immerse both the electrode and the ATC probe; both were rinsed with distilled water and blotted between uses. The electrode was never used to stir — the solution was mixed gently with a stir rod and the reading allowed to stabilise before the initial pH was recorded. If the pH was low, dilute NaOH was added in small portions with mixing and the pH re-read after each addition; near the target the addition became dropwise so the target was not overshot. The number of drops and the final pH were recorded."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "One thing not done that should have been",
+          "text": "The temperature was never written down, and the pH used automatic temperature compensation rather than a recorded value. Temperature enters both the pKa and the 0.509 coefficient in the Davies equation, so a temperature-Davies calculation can only be approximate here. The calibration buffers used are also unrecorded."
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "label": "04",
+      "title": "Results",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Table 1 gives the masses weighed for all five trials and the composition they produce. The weighed masses reproduce the target base/acid ratios to within 0.1 %, so the buffers that went into the flasks were the buffers that were designed."
+        },
+        {
+          "type": "table",
+          "caption": "Table 1 — Preparation of the five 100.0 mL phosphate buffers. \"Base\" is Na2HPO4·7H2O and \"acid\" is NaH2PO4·H2O; concentrations are calculated back from the masses weighed",
+          "headers": [
+            "Trial",
+            "Target pH",
+            "C (M)",
+            "Base (g)",
+            "Acid (g)",
+            "[base] (M)",
+            "[acid] (M)",
+            "Base/acid"
+          ],
+          "rows": [
+            [
+              "1",
+              "6.8",
+              "0.150",
+              "1.145",
+              "1.480",
+              "0.0427",
+              "0.1072",
+              "0.398"
+            ],
+            [
+              "2",
+              "6.8",
+              "0.150",
+              "1.145",
+              "1.480",
+              "0.0427",
+              "0.1072",
+              "0.398"
+            ],
+            [
+              "3",
+              "6.8",
+              "0.200",
+              "1.527",
+              "1.974",
+              "0.0570",
+              "0.1430",
+              "0.398"
+            ],
+            [
+              "4",
+              "7.0",
+              "0.150",
+              "1.556",
+              "1.269",
+              "0.0580",
+              "0.0920",
+              "0.631"
+            ],
+            [
+              "5",
+              "6.6",
+              "0.100",
+              "0.538",
+              "1.103",
+              "0.0201",
+              "0.0799",
+              "0.251"
+            ]
+          ],
+          "align": [
+            "left",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The measured initial pH, the amount of NaOH needed to reach the target, and the final pH are collected in Table 2. In all five trials the initial pH was below target, by an average of 0.37 units with a standard deviation of 0.04. Only NaOH was ever required; no HCl was added in any trial."
+        },
+        {
+          "type": "table",
+          "caption": "Table 2 — Measured pH before and after adjustment. Temperature was not recorded",
+          "headers": [
+            "Trial",
+            "Target pH",
+            "Initial pH",
+            "Initial − target",
+            "NaOH (drops)",
+            "Final pH",
+            "Final − target"
+          ],
+          "rows": [
+            [
+              "1",
+              "6.8",
+              "6.43",
+              "−0.37",
+              "14",
+              "6.80",
+              "±0.00"
+            ],
+            [
+              "2",
+              "6.8",
+              "6.43",
+              "−0.37",
+              "12",
+              "6.80",
+              "±0.00"
+            ],
+            [
+              "3",
+              "6.8",
+              "6.39",
+              "−0.41",
+              "22",
+              "6.80",
+              "±0.00"
+            ],
+            [
+              "4",
+              "7.0",
+              "6.62",
+              "−0.38",
+              "12",
+              "6.99",
+              "−0.01"
+            ],
+            [
+              "5",
+              "6.6",
+              "6.29",
+              "−0.31",
+              "8",
+              "6.61",
+              "+0.01"
+            ]
+          ],
+          "align": [
+            "left",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right"
+          ]
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "bar",
+            "title": "Target, initial and final pH of the five buffers",
+            "yUnit": "pH",
+            "xKey": "trial",
+            "xLabel": "Trials 1–5, each plotted at target, as measured, and after adjustment",
+            "domain": [
+              6.2,
+              7.05
+            ],
+            "series": [
+              {
+                "key": "target",
+                "label": "Target",
+                "role": "secondary"
+              },
+              {
+                "key": "initial",
+                "label": "Initial",
+                "role": "accent"
+              },
+              {
+                "key": "final",
+                "label": "Final",
+                "role": "primary"
+              }
+            ],
+            "data": [
+              {
+                "trial": "1",
+                "target": 6.8,
+                "initial": 6.43,
+                "final": 6.8
+              },
+              {
+                "trial": "2",
+                "target": 6.8,
+                "initial": 6.43,
+                "final": 6.8
+              },
+              {
+                "trial": "3",
+                "target": 6.8,
+                "initial": 6.39,
+                "final": 6.8
+              },
+              {
+                "trial": "4",
+                "target": 7,
+                "initial": 6.62,
+                "final": 6.99
+              },
+              {
+                "trial": "5",
+                "target": 6.6,
+                "initial": 6.29,
+                "final": 6.61
+              }
+            ],
+            "caption": "The initial bars sit visibly below the target bars in every trial, by a remarkably uniform amount. The final bars sit on the target — after 8 to 22 drops of NaOH did the work the calculation was supposed to have done.",
+            "note": "The y-axis starts at pH 6.2 rather than zero; above pH 6.2 the whole experiment happens in a window 0.8 units wide, and a zero-based axis would flatten every difference in the figure."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "Table 3 puts the measured pH beside two predictions: the simple concentration-only Henderson–Hasselbalch value, which by construction equals the target, and the same equation corrected with Davies activity coefficients at the calculated ionic strength. The ionic strength runs from 0.140 M to 0.314 M, and in every trial exceeds the nominal phosphate concentration."
+        },
+        {
+          "type": "table",
+          "caption": "Table 3 — Measured initial pH compared with the simple and the activity-corrected Henderson–Hasselbalch predictions (pKa2 = 7.20)",
+          "headers": [
+            "Trial",
+            "Target pH",
+            "I (M)",
+            "pH, conc. only",
+            "pH, activity",
+            "Measured pH",
+            "Meas. − conc.",
+            "Meas. − activity"
+          ],
+          "rows": [
+            [
+              "1",
+              "6.8",
+              "0.235",
+              "6.80",
+              "6.41",
+              "6.43",
+              "−0.37",
+              "+0.02"
+            ],
+            [
+              "2",
+              "6.8",
+              "0.235",
+              "6.80",
+              "6.41",
+              "6.43",
+              "−0.37",
+              "+0.02"
+            ],
+            [
+              "3",
+              "6.8",
+              "0.314",
+              "6.80",
+              "6.40",
+              "6.39",
+              "−0.41",
+              "−0.01"
+            ],
+            [
+              "4",
+              "7.0",
+              "0.266",
+              "7.00",
+              "6.60",
+              "6.62",
+              "−0.38",
+              "+0.02"
+            ],
+            [
+              "5",
+              "6.6",
+              "0.140",
+              "6.60",
+              "6.25",
+              "6.29",
+              "−0.31",
+              "+0.04"
+            ]
+          ],
+          "align": [
+            "left",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right"
+          ]
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "bar",
+            "title": "Residual after each prediction",
+            "yUnit": "measured − predicted, pH units",
+            "xKey": "trial",
+            "xLabel": "How far the measured pH sits from each prediction — dashed line is perfect agreement",
+            "domain": [
+              -0.5,
+              0.12
+            ],
+            "series": [
+              {
+                "key": "conc",
+                "label": "Concentration only",
+                "role": "accent"
+              },
+              {
+                "key": "activity",
+                "label": "Davies corrected",
+                "role": "primary"
+              }
+            ],
+            "data": [
+              {
+                "trial": "1",
+                "conc": -0.37,
+                "activity": 0.02
+              },
+              {
+                "trial": "2",
+                "conc": -0.37,
+                "activity": 0.02
+              },
+              {
+                "trial": "3",
+                "conc": -0.41,
+                "activity": -0.01
+              },
+              {
+                "trial": "4",
+                "conc": -0.38,
+                "activity": 0.02
+              },
+              {
+                "trial": "5",
+                "conc": -0.31,
+                "activity": 0.04
+              }
+            ],
+            "markers": [
+              {
+                "value": 0,
+                "axis": "y",
+                "label": "agreement"
+              }
+            ],
+            "caption": "One set of bars is three to four tenths of a unit off and all on the same side. The other set sits on the zero line within the width of the marker. The correction does not just shrink the error — it removes its sign."
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": "The number of drops of NaOH required to lift the pH from its initial value to the target is a crude but real measure of buffer capacity. Dividing drops by the pH change gives drops per pH unit of 38, 32, 54, 32 and 25 for trials 1 to 5. Plotted against total concentration, they fall on a line through the origin with a slope of roughly 244 drops per pH unit per mol/L."
+        },
+        {
+          "type": "chart",
+          "chart": {
+            "kind": "line",
+            "title": "Drops of NaOH per unit pH against total buffer concentration",
+            "yUnit": "drops per pH unit",
+            "xKey": "conc",
+            "xType": "number",
+            "xLabel": "Total phosphate concentration, mol/L — the three trials at 0.150 M are shown as separate points",
+            "series": [
+              {
+                "key": "drops",
+                "label": "Drops per pH unit",
+                "role": "primary"
+              }
+            ],
+            "data": [
+              {
+                "conc": 0.1,
+                "drops": 25
+              },
+              {
+                "conc": 0.15,
+                "drops": 32
+              },
+              {
+                "conc": 0.15,
+                "drops": 32
+              },
+              {
+                "conc": 0.15,
+                "drops": 38
+              },
+              {
+                "conc": 0.2,
+                "drops": 54
+              }
+            ],
+            "markers": [
+              {
+                "value": 0.2,
+                "axis": "x",
+                "label": "0.200 M"
+              }
+            ],
+            "caption": "The relationship is close to linear through the origin, which is what buffer capacity should do — β is proportional to C. The three 0.150 M trials scatter from 32 to 38 drops, a spread of about 19 % from drop size alone.",
+            "note": "With five points and drop-counting as the measurement, the slope of 244 is an order-of-magnitude figure, not a calibrated constant."
+          }
+        },
+        {
+          "type": "table",
+          "caption": "Table 4 — Results in the lab-manual format. Name: Elysian Lin. Buffer system: phosphate; volume 100.0 mL",
+          "headers": [
+            "Trial",
+            "Target pH",
+            "I (conc.)",
+            "Na2HPO4 (g)",
+            "NaH2PO4 (g)",
+            "Measured pH",
+            "HCl/NaOH (drops)",
+            "Final pH"
+          ],
+          "rows": [
+            [
+              "1",
+              "6.8",
+              "0.150 M",
+              "1.145",
+              "1.480",
+              "6.43",
+              "0 / 14",
+              "6.80"
+            ],
+            [
+              "2",
+              "6.8",
+              "0.150 M",
+              "1.145",
+              "1.480",
+              "6.43",
+              "0 / 12",
+              "6.80"
+            ],
+            [
+              "3",
+              "6.8",
+              "0.200 M",
+              "1.527",
+              "1.974",
+              "6.39",
+              "0 / 22",
+              "6.80"
+            ],
+            [
+              "4",
+              "7.0",
+              "0.150 M",
+              "1.556",
+              "1.269",
+              "6.62",
+              "0 / 12",
+              "6.99"
+            ],
+            [
+              "5",
+              "6.6",
+              "0.100 M",
+              "0.538",
+              "1.103",
+              "6.29",
+              "0 / 8",
+              "6.61"
+            ]
+          ],
+          "align": [
+            "left",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calculations",
+      "label": "05",
+      "title": "Calculations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sample calculation, trial 1 (pH 6.8, C = 0.150 M, V = 100.0 mL). The ratio first, then the split of the total concentration, then the masses."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "r = 10^(6.8 − 7.20) = 0.3981",
+            "[base] = 0.150 × 0.3981 / 1.3981 = 0.04271 M",
+            "[acid] = 0.150 − 0.04271 = 0.10729 M",
+            "n(base) = 0.04271 × 0.1000 = 4.271 × 10^-3 mol  →  1.145 g Na2HPO4·7H2O",
+            "n(acid) = 0.10729 × 0.1000 = 1.0729 × 10^-2 mol  →  1.481 g NaH2PO4·H2O"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The ionic strength of that same solution, and the activity correction that follows from it."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "I = a + 3b = 0.1073 + 3(0.0427) = 0.2354 M",
+            "√I = 0.4852",
+            "√I/(1+√I) − 0.3I = 0.2557",
+            "log(γ₂₋/γ₁₋) = −3 × 0.509 × 0.2557 = −0.391",
+            "pH = 7.20 + log(0.3983) − 0.391 = 7.20 − 0.400 − 0.391 = 6.41"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The prediction is 6.41 and the meter read 6.43 — a residual of +0.02 units, which is smaller than the 0.02 to 0.04 units a single drop of NaOH shifts the pH near the target. For comparison, the simple equation predicts 6.80 for the same solution: off by 0.37."
+        },
+        {
+          "type": "formula",
+          "lines": [
+            "Drops per pH unit = drops added / (target pH − initial pH)",
+            "Trial 1: 14 / 0.37 = 38    Trial 3: 22 / 0.41 = 54    Trial 5: 8 / 0.31 = 26",
+            "Scaling to 500 mL: all masses × 5 → 5.725 g Na2HPO4·7H2O + 7.403 g NaH2PO4·H2O"
+          ]
+        },
+        {
+          "type": "callout",
+          "label": "An honest residue",
+          "text": "The mean of the five (measured − activity-corrected) residuals is +0.02 with a standard deviation of 0.02. A small positive bias like this is exactly what an approximate model should leave behind: the Davies equation is itself an approximation, and the thermodynamic pKa2 of 7.20 carries its own uncertainty, so the residual is as likely to be in the constants as in the measurement."
+        }
+      ]
+    },
+    {
+      "id": "discussion",
+      "label": "06",
+      "title": "Discussion & Error Analysis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "After adjustment every buffer was within 0.01 pH units of its target, which is the resolution of the meter and finer than the granularity of the method itself: near the target, a single drop moved the pH by roughly 0.02 to 0.04 units. Trials 1 and 2 are true replicates and both started at exactly 6.43, which says that the weighing and preparation are reproducible at the level that matters. They reached pH 6.80 with 14 and 12 drops respectively — a difference of two drops, about 15 % of the addition, which is the honest reproducibility of counting drops by hand."
+        },
+        {
+          "type": "paragraph",
+          "text": "The initial shortfall is the heart of the report. It cannot be a random weighing error: a 0.01 g error changes the base/acid ratio by less than 1 %, which moves the pH by less than 0.005 units, and the observed deviation is nearly two orders of magnitude larger than that. It cannot be an electrode fault either, because the meter was calibrated before the measurements and every trial drifts the same way. What it is, is exactly what the activity coefficients predict — and they predict it quantitatively, including the way the deviation grows with ionic strength: trial 3 at 0.200 M (I = 0.314 M) is off by 0.41 units, while trial 5 at 0.100 M (I = 0.140 M) is off by only 0.31."
+        },
+        {
+          "type": "callout",
+          "label": "The mistake worth writing down",
+          "text": "The manual lists anhydrous Na2HPO4 at 141.96 g/mol, but the reagent on the shelf was the heptahydrate at 268.07 g/mol. An earlier set of five buffers was calculated with the anhydrous molar mass — 0.606 g instead of 1.145 g for pH 6.8 at 0.150 M — and only about 53 % of the intended base went into solution. The error was caught, the masses recalculated with the correct molar mass, and the buffers remade. Only the second set is reported above. The lesson is not subtle: read the formula on the bottle, not the formula in the manual."
+        },
+        {
+          "type": "paragraph",
+          "text": "The drop count has a limit that should be stated plainly rather than hidden in a conversion factor. Buffer capacity near the target is about 0.07 mol per litre per pH unit for trial 1, so lifting the pH by 0.37 in 100 mL takes roughly 2.6 mmol of base — spread over 14 drops, about 0.2 mmol per drop. That implies a NaOH concentration near 4 M if a drop is 0.05 mL, which is not what \"dilute NaOH\" means. Either the drops were larger than assumed, or the hydroxide was more concentrated than labelled, or both. The drop volume and the NaOH concentration were never recorded, so the adjustment cannot be reported in moles at all — only in drops. That is a notebook failure, not a chemistry one."
+        },
+        {
+          "type": "paragraph",
+          "text": "The remaining concerns are smaller but real. The temperature column was left empty, so although the ATC probe compensated the reading, the pKa and the Davies coefficient are both temperature-dependent and could not be corrected properly. The calibration buffers were not recorded. The final pH was measured only once per buffer, so its uncertainty rests entirely on the meter's 0.01-unit resolution rather than on replication. And the adjusted buffers are not quite the buffers that were designed: adding NaOH introduces extra Na+ and shifts the base/acid ratio slightly, so their ionic strength and composition differ a little from Table 1 even though the pH is now correct."
+        },
+        {
+          "type": "table",
+          "caption": "Table 5 — Base/acid ratios and masses needed to hit each target directly if activity coefficients were included in the design, against what was actually weighed. The activity-corrected recipes are self-consistent estimates and would still need pH verification",
+          "headers": [
+            "Trial",
+            "Target pH",
+            "C (M)",
+            "Ratio, simple",
+            "Ratio, activity",
+            "Weighed (g) base / acid",
+            "Corrected (g) base / acid"
+          ],
+          "rows": [
+            [
+              "1",
+              "6.8",
+              "0.150",
+              "0.398",
+              "1.007",
+              "1.145 / 1.480",
+              "2.017 / 1.031"
+            ],
+            [
+              "2",
+              "6.8",
+              "0.150",
+              "0.398",
+              "1.007",
+              "1.145 / 1.480",
+              "2.017 / 1.031"
+            ],
+            [
+              "3",
+              "6.8",
+              "0.200",
+              "0.398",
+              "1.019",
+              "1.527 / 1.974",
+              "2.707 / 1.367"
+            ],
+            [
+              "4",
+              "7.0",
+              "0.150",
+              "0.631",
+              "1.608",
+              "1.556 / 1.269",
+              "2.479 / 0.794"
+            ],
+            [
+              "5",
+              "6.6",
+              "0.100",
+              "0.251",
+              "0.589",
+              "0.538 / 1.103",
+              "0.993 / 0.869"
+            ]
+          ],
+          "align": [
+            "left",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right",
+            "right"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Table 5 is the most useful result in the report. For pH 6.8 the activity-corrected ratio is essentially 1, not 0.398 — the acid and base should be present in nearly equal amounts, not with the acid in 2.5-fold excess. That is 60 to 85 % more base than the simple calculation calls for. Designed this way, the buffers would land on target without a drop of NaOH ever being added, and the adjustment step would shrink to fine verification rather than rescue."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Hydration state of the dibasic salt. The first set of buffers was calculated with the anhydrous molar mass instead of the heptahydrate, giving roughly half the intended base and a lower total concentration. Caught and redone; only the corrected set is reported.",
+            "Activity coefficients ignored at the design stage. A uniform −0.37 ± 0.04 unit offset in all five trials, fully explained post hoc by the Davies equation (residual +0.02 ± 0.02).",
+            "NaOH concentration and drop volume not recorded. The adjustment can only be expressed in drops, and the implied 4 M hydroxide is inconsistent with the label — a documented gap, not a resolved one.",
+            "Temperature and calibration buffers not recorded. ATC handles the reading but not the pKa or the Davies constant, and the calibration cannot be audited after the fact.",
+            "Single final pH reading. No replicates, so the reported uncertainty of the final pH is instrumental resolution rather than a measured standard deviation.",
+            "Dilution after adjustment. The added Na+ and shifted ratio change the ionic strength and composition slightly from the nominal design values, although the pH is now correct."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If this were repeated, the design would include activity coefficients from the start, solved self-consistently because the ionic strength depends on the composition being calculated. The NaOH concentration and a measured drop volume would be recorded, so adjustments could be reported in millimoles. Temperature would be logged, the meter calibrated with buffers bracketing each target rather than only the middle of the range, and the final pH measured in triplicate on a portion of the buffer rather than once in the flask. The 500 mL scaling question from the manual falls straight out of the same arithmetic: concentrations unchanged, every mass multiplied by five, and the base addition scaled with them."
+        },
+        {
+          "type": "paragraph",
+          "text": "The honest summary is that nothing in this experiment was measured badly and nothing was calculated wrongly — but the model used to design the buffers was the wrong model for solutions this concentrated. The error was 0.37 pH units, it was predictable, and it was the same in every trial. That is the signature of an approximation, not of carelessness, and the fact that a one-line correction removes it is the most satisfying result on the page."
+        }
+      ]
+    }
+  ],
+  "takeaways": [
+    "Five 100.0 mL phosphate buffers (pH 6.6–7.0, 0.100–0.200 M) were prepared; every unadjusted buffer measured 0.37 ± 0.04 pH units below target, and every one reached within 0.01 units after 8–22 drops of NaOH.",
+    "The shortfall is the activity coefficient of HPO4(2-) at ionic strengths of 0.14–0.31 M: the Davies-corrected Henderson–Hasselbalch equation reproduces all five measured pH values to within 0.04 units (mean residual +0.02 ± 0.02).",
+    "The first set of buffers was weighed with the anhydrous molar mass instead of the heptahydrate and had to be remade — only the corrected set is reported. NaOH concentration, drop volume and temperature were never recorded, so adjustments can only be given in drops."
+  ],
+  "companion": {
+    "slug": "mass-khp-by-potentiometric-titration",
+    "label": "Same electrode, different job",
+    "text": "That report used a glass electrode to find an equivalence volume and read an apparent pKa off the half-equivalence point. This one uses the same electrode as the final judge of a solution's pH — and the same activity coefficients that lowered that pKa are the whole story of the 0.37-unit shortfall here."
+  }
+}

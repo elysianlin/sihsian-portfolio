@@ -1,0 +1,398 @@
+[
+  {
+    "id": "bradford-assay-protein-standard-curve",
+    "course": "CHEM 250L — Analytical Chemistry",
+    "title": "Protein by the Bradford Assay",
+    "subtitle": "A five-point BSA standard curve at 595 nm, two unknowns, and a blank that was already blue",
+    "performed": "October 20, 2026",
+    "reported": "October 24, 2026",
+    "teaser": "Coomassie blue at 595 nm, a five-point BSA curve that passes at R² = 0.9901 — and a blank that came out blue instead of reddish-brown, which quietly shrank every signal on the plate.",
+    "techniques": [
+      "UV-Vis spectroscopy",
+      "Bradford assay",
+      "Serial dilution",
+      "Regression & confidence intervals",
+      "Limit of quantitation"
+    ],
+    "learnings": [
+      "Built a five-point standard curve from serial dilutions and read the unknowns off the line instead of trusting a single reading.",
+      "Saw what a coloured blank does to a method: 0.2383 absorbance at 595 nm compressed the whole working range.",
+      "Reported an answer with a confidence interval and a limit of quantitation, not just a number."
+    ],
+    "image": "assets/images/reports/bradford-assay-protein-standard-curve.webp",
+    "imageAlt": "Paper collage of Coomassie blue standards in microtubes beside a cuvette",
+    "pdf": "assets/reports/bradford-assay-protein-standard-curve.pdf"
+  },
+  {
+    "id": "isopentyl-acetate-fischer-esterification",
+    "course": "CHEM 352L — Organic Chemistry Laboratory · Lab 03",
+    "title": "Fischer Esterification: Synthesis of Isopentyl Acetate",
+    "subtitle": "Banana oil from isopentyl alcohol and a 3.7-fold excess of acetic acid, with IR and 60 MHz NMR characterization",
+    "performed": "October 20, 2026",
+    "reported": "November 19, 2026",
+    "teaser": "A 3.66-fold excess of acetic acid, ten minutes of reflux, and 1.115 g of banana oil. The spectra say the product is clean — the 57.86 % yield says the reflux was too short.",
+    "techniques": [
+      "Reflux & liquid–liquid extraction",
+      "ATR-IR spectroscopy",
+      "1H and 13C NMR",
+      "Percent yield"
+    ],
+    "learnings": [
+      "Ran a reflux and a full liquid–liquid workup: bicarbonate washes, venting, drying over sodium sulfate.",
+      "Read an IR spectrum for the evidence that matters — the ester carbonyl appearing and the alcohol O–H vanishing.",
+      "Used integration ratios and APT carbon phases to confirm a structure, and separated a real yield from the equilibrium ceiling."
+    ],
+    "image": "assets/images/reports/isopentyl-acetate-fischer-esterification.webp",
+    "imageAlt": "Paper collage illustration of a reflux apparatus beside a vial of golden ester and a banana peel",
+    "pdf": "assets/reports/isopentyl-acetate-fischer-esterification.pdf"
+  },
+  {
+    "id": "para-red-azo-dye-synthesis",
+    "course": "CHEM 352L — Organic Chemistry Laboratory · Lab 04",
+    "title": "Multi-step Synthesis of an Azo Dye (Para Red)",
+    "subtitle": "Acylation, bromination, hydrolysis and diazo coupling from aniline, followed through IR, melting point and APCI mass spectra",
+    "performed": "Four consecutive weeks, October – November 2026",
+    "reported": "November 19, 2026",
+    "teaser": "Four weeks, four reactions, one orange-red cloth. The spectra prove each intermediate formed — the masses prove none of them were dry when weighed.",
+    "techniques": [
+      "Multi-step synthesis",
+      "APCI mass spectrometry",
+      "ATR-IR spectroscopy",
+      "Melting point",
+      "Diazo coupling"
+    ],
+    "learnings": [
+      "Carried one molecule through four consecutive steps and kept track of what was in the flask at each stage.",
+      "Learned to read an isotope pattern — the 1:1 doublet at 214/216 and 172/174 — as proof of bromine rather than as a number.",
+      "Found out that weighing a wet product can report a yield above 100 %, so drying is part of the measurement, not the cleanup."
+    ],
+    "image": "assets/images/reports/para-red-azo-dye-synthesis.webp",
+    "imageAlt": "Paper collage illustration of orange-red dyed socks and cloth beside four beakers tracing a four-step synthesis",
+    "pdf": "assets/reports/para-red-azo-dye-synthesis.pdf"
+  },
+  {
+    "id": "caffeine-in-analgesic-tablet-by-hplc",
+    "course": "CHEM 250L — Analytical Chemistry",
+    "title": "Caffeine in an Analgesic Tablet by HPLC",
+    "subtitle": "Acetaminophen and caffeine pulled apart on a C18 column at 215 nm, and a 52 % relative uncertainty hiding inside the calibration",
+    "performed": "November 17, 2026",
+    "reported": "November 24, 2026",
+    "teaser": "One isocratic run at 215 nm separates the two actives of a headache caplet: acetaminophen at 2.547 min, caffeine at 4.053 min. The curve is good enough to pass, yet the caffeine answer carries ± 3.8 wt % — and the reason is visible in the standards, not the tablet.",
+    "techniques": [
+      "Reversed-phase HPLC",
+      "UV-vis detection at 215 nm",
+      "Serial dilution",
+      "External calibration & residuals",
+      "Column efficiency assessment",
+      "Uncertainty propagation"
+    ],
+    "learnings": [
+      "Ran an isocratic reversed-phase separation and identified peaks by retention-time matching against standards.",
+      "Built an external calibration and judged it properly: R², residuals, peak symmetry and plate count together.",
+      "Learned that one injection per standard is what makes the final uncertainty large — the method was never the weak link."
+    ],
+    "image": "assets/images/reports/caffeine-in-analgesic-tablet-by-hplc.webp",
+    "imageAlt": "Paper collage of amber autosampler vials, a flow-cell cuvette and two chromatogram traces",
+    "pdf": "assets/reports/caffeine-in-analgesic-tablet-by-hplc.pdf"
+  },
+  {
+    "id": "anthracene-by-gc-ms-internal-standard",
+    "course": "CHEM 250L — Analytical Chemistry",
+    "title": "Anthracene by GC-MS with an Internal Standard",
+    "subtitle": "Benzophenone carries the calibration on m/z 105 while anthracene is measured on m/z 178, and the answer arrives with only two degrees of freedom",
+    "performed": "December 1, 2026",
+    "reported": "December 8, 2026",
+    "teaser": "Four standards, one internal standard, and two SIM channels: benzophenone at 3.4 min and anthracene at 4.3 min. The ratio removes injection variability but not the spread between benzophenone peak areas — which is exactly what the final ± 31 % reflects.",
+    "techniques": [
+      "GC-MS on a single quadrupole",
+      "Electron-impact library matching",
+      "Selected-ion monitoring (SIM)",
+      "Internal-standard calibration",
+      "Split-injection control",
+      "Uncertainty propagation"
+    ],
+    "learnings": [
+      "Identified unknowns from a full-scan mass spectrum by library matching before attempting any quantification.",
+      "Switched to selected-ion monitoring and used an internal standard to cancel injection-to-injection variability.",
+      "Learned to read a standard uncertainty next to a 95 % interval, and why few degrees of freedom widen the second one."
+    ],
+    "image": "assets/images/reports/anthracene-by-gc-ms-internal-standard.webp",
+    "imageAlt": "Paper collage of an amber unknown vial, an internal-standard vial and a fan of mass-spectrum bars",
+    "pdf": "assets/reports/anthracene-by-gc-ms-internal-standard.pdf"
+  },
+  {
+    "id": "anhydrous-lip-balm",
+    "course": "CHEM 290R — Cosmetic Chemistry Lab",
+    "title": "Preparation and Evaluation of an Anhydrous Lip Balm",
+    "subtitle": "Weighing, melting and pouring a 20-g beeswax–shea balm, and why the third tin went grainy",
+    "performed": "October 2, 2026",
+    "reported": "October 9, 2026",
+    "teaser": "Five ingredients, a 75 °C melt and three tins poured in sequence. The composition came out within 0.06 percentage points of design — the graininess in tin three was processing, not weighing.",
+    "techniques": [
+      "Anhydrous formulation",
+      "Melt & pour casting",
+      "Weighing by difference",
+      "Crystallization control"
+    ],
+    "learnings": [
+      "Formulated a five-component anhydrous product and kept every fraction within 0.06 percentage points of design.",
+      "Controlled cooling on purpose: rapid, undisturbed cooling gave a silky balm, slow pouring gave grain.",
+      "Kept a batch record of target versus charged mass, which is how the weighing bias became visible."
+    ],
+    "image": "assets/images/reports/anhydrous-lip-balm.webp",
+    "imageAlt": "Paper collage illustration of three pale yellow lip balm tins with beeswax pellets",
+    "pdf": "assets/reports/anhydrous-lip-balm.pdf"
+  },
+  {
+    "id": "absorbance-spectra-of-food-colorings",
+    "course": "CHEM 250L — Organic & Biochemistry Lab",
+    "title": "Absorbance Spectra of Food Colorings",
+    "subtitle": "Finding λmax for four unlabeled dyes and building a Beer's law curve for each",
+    "performed": "October 2026",
+    "reported": "October 19, 2026",
+    "teaser": "Four mystery food colorings, five two-fold standards each, and a quality-control check that turned into a lesson about small-volume pipetting error.",
+    "techniques": [
+      "UV-Vis spectroscopy",
+      "λmax selection",
+      "Serial dilution",
+      "Least-squares calibration"
+    ],
+    "learnings": [
+      "Scanned full spectra to locate λmax before measuring anything quantitatively.",
+      "Made five two-fold serial dilutions per dye and fitted Beer's law to each series with residual checks.",
+      "Learned that two nominally identical stocks can give slopes 15 % apart, so standards must come from the sample's own stock."
+    ],
+    "image": "assets/images/reports/absorbance-spectra-of-food-colorings.webp",
+    "imageAlt": "Paper collage illustration of four cuvettes holding colored dye solutions",
+    "pdf": "assets/reports/absorbance-spectra-of-food-colorings.pdf"
+  },
+  {
+    "id": "manganese-in-steel-icp-oes",
+    "course": "CHEM 220L — Quantitative Analysis",
+    "title": "Manganese in Steel by ICP-OES",
+    "subtitle": "The same three digests measured again at 257.611 nm — and a factor-of-2.3 disagreement with Experiment 5",
+    "performed": "October 12, 2026",
+    "reported": "October 24, 2026",
+    "teaser": "A 21-point calibration at R² = 0.999874, three digests at 0.8373 % Mn — and a pooled t test that says this cannot possibly agree with the permanganate result.",
+    "techniques": [
+      "ICP-OES",
+      "External calibration",
+      "Matrix-effect assessment",
+      "Pooled t test"
+    ],
+    "learnings": [
+      "Ran an ICP-OES method with a 21-point calibration and assessed matrix effects from the steel digest.",
+      "Compared two independent methods on the same digests and used a pooled t test to decide whether they disagree.",
+      "Traced the scatter back to the digestion rather than the instrument, because the calibration ruled that out."
+    ],
+    "image": "assets/images/reports/manganese-in-steel-icp-oes.webp",
+    "imageAlt": "Paper collage of an argon plasma torch above steel turnings",
+    "pdf": "assets/reports/manganese-in-steel-icp-oes.pdf"
+  },
+  {
+    "id": "chloride-by-precipitation-titration",
+    "course": "CHEM 220L — Quantitative Analysis",
+    "title": "Chloride by Precipitation Titration",
+    "subtitle": "A calibrated flask, a directly prepared silver nitrate standard, and three careful titrations of unknown salt #340",
+    "performed": "October 26, 2026",
+    "reported": "October 28, 2026",
+    "teaser": "249.7696 mL instead of 250, 0.0509 M silver nitrate made from a weighed solid, and a fluorescent yellow suspension that snaps to strawberry-milkshake pink — three replicates inside 0.20 %.",
+    "techniques": [
+      "Precipitation titration",
+      "Volumetric calibration",
+      "Buoyancy correction",
+      "Replicate precision"
+    ],
+    "learnings": [
+      "Calibrated a 250 mL flask by weighing water and applied the buoyancy correction to the mass.",
+      "Titrated to an adsorption-indicator end point and judged the colour change against a reference flask.",
+      "Built a precision statement from three replicates, then asked what bias might still be hiding in the method."
+    ],
+    "image": "assets/images/reports/chloride-by-precipitation-titration.webp",
+    "imageAlt": "Paper collage of two flasks: a fluorescent yellow-green suspension before the end point and a strawberry-pink suspension after it",
+    "pdf": "assets/reports/chloride-by-precipitation-titration.pdf"
+  },
+  {
+    "id": "grignard-synthesis-triphenylmethanol",
+    "course": "CHEM 352L — Organic Chemistry Laboratory",
+    "title": "Grignard Reaction with a Ketone",
+    "subtitle": "Two-week synthesis and characterization of triphenylmethanol",
+    "performed": "October 6 & 13, 2026",
+    "reported": "October 13, 2026",
+    "teaser": "An air-sensitive Grignard addition built from bromobenzene and benzophenone, then purified with ligroin washes and identified by TLC, melting point, and IR.",
+    "techniques": [
+      "Air-free technique",
+      "TLC",
+      "ATR-IR spectroscopy",
+      "Melting point"
+    ],
+    "learnings": [
+      "Set up and ran an air- and moisture-sensitive reaction with dried glassware and anhydrous ether.",
+      "Used TLC to follow a crude mixture and let the plate decide which wash would remove the impurity.",
+      "Confirmed the product by melting point and IR, and explained a moderate yield with real causes instead of excuses."
+    ],
+    "image": "assets/images/reports/grignard-synthesis-triphenylmethanol.webp",
+    "imageAlt": "Paper collage illustration of a reflux apparatus and white crystals",
+    "pdf": "assets/reports/grignard-synthesis-triphenylmethanol.pdf"
+  },
+  {
+    "id": "sodium-carbonate-in-soda-ash",
+    "course": "CHEM 220L — Quantitative Analysis",
+    "title": "Sodium Carbonate in Soda Ash",
+    "subtitle": "A calibrated buret, HCl standardized against primary-standard carbonate, and unknown #246 at 47.12 %",
+    "performed": "October 12 – 21, 2026",
+    "reported": "October 28, 2026",
+    "teaser": "Five weighed buret intervals run twice, HCl standardized from dried sodium carbonate, and 47.12 % Na2CO3 — then a table of every treatment that would have given a different answer.",
+    "techniques": [
+      "Acid–base titration",
+      "Primary standard",
+      "Buret calibration",
+      "Indicator endpoint"
+    ],
+    "learnings": [
+      "Standardized HCl against a primary standard and carried that calibration into the sample result.",
+      "Applied an indicator blank and a per-volume buret correction, and saw how much they move a percentage.",
+      "Learned that systematic error can exceed replicate scatter — precise is not the same as correct."
+    ],
+    "image": "assets/images/reports/sodium-carbonate-in-soda-ash.webp",
+    "imageAlt": "Paper collage of a buret above a flask of pale green solution with carbonate powder",
+    "pdf": "assets/reports/sodium-carbonate-in-soda-ash.pdf"
+  },
+  {
+    "id": "mass-khp-by-potentiometric-titration",
+    "course": "CHEM 220L — Quantitative Analysis",
+    "title": "Mass of KHP by Potentiometric Titration",
+    "subtitle": "A glass electrode in place of an indicator, equivalence from the second derivative, and unknown #245 at 1.202 g",
+    "performed": "October 28 – November 4, 2026",
+    "reported": "November 7, 2026",
+    "teaser": "NaOH standardized to 0.1682 M at 0.022 % RSD, then three unknowns whose equivalence volumes agreed with an electrode to 0.006 mL — and whose masses still disagreed by 3 %.",
+    "techniques": [
+      "Potentiometric titration",
+      "Glass electrode",
+      "First/second derivative",
+      "Buoyancy correction"
+    ],
+    "learnings": [
+      "Ran a potentiometric titration and located the equivalence point by both first and second derivative.",
+      "Standardized NaOH to 0.022 % RSD and then used titration itself as a way of weighing a sample.",
+      "Learned that two independent end-point methods agreeing to 0.006 mL means the method is not the limiting factor."
+    ],
+    "image": "assets/images/reports/mass-khp-by-potentiometric-titration.webp",
+    "imageAlt": "Paper collage of a glass pH electrode lowered into a flask of KHP solution turning faintly pink as sodium hydroxide is titrated in",
+    "pdf": "assets/reports/mass-khp-by-potentiometric-titration.pdf"
+  },
+  {
+    "id": "phosphate-buffers-of-known-ph-and-concentration",
+    "course": "CHEM 250L — Experimental Chemistry",
+    "title": "Phosphate Buffers of Known pH and Concentration",
+    "subtitle": "Five buffers designed with Henderson–Hasselbalch, 0.37 pH units off in practice, and rescued by a Davies activity correction",
+    "performed": "November 4 – November 11, 2026",
+    "reported": "November 11, 2026",
+    "teaser": "Every buffer was calculated correctly, weighed correctly, and still came out 0.37 pH units low — because the calculation ignores ionic strength. The Davies correction predicts all five to within 0.04.",
+    "techniques": [
+      "Buffer preparation",
+      "Calibrated pH electrode",
+      "Activity (Davies) corrections"
+    ],
+    "learnings": [
+      "Calculated buffers from the Henderson–Hasselbalch equation, prepared them, then trimmed the pH with NaOH.",
+      "Used the Davies equation to explain a consistent 0.37 pH offset at ionic strengths of 0.14–0.31 M.",
+      "Learned to check hydrate molar masses before weighing — anhydrous versus heptahydrate had cost a whole set of buffers."
+    ],
+    "image": "assets/images/reports/phosphate-buffers-of-known-ph-and-concentration.webp",
+    "imageAlt": "Paper collage of two weighing boats of phosphate powder beside a 100 mL volumetric flask, with a pH probe in a beaker and dropper bottles of HCl and NaOH",
+    "pdf": "assets/reports/phosphate-buffers-of-known-ph-and-concentration.pdf"
+  },
+  {
+    "id": "manganese-in-steel-standard-addition",
+    "course": "CHEM 220L — Quantitative Analysis",
+    "title": "Manganese in Steel by Standard Addition",
+    "subtitle": "Dissolving three steel portions, oxidizing Mn2+ to permanganate, and calibrating in the matrix itself",
+    "performed": "September 30 & October 5–7, 2026",
+    "reported": "October 10, 2026",
+    "teaser": "A matrix-heavy steel digest, a permanganate color reaction at 525 nm, and a standard-addition calibration that turned out to disagree with itself by 18 %.",
+    "techniques": [
+      "UV-Vis at 525 nm",
+      "Standard addition",
+      "Steel digest",
+      "Monte Carlo uncertainty"
+    ],
+    "learnings": [
+      "Ran a standard-addition calibration and extrapolated the unknown from the added spikes.",
+      "Chose standard addition for a reason: the steel matrix suppresses the permanganate signal.",
+      "Separated replicate scatter from instrument uncertainty and reported a mean with a wide, honest interval."
+    ],
+    "image": "assets/images/reports/manganese-in-steel-standard-addition.webp",
+    "imageAlt": "Paper collage illustration of a steel sample and violet permanganate solution",
+    "pdf": "assets/reports/manganese-in-steel-standard-addition.pdf"
+  },
+  {
+    "id": "protein-turbidity-standard-curve",
+    "course": "CHEM 250L — Organic & Biochemistry Lab",
+    "title": "A Protein-Powder Turbidity Curve",
+    "subtitle": "Using optical density at 595 nm as a safe model for bacterial growth",
+    "performed": "September 29, 2026",
+    "reported": "September 29, 2026",
+    "teaser": "Five replicate trials, five two-fold standards each, and a curve that looks linear until you actually plot the residuals.",
+    "techniques": [
+      "UV-Vis at 595 nm",
+      "Serial dilution",
+      "Residual analysis",
+      "Replicate trials"
+    ],
+    "learnings": [
+      "Built a turbidity curve from a suspended protein powder and used it to read unknowns.",
+      "Learned that suspension stability, mixing and timing affect the reading as much as the instrument does.",
+      "Assessed the linear range and where the curve stops behaving, instead of using every standard blindly."
+    ],
+    "image": "assets/images/reports/protein-turbidity-standard-curve.webp",
+    "imageAlt": "Paper collage illustration of a dilution series of cloudy protein suspensions",
+    "pdf": "assets/reports/protein-turbidity-standard-curve.pdf"
+  },
+  {
+    "id": "gravimetric-determination-of-chloride",
+    "course": "CHEM 220L — Quantitative Analysis",
+    "title": "Gravimetric Determination of Chloride",
+    "subtitle": "Precipitating chloride as silver chloride in unknown soluble salt #361",
+    "performed": "September 16, 2026",
+    "reported": "September 28, 2026",
+    "teaser": "Three replicate precipitations, a constant-mass drying cycle, and a full uncertainty budget resolved the chloride content of an unknown salt.",
+    "techniques": [
+      "Precipitation gravimetry",
+      "Drying to constant mass",
+      "Buoyancy correction",
+      "Uncertainty budget"
+    ],
+    "learnings": [
+      "Precipitated, digested and collected AgCl in sintered crucibles, then dried each one to constant mass.",
+      "Applied the gravimetric factor and a buoyancy correction to raw weighings.",
+      "Wrote a full uncertainty budget and showed precision well, while stating plainly that accuracy could not be proven."
+    ],
+    "image": "assets/images/reports/gravimetric-determination-of-chloride.webp",
+    "imageAlt": "Paper collage illustration of a crucible holding silver chloride precipitate",
+    "pdf": "assets/reports/gravimetric-determination-of-chloride.pdf"
+  },
+  {
+    "id": "friedel-crafts-acylation-of-ferrocene",
+    "course": "CHEM 352L — Organic Chemistry Laboratory",
+    "title": "Friedel–Crafts Acylation of Ferrocene",
+    "subtitle": "Making acetylferrocene and diacetylferrocene, then separating them on alumina",
+    "performed": "September 28, 2026",
+    "reported": "October 5, 2026",
+    "teaser": "Ferrocene treated with acetic anhydride and phosphoric acid gives a mixture of mono- and diacetylated products, separated on an alumina column and identified by TLC, melting point, and IR.",
+    "techniques": [
+      "Column chromatography",
+      "TLC",
+      "ATR-IR spectroscopy",
+      "Melting point"
+    ],
+    "learnings": [
+      "Ran a Friedel–Crafts acylation without aluminium chloride and separated mono- from di-acetylated product on alumina.",
+      "Used TLC Rf values to design a step-gradient elution instead of guessing a solvent.",
+      "Read a lowered carbonyl stretch at 1665 cm-1 as structural evidence of conjugation into the ring."
+    ],
+    "image": "assets/images/reports/friedel-crafts-acylation-of-ferrocene.webp",
+    "imageAlt": "Paper collage illustration of an alumina column with an orange band and rust-orange crystals",
+    "pdf": "assets/reports/friedel-crafts-acylation-of-ferrocene.pdf"
+  }
+]

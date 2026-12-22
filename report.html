@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en" id="top">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab report — Sih-Sian Lin</title>
+  <meta name="description" content="Portfolio of Sih-Sian Lin, a biochemistry student and laboratory teaching assistant at Brigham Young University–Idaho.">
+  <meta name="author" content="Sih-Sian Lin">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sih-Sian Lin — Biochemistry Portfolio &amp; Lab Reports">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="assets/images/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&amp;family=Karla:wght@300;400;500;600;700&amp;family=Caveat:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.5.0/remixicon.min.css">
+
+  <link rel="stylesheet" href="css/utilities.css">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/custom.css">
+
+  <script src="js/file-check.js" defer></script>
+  <script type="module" src="js/report.js"></script>
+</head>
+<body>
+  <div class="flex min-h-screen w-full flex-col bg-background-50">
+
+    <!-- ===== 上方選單 ===== -->
+    <header class="sticky top-0 z-50 w-full transition-colors duration-300 bg-background-50/70 border-b border-transparent">
+      <div class="w-full px-4 md:px-8 h-20 md:h-[92px] flex items-center justify-between gap-4">
+        <a href="index.html" class="group flex items-center gap-3 cursor-pointer text-left">
+          <span class="inline-flex items-center justify-center h-14 w-auto md:h-[68px]">
+            <img alt="SiHSiAN — the personal mark of Sih-Sian Lin, from Taiwan" title="SiHSiAN — Sih-Sian Lin, from Taiwan" class="h-full w-auto max-w-full object-contain " src="assets/images/logo.png">
+          </span>
+          <span class="hidden md:flex h-9 w-[1px] bg-primary-200"></span>
+          <span class="hidden md:block text-[10px] uppercase tracking-[0.3em] text-foreground-500">Biochemistry</span>
+        </a>
+        <nav class="hidden lg:flex items-center gap-6">
+          <a href="index.html#about" class="cursor-pointer text-[10px] uppercase tracking-[0.22em] text-foreground-600 hover:text-primary-500 transition-colors whitespace-nowrap">About me</a>
+          <a href="index.html#experience" class="cursor-pointer text-[10px] uppercase tracking-[0.22em] text-foreground-600 hover:text-primary-500 transition-colors whitespace-nowrap">Experience</a>
+          <a href="index.html#projects" class="cursor-pointer text-[10px] uppercase tracking-[0.22em] text-foreground-600 hover:text-primary-500 transition-colors whitespace-nowrap">Projects</a>
+          <a href="index.html#web-work" class="cursor-pointer text-[10px] uppercase tracking-[0.22em] text-foreground-600 hover:text-primary-500 transition-colors whitespace-nowrap">Web work</a>
+          <a href="index.html#skills" class="cursor-pointer text-[10px] uppercase tracking-[0.22em] text-foreground-600 hover:text-primary-500 transition-colors whitespace-nowrap">Skills</a>
+          <a href="index.html#resume" class="cursor-pointer text-[10px] uppercase tracking-[0.22em] text-foreground-600 hover:text-primary-500 transition-colors whitespace-nowrap">Resume</a>
+        </nav>
+        <div class="flex items-center gap-2">
+          <a href="index.html#contact" class="hidden sm:inline-flex cursor-pointer items-center gap-2 rounded-full bg-primary-500 px-5 py-2.5 text-[10px] uppercase tracking-[0.2em] text-background-50 hover:bg-primary-600 transition-colors whitespace-nowrap">Contact me</a>
+          <button type="button" aria-label="Open menu" class="lg:hidden w-10 h-10 flex items-center justify-center rounded-full border border-primary-200 text-foreground-800 cursor-pointer" data-menu-button aria-expanded="false">
+            <i class="ri-menu-line text-lg"></i>
+          </button>
+        </div>
+      </div>
+      <div class="lg:hidden border-t border-primary-200/60 bg-background-50 px-4 pb-5 pt-3" data-mobile-menu hidden>
+        <div class="flex flex-col">
+          <a href="index.html#about" class="cursor-pointer border-b border-primary-100 py-3 text-left text-[11px] uppercase tracking-[0.24em] text-foreground-700">About me</a>
+          <a href="index.html#experience" class="cursor-pointer border-b border-primary-100 py-3 text-left text-[11px] uppercase tracking-[0.24em] text-foreground-700">Experience</a>
+          <a href="index.html#projects" class="cursor-pointer border-b border-primary-100 py-3 text-left text-[11px] uppercase tracking-[0.24em] text-foreground-700">Projects</a>
+          <a href="index.html#web-work" class="cursor-pointer border-b border-primary-100 py-3 text-left text-[11px] uppercase tracking-[0.24em] text-foreground-700">Web work</a>
+          <a href="index.html#skills" class="cursor-pointer border-b border-primary-100 py-3 text-left text-[11px] uppercase tracking-[0.24em] text-foreground-700">Skills</a>
+          <a href="index.html#resume" class="cursor-pointer border-b border-primary-100 py-3 text-left text-[11px] uppercase tracking-[0.24em] text-foreground-700">Resume</a>
+          <a href="index.html#contact" class="mt-4 cursor-pointer rounded-full bg-primary-500 px-5 py-3 text-[10px] uppercase tracking-[0.2em] text-background-50 text-center">Contact me</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="w-full flex-1" data-report>
+
+      <!-- ===== 報告標題區 ===== -->
+      <section class="relative w-full overflow-hidden border-b border-primary-200/70 bg-background-50">
+        <div class="pointer-events-none absolute inset-x-0 top-0 h-8 stripe-blue opacity-60"></div>
+        <div class="w-full px-4 pb-12 pt-10 md:px-10 md:pb-16 md:pt-14">
+          <div class="flex flex-wrap items-center gap-2 text-[10px] uppercase tracking-[0.2em] text-foreground-500">
+            <a class="transition-colors hover:text-primary-600" href="index.html">Home</a>
+            <span>/</span>
+            <a class="transition-colors hover:text-primary-600" href="index.html#projects">Lab reports</a>
+            <span>/</span>
+            <span class="text-foreground-700" data-field="code"></span>
+          </div>
+          <div class="mt-8 grid grid-cols-1 items-center gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:gap-14">
+            <div class="reveal min-w-0">
+              <p class="text-[10px] uppercase tracking-[0.26em] text-primary-600" data-field="course"></p>
+              <h1 class="mt-4 font-heading text-[34px] leading-[1.08] text-foreground-950 md:text-[46px]" data-field="title"></h1>
+              <p class="mt-4 max-w-xl text-[15px] leading-relaxed text-foreground-700" data-field="subtitle"></p>
+              <dl class="mt-7 flex flex-wrap gap-x-10 gap-y-3">
+                <div>
+                  <dt class="text-[9px] uppercase tracking-[0.22em] text-foreground-500">Experiment performed</dt>
+                  <dd class="mt-1 text-[13px] text-foreground-900" data-field="performed"></dd>
+                </div>
+                <div>
+                  <dt class="text-[9px] uppercase tracking-[0.22em] text-foreground-500">Report date</dt>
+                  <dd class="mt-1 text-[13px] text-foreground-900" data-field="reported"></dd>
+                </div>
+              </dl>
+              <div class="mt-7 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center">
+                <a href="#" target="_blank" rel="noopener noreferrer" class="inline-flex cursor-pointer items-center justify-center gap-2 whitespace-nowrap rounded-full bg-primary-500 px-7 py-3.5 text-[10px] uppercase tracking-[0.2em] text-background-50 transition-colors hover:bg-primary-600" data-pdf-link>
+                  <i class="ri-file-pdf-2-line text-base"></i>
+                  Open my lab report (PDF)
+                </a>
+                <a class="inline-flex cursor-pointer items-center justify-center gap-2 whitespace-nowrap rounded-full border border-primary-400/70 px-6 py-3.5 text-[10px] uppercase tracking-[0.2em] text-foreground-900 transition-colors hover:bg-background-100" href="index.html#projects">
+                  <i class="ri-grid-line text-sm"></i>
+                  All reports
+                </a>
+              </div>
+            </div>
+            <div class="relative mx-auto w-full max-w-[400px]">
+              <div class="rotate-[2deg] border-[9px] border-background-50 bg-background-100">
+                <span aria-hidden="true" class="pointer-events-none absolute h-5 w-20 border-y border-accent-400/40 bg-accent-200/70 -left-5 -top-3 rotate-[-7deg]"></span>
+                <div class="h-[220px] w-full overflow-hidden md:h-[260px]">
+                  <img alt="" title="" class="h-full w-full object-cover object-top" src="data:," data-image>
+                </div>
+              </div>
+              <p class="mt-3 text-right font-script text-lg text-primary-600"><span data-field="code"></span> · student write-up</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== PDF 按鈕 ===== -->
+      <section class="w-full bg-background-100/70 py-8 md:py-10">
+        <div class="w-full px-4 md:px-10">
+          <div class="flex flex-col gap-5 border border-primary-200/80 bg-background-50 px-5 py-6 md:flex-row md:items-center md:justify-between md:px-8 md:py-7">
+            <div class="flex min-w-0 items-start gap-4">
+              <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-accent-100 text-accent-800">
+                <i class="ri-file-pdf-line text-lg" aria-hidden="true"></i>
+              </span>
+              <div class="min-w-0">
+                <p class="text-[9px] uppercase tracking-[0.26em] text-foreground-500">The complete write-up</p>
+                <p class="mt-1.5 font-heading text-xl text-foreground-950">My original laboratory report</p>
+                <p class="mt-1 max-w-2xl text-[12.5px] leading-relaxed text-foreground-600">Procedure, raw observations, data tables, calculations and discussion are all in the PDF. Below it you will find only what I took away from the bench.</p>
+              </div>
+            </div>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="inline-flex shrink-0 cursor-pointer items-center justify-center gap-2 whitespace-nowrap rounded-full border border-primary-500 px-6 py-3 text-[10px] uppercase tracking-[0.2em] text-primary-700 transition-colors hover:bg-primary-500 hover:text-background-50" data-pdf-link>
+              View PDF
+              <i class="ri-arrow-right-up-line"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 學到什麼與技術 ===== -->
+      <section class="w-full bg-secondary-50 py-12 md:py-16">
+        <div class="w-full px-4 md:px-10">
+          <div class="grid grid-cols-1 gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:gap-14">
+            <div class="min-w-0">
+              <div class="flex items-baseline gap-4 border-b border-primary-200/80 pb-3">
+                <span class="font-heading text-sm text-primary-400">01</span>
+                <h2 class="font-heading text-[26px] leading-snug text-foreground-950 md:text-[32px]">What this lab taught me</h2>
+              </div>
+              <ul class="mt-6 space-y-5" data-list="learnings"></ul>
+            </div>
+            <aside class="min-w-0 lg:sticky lg:top-28 lg:self-start">
+              <div class="border border-accent-300 bg-accent-50 px-5 py-6 md:px-6">
+                <div class="flex items-baseline gap-3">
+                  <span class="font-heading text-sm text-accent-800">02</span>
+                  <h2 class="font-heading text-xl leading-snug text-foreground-950 md:text-2xl">New techniques &amp; instruments</h2>
+                </div>
+                <div class="mt-5 flex flex-wrap gap-2" data-list="techniques"></div>
+              </div>
+              <p class="mt-4 border border-dashed border-primary-300 px-4 py-4 text-[11.5px] leading-relaxed text-foreground-600">The full write-up — raw data, calculations and discussion — is in the PDF above. This page keeps only the bench skills worth carrying into the next lab.</p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 另外兩篇報告 ===== -->
+      <section class="w-full py-12 md:py-16">
+        <div class="w-full px-4 md:px-10">
+          <div class="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+            <h2 class="font-heading text-2xl text-foreground-950 md:text-3xl">Two more from <span class="italic text-primary-500">the same bench</span></h2>
+            <a class="inline-flex cursor-pointer items-center gap-2 whitespace-nowrap text-[10px] uppercase tracking-[0.2em] text-primary-600 hover:text-primary-700" href="index.html#projects">
+              All reports
+              <i class="ri-arrow-right-line"></i>
+            </a>
+          </div>
+          <div class="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2" data-list="related"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== 頁尾 ===== -->
+    <footer class="w-full bg-primary-900 text-background-100">
+      <div class="w-full px-4 md:px-10 pt-16 pb-10">
+        <div class="grid grid-cols-1 lg:grid-cols-[1.4fr_1fr_1fr] gap-10 lg:gap-16">
+          <div>
+            <p class="font-script text-2xl text-accent-200">thank you for reading</p>
+            <h2 class="font-heading text-3xl md:text-4xl leading-tight mt-2">Sih-Sian Lin</h2>
+            <p class="mt-4 max-w-sm text-sm leading-relaxed text-background-200">Biochemistry student, laboratory teaching assistant, and a firm believer that a well-written methods section is a form of kindness.</p>
+            <div class="mt-6 flex items-center gap-3">
+              <a href="mailto:lin24024@byui.edu" aria-label="Email" class="w-10 h-10 flex items-center justify-center rounded-full border border-background-100/30 text-background-100 hover:bg-accent-500 hover:text-primary-950 hover:border-accent-500 transition-colors">
+                <i class="ri-mail-line"></i>
+              </a>
+              <a href="tel:2082066148" aria-label="Phone" class="w-10 h-10 flex items-center justify-center rounded-full border border-background-100/30 text-background-100 hover:bg-accent-500 hover:text-primary-950 hover:border-accent-500 transition-colors">
+                <i class="ri-phone-line"></i>
+              </a>
+              <a href="assets/docs/resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="Resume" class="w-10 h-10 flex items-center justify-center rounded-full border border-background-100/30 text-background-100 hover:bg-accent-500 hover:text-primary-950 hover:border-accent-500 transition-colors">
+                <i class="ri-file-text-line"></i>
+              </a>
+            </div>
+          </div>
+          <div>
+            <p class="text-[10px] uppercase tracking-[0.28em] text-background-300">Sections</p>
+            <ul class="mt-5 space-y-3 text-sm text-background-100">
+              <li>
+                <a class="hover:text-accent-200 transition-colors" href="index.html#about">About me</a>
+              </li>
+              <li>
+                <a class="hover:text-accent-200 transition-colors" href="index.html#experience">Experience</a>
+              </li>
+              <li>
+                <a class="hover:text-accent-200 transition-colors" href="index.html#projects">Lab reports</a>
+              </li>
+              <li>
+                <a class="hover:text-accent-200 transition-colors" href="index.html#skills">Skills</a>
+              </li>
+              <li>
+                <a class="hover:text-accent-200 transition-colors" href="index.html#resume">Resume</a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <p class="text-[10px] uppercase tracking-[0.28em] text-background-300">Reach me</p>
+            <ul class="mt-5 space-y-3 text-sm text-background-100">
+              <li class="leading-relaxed">Brigham Young University–Idaho<br>Rexburg, Idaho</li>
+              <li>
+                <a href="mailto:lin24024@byui.edu" class="hover:text-accent-200 transition-colors break-all">lin24024@byui.edu</a>
+              </li>
+              <li>(208) 206-6148</li>
+              <li class="text-background-300">Open to research and internship opportunities</li>
+            </ul>
+          </div>
+        </div>
+        <div class="mt-14 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 border-t border-background-100/20 pt-6">
+          <p class="text-[11px] tracking-wide text-background-300">© <span data-year>2026</span> Sih-Sian Lin. All rights reserved.</p>
+          <p class="text-[11px] tracking-wide text-background-300">Designed and written in Rexburg, Idaho</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
